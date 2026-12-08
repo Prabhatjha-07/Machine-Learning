@@ -1,0 +1,192 @@
+﻿const API_BASE =
+  (import.meta as any).env?.VITE_API_BASE_URL?.trim() || 'http://127.0.0.1:8000';
+
+const TOKEN_STORAGE_KEY = 'ml_journey_auth_token';
+
+export interface AuthUser {
+  id: number;
+  email: string;
+  display_name: string;
+}
+
+export function getAuthToken(): string | null {
+  return window.localStorage.getItem(TOKEN_STORAGE_KEY);
+}
+
+export function setAuthToken(token: string | null) {
+  if (token) {
+    window.localStorage.setItem(TOKEN_STORAGE_KEY, token);
+  } else {
+    window.localStorage.removeItem(TOKEN_STORAGE_KEY);
+  }
+}
+
+async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const token = getAuthToken();
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+    ...((init.headers as Record<string, string>) || {}),
+  };
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  const controller = new AbortController();
+  const timeoutId = window.setTimeout(() => controller.abort(), 65000);
+
+  let res: Response;
+  try {
+    res = await fetch(`${API_BASE}${path}`, {
+      ...init,
+      headers,
+      signal: controller.signal,
+    });
+  } catch (err: any) {
+    if (err?.name === 'AbortError') {
+      throw new Error(`Request timed out connecting to ${API_BASE}. Is the backend running?`);
+    }
+    throw new Error(`Cannot reach backend at ${API_BASE}. Check if uvicorn is running.`);
+  } finally {
+    window.clearTimeout(timeoutId);
+  }
+
+  if (res.status === 401 && !path.startsWith('/api/auth/')) {
+    setAuthToken(null);
+    throw new Error('Session expired. Please sign in again.');
+  }
+
+  if (!res.ok) {
+    let detail = `Request failed (${res.status})`;
+    try {
+      const errBody = await res.json();
+      if (errBody?.detail) detail = String(errBody.detail);
+    } catch {
+      // ignore non-JSON error body
+    }
+    throw new Error(detail);
+  }
+
+  return res.json() as Promise<T>;
+}
+
+export const api = {
+  async register(email: string, password: string, displayName?: string) {
+    const data = await request<{ access_token: string; user: AuthUser }>('/api/auth/register', {
+      method: 'POST',
+      body: JSON.stringify({ email, password, display_name: displayName }),
+    });
+    setAuthToken(data.access_token);
+    return data.user;
+  },
+
+  async login(email: string, password: string) {
+    const data = await request<{ access_token: string; user: AuthUser }>('/api/auth/login', {
+      method: 'POST',
+      body: JSON.stringify({ email, password }),
+    });
+    setAuthToken(data.access_token);
+    return data.user;
+  },
+
+  async me() {
+    return request<AuthUser>('/api/auth/me');
+  },
+
+  logout() {
+    setAuthToken(null);
+  },
+
+  getRoadmap(track: 'ml' | 'react' = 'ml') {
+    return request<any>(`/api/roadmap?track=${encodeURIComponent(track)}`);
+  },
+
+  getSubtopicDetail(subtopicId: string) {
+    return request<any>(`/api/subtopics/${encodeURIComponent(subtopicId)}`);
+  },
+
+  updateSubtopicProgress(
+    subtopicId: string,
+    payload: {
+      status?: string;
+      bookmarked?: boolean;
+      notes?: string;
+      saved_code?: string;
+      add_seconds?: number;
+      mark_revised?: boolean;
+    }
+  ) {
+    return request<any>(`/api/subtopics/${encodeURIComponent(subtopicId)}/progress`, {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  getDashboard() {
+    return request<any>('/api/dashboard');
+  },
+
+  getProjects() {
+    return request<any[]>('/api/projects');
+  },
+
+  updateProject(projectId: string, payload: Record<string, any>) {
+    return request<any>(`/api/projects/${encodeURIComponent(projectId)}`, {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  getCodingPractice() {
+    return request<any[]>('/api/coding-practice');
+  },
+
+  updateCodingPractice(challengeId: string, payload: { completed?: boolean; user_code?: string }) {
+    return request<any>(`/api/coding-practice/${encodeURIComponent(challengeId)}`, {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  getRevisionItems() {
+    return request<any[]>('/api/revision');
+  },
+
+  logStudySession(payload: {
+    subtopic_id?: string;
+    subtopic_title?: string;
+    duration_seconds: number;
+    study_date?: string;
+    notes?: string;
+  }) {
+    return request<any>('/api/study-sessions', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  getStudyAnalytics() {
+    return request<any>('/api/study-analytics');
+  },
+
+  getSettings() {
+    return request<any>('/api/settings');
+  },
+
+  updateSettings(payload: Record<string, any>) {
+    return request<any>('/api/settings', {
+      method: 'PATCH',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  exportAll() {
+    return request<any>('/api/export');
+  },
+
+  restoreAll(data: any) {
+    return request<any>('/api/restore', {
+      method: 'POST',
+      body: JSON.stringify({ data }),
+    });
+  },
+};

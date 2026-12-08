@@ -1,0 +1,314 @@
+[
+  {
+    "id": "proj-01",
+    "title": "House Price Prediction System",
+    "linked_phase_id": "phase-05",
+    "linked_phase_title": "Phase 5: Core Machine Learning",
+    "difficulty": "Intermediate",
+    "problem_statement": "Build an end-to-end regression pipeline predicting residential property sale prices from structural, neighborhood, and temporal attributes while preventing data leakage and optimizing RMSE.",
+    "prerequisites": [
+      "NumPy & Pandas",
+      "Missing Value Imputation",
+      "Feature Scaling & Encoding",
+      "Linear/Ridge/Lasso & Gradient Boosting"
+    ],
+    "dataset_name": "Ames Housing Dataset",
+    "dataset_url": "https://www.openml.org/search?type=data&id=42165",
+    "tools_libraries": [
+      "Python 3.11",
+      "Pandas",
+      "Scikit-Learn",
+      "XGBoost",
+      "Joblib",
+      "Pytest"
+    ],
+    "folder_structure": "house-price-ml/\n├── data/raw/\n├── src/\n│   ├── preprocess.py\n│   ├── train.py\n│   └── predict.py\n├── tests/test_pipeline.py\n├── models/model_v1.joblib\n├── requirements.txt\n└── README.md",
+    "steps": [
+      "Perform exploratory data analysis to detect skewed target variables (apply log1p transform) and missing feature mechanisms.",
+      "Construct a Scikit-Learn ColumnTransformer separating numeric median imputation + RobustScaler from categorical OneHotEncoder.",
+      "Evaluate Ridge, Random Forest, and XGBoost using 5-fold cross-validation with RMSE and R2 metrics.",
+      "Serialize the fitted pipeline with Joblib and write pytest unit tests verifying inference schema and prediction bounds."
+    ],
+    "expected_output": "Cross-validated RMSLE < 0.125, serialized inference artifact, and automated test suite passing.",
+    "github_instructions": "Initialize repository with clean .gitignore, structured README with architecture diagram, metric comparison table, and reproducible setup commands.",
+    "deployment_instructions": "Wrap predict.py in a FastAPI POST /predict endpoint with Pydantic input validation and containerize with Docker.",
+    "interview_explanation": "Explain why log-transforming skewed sale prices stabilizes variance, how ColumnTransformer eliminates train-test leakage, and why regularized tree ensembles outperform OLS on non-linear neighborhood interactions."
+  },
+  {
+    "id": "proj-02",
+    "title": "Customer Churn Prediction Engine",
+    "linked_phase_id": "phase-06",
+    "linked_phase_title": "Phase 6: Machine Learning Algorithms in Depth",
+    "difficulty": "Intermediate",
+    "problem_statement": "Predict telecom customer subscription churn on an imbalanced dataset, optimizing Precision-Recall AUC and probability calibration for retention campaign ROI.",
+    "prerequisites": [
+      "Classification Metrics (PR-AUC, F1)",
+      "Class Imbalance Handling",
+      "LightGBM / XGBoost",
+      "SHAP Explainability"
+    ],
+    "dataset_name": "Telco Customer Churn Dataset",
+    "dataset_url": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+    "tools_libraries": [
+      "Python",
+      "Pandas",
+      "Scikit-Learn",
+      "LightGBM",
+      "SHAP",
+      "Optuna"
+    ],
+    "folder_structure": "customer-churn-ml/\n├── src/\n│   ├── features.py\n│   ├── train.py\n│   └── explain.py\n├── tests/\n├── notebooks/eda_and_threshold_analysis.ipynb\n├── requirements.txt\n└── README.md",
+    "steps": [
+      "Engineer domain features: tenure-to-monthly-charge ratio, service bundle count, and contract payment friction indicators.",
+      "Train Logistic Regression baseline vs LightGBM with scale_pos_weight using Stratified 5-Fold CV.",
+      "Tune classification probability threshold based on retention offer cost vs customer lifetime value (LTV).",
+      "Generate global and per-customer SHAP waterfall explanations for business stakeholders."
+    ],
+    "expected_output": "ROC-AUC > 0.85, calibrated churn risk tiers (Low/Medium/High), and SHAP feature driver report.",
+    "github_instructions": "Publish clean modular code, include SHAP summary plots in README.md, and document business cost-benefit threshold selection.",
+    "deployment_instructions": "Expose batch and real-time scoring endpoints via FastAPI and deploy on AWS EC2.",
+    "interview_explanation": "Highlight why accuracy is misleading on imbalanced churn datasets, how threshold tuning aligns ML outputs with business unit economics, and how SHAP provides actionable retention insights."
+  },
+  {
+    "id": "proj-03",
+    "title": "Credit Risk Scoring & Default Prediction",
+    "linked_phase_id": "phase-07",
+    "linked_phase_title": "Phase 7: Machine Learning Projects",
+    "difficulty": "Intermediate-Advanced",
+    "problem_statement": "Develop an interpretable credit default probability model compliant with financial risk auditing standards using monotonic constraints and ROC-AUC / KS-statistic evaluation.",
+    "prerequisites": [
+      "Feature Engineering",
+      "Logistic Regression & Gradient Boosting",
+      "Probability Calibration",
+      "Model Explainability"
+    ],
+    "dataset_name": "German Credit / Home Credit Default Risk Benchmark",
+    "dataset_url": "https://www.openml.org/search?type=data&id=31",
+    "tools_libraries": [
+      "Python",
+      "Scikit-Learn",
+      "XGBoost",
+      "SHAP",
+      "FastAPI",
+      "Pytest"
+    ],
+    "folder_structure": "credit-risk-scoring/\n├── src/\n│   ├── data_validation.py\n│   ├── feature_pipeline.py\n│   ├── model.py\n│   └── scorecard.py\n├── tests/\n├── Dockerfile\n└── README.md",
+    "steps": [
+      "Implement strict input schema validation for debt-to-income ratio, credit history length, and utilization.",
+      "Train monotonic XGBoost and L2-regularized Logistic Regression models enforcing domain monotonicity.",
+      "Compute Kolmogorov-Smirnov (KS) statistic, Gini coefficient, and Brier calibration score.",
+      "Generate human-readable adverse action reason codes per applicant using SHAP."
+    ],
+    "expected_output": "Calibrated default probabilities, KS statistic > 0.40, and automated adverse-action reason generator.",
+    "github_instructions": "Document model card, fairness/bias checks, and deterministic unit tests on GitHub.",
+    "deployment_instructions": "Package as a Dockerized microservice with structured JSON audit logging for every credit decision.",
+    "interview_explanation": "Discuss probability calibration (Platt scaling/isotonic), monotonic constraints in regulated finance, and translating log-odds into credit scorecards."
+  },
+  {
+    "id": "proj-04",
+    "title": "Real-Time Fraud Detection System",
+    "linked_phase_id": "phase-07",
+    "linked_phase_title": "Phase 7: Machine Learning Projects",
+    "difficulty": "Advanced",
+    "problem_statement": "Detect fraudulent financial transactions (<0.2% positive rate) under strict <50ms latency constraints using velocity aggregations, anomaly detection, and gradient boosted trees.",
+    "prerequisites": [
+      "Extreme Class Imbalance",
+      "Time-Based Validation Splits",
+      "Isolation Forest & XGBoost",
+      "Low-Latency API Design"
+    ],
+    "dataset_name": "Credit Card Fraud Detection Benchmark",
+    "dataset_url": "https://www.openml.org/search?type=data&id=1597",
+    "tools_libraries": [
+      "Python",
+      "NumPy",
+      "XGBoost",
+      "Scikit-Learn",
+      "FastAPI",
+      "Docker"
+    ],
+    "folder_structure": "fraud-detection-engine/\n├── src/\n│   ├── velocity_features.py\n│   ├── train_fraud.py\n│   └── api.py\n├── tests/\n├── Dockerfile\n└── README.md",
+    "steps": [
+      "Enforce strict chronological train/validation/test splitting to prevent future transaction leakage.",
+      "Compute rolling transaction velocity and amount z-score deviations.",
+      "Optimize Precision-Recall AUC (AUPRC) and evaluate false-positive block rates at 90% fraud recall.",
+      "Benchmark FastAPI + ONNX Runtime inference latency to guarantee p99 < 25ms."
+    ],
+    "expected_output": "AUPRC > 0.84, p99 inference latency < 25ms, and zero temporal data leakage.",
+    "github_instructions": "Include latency benchmark table, PR-curve visualizations, and Docker compose setup in README.",
+    "deployment_instructions": "Deploy ONNX-exported model inside a slim Docker container behind FastAPI.",
+    "interview_explanation": "Explain why random K-Fold leaks future behavior in fraud detection, why PR-AUC beats ROC-AUC under extreme skew, and how ONNX accelerates inference."
+  },
+  {
+    "id": "proj-05",
+    "title": "Hybrid Semantic Recommendation Engine",
+    "linked_phase_id": "phase-09",
+    "linked_phase_title": "Phase 9: NLP and Computer Vision Fundamentals",
+    "difficulty": "Advanced",
+    "problem_statement": "Build a two-stage candidate retrieval and ranking recommendation system combining collaborative filtering with dense text embeddings for cold-start resilience.",
+    "prerequisites": [
+      "PyTorch & Embeddings",
+      "Cosine Similarity & Matrix Factorization",
+      "Ranking Metrics (NDCG@K, Recall@K)",
+      "FastAPI"
+    ],
+    "dataset_name": "MovieLens 1M / Amazon Reviews Subset",
+    "dataset_url": "https://grouplens.org/datasets/movielens/1m/",
+    "tools_libraries": [
+      "Python",
+      "PyTorch",
+      "Sentence-Transformers",
+      "FAISS / NumPy",
+      "FastAPI"
+    ],
+    "folder_structure": "hybrid-recommender/\n├── src/\n│   ├── embeddings.py\n│   ├── retrieval.py\n│   ├── ranker.py\n│   └── service.py\n├── tests/\n└── README.md",
+    "steps": [
+      "Generate dense item semantic embeddings using pretrained Transformer encoders.",
+      "Implement fast vector similarity candidate retrieval (Top-100) for sub-10ms candidate generation.",
+      "Train a PyTorch neural ranking model scoring user-item interaction features.",
+      "Evaluate offline ranking quality using Recall@10 and NDCG@10."
+    ],
+    "expected_output": "Sub-30ms end-to-end Top-10 recommendation API handling both warm and cold-start items.",
+    "github_instructions": "Document the two-tower retrieval + ranking architecture and include offline NDCG@10 evaluation benchmarks.",
+    "deployment_instructions": "Containerize the embedding index and FastAPI ranking service using Docker.",
+    "interview_explanation": "Walk through the two-stage retrieval + ranking funnel used at scale (YouTube/Netflix) and how dense embeddings solve cold-start items."
+  },
+  {
+    "id": "proj-06",
+    "title": "Customer Segmentation & RFM Clustering Pipeline",
+    "linked_phase_id": "phase-06",
+    "linked_phase_title": "Phase 6: Machine Learning Algorithms in Depth",
+    "difficulty": "Intermediate",
+    "problem_statement": "Segment e-commerce customers into actionable behavioral personas using Recency, Frequency, Monetary (RFM) engineering, PCA, and K-Means/DBSCAN clustering.",
+    "prerequisites": [
+      "Pandas GroupBy & Time-Series",
+      "Feature Scaling & Power Transforms",
+      "K-Means, Silhouette Score & PCA"
+    ],
+    "dataset_name": "Online Retail II UCI Dataset",
+    "dataset_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "tools_libraries": [
+      "Python",
+      "Pandas",
+      "Scikit-Learn",
+      "Matplotlib/Seaborn",
+      "Streamlit"
+    ],
+    "folder_structure": "customer-segmentation/\n├── src/\n│   ├── rfm_features.py\n│   ├── clustering.py\n│   └── dashboard.py\n├── tests/\n└── README.md",
+    "steps": [
+      "Clean transactional invoices (remove cancellations, negative quantities, and missing CustomerIDs).",
+      "Aggregate customer-level Recency, Frequency, Monetary, and return-rate features.",
+      "Apply Yeo-Johnson transformation and StandardScaler before evaluating K-Means (k=2..10) via Silhouette and Calinski-Harabasz scores.",
+      "Build an interactive persona summary table translating clusters into marketing actions."
+    ],
+    "expected_output": "4-5 distinct, stable customer segments with Silhouette score > 0.42 and executive persona summary.",
+    "github_instructions": "Include cluster radar charts and clear persona definitions in README.md.",
+    "deployment_instructions": "Deploy interactive segmentation explorer with Streamlit or FastAPI.",
+    "interview_explanation": "Explain why distance-based K-Means requires skewness removal and standardization, and how to validate cluster stability across time windows."
+  },
+  {
+    "id": "proj-07",
+    "title": "Production ML Prediction API with Docker & CI",
+    "linked_phase_id": "phase-13",
+    "linked_phase_title": "Phase 13: Docker and Deployment",
+    "difficulty": "Advanced",
+    "problem_statement": "Engineer a production-grade model serving microservice with Pydantic v2 contracts, health checks, latency metrics, multi-stage Docker build, and GitHub Actions CI.",
+    "prerequisites": [
+      "FastAPI",
+      "Docker & Multi-Stage Builds",
+      "Pytest",
+      "GitHub Actions"
+    ],
+    "dataset_name": "Trained Scikit-Learn / XGBoost Artifact",
+    "dataset_url": "https://scikit-learn.org/stable/datasets/toy_dataset.html",
+    "tools_libraries": [
+      "FastAPI",
+      "Uvicorn",
+      "Pydantic v2",
+      "Docker",
+      "Pytest",
+      "GitHub Actions"
+    ],
+    "folder_structure": "prod-ml-api/\n├── app/\n│   ├── main.py\n│   ├── schemas.py\n│   └── predictor.py\n├── tests/test_api.py\n├── .github/workflows/ci.yml\n├── Dockerfile\n└── README.md",
+    "steps": [
+      "Implement FastAPI lifespan context manager to load the serialized model once into memory at startup.",
+      "Define strict Pydantic request/response schemas with field constraints and example payloads.",
+      "Build a multi-stage Dockerfile running as a non-root user with <250MB image footprint.",
+      "Configure GitHub Actions to run ruff linting, pytest integration tests, and Docker build verification on every push."
+    ],
+    "expected_output": "Production REST API with /health, /predict, and /batch-predict endpoints passing automated CI checks.",
+    "github_instructions": "Add CI status badge, curl/Python client examples, and OpenAPI docs screenshot in README.",
+    "deployment_instructions": "Push image to Amazon ECR and run on AWS EC2 or ECS Fargate.",
+    "interview_explanation": "Detail lifespan model loading vs per-request loading, non-root Docker security, and zero-downtime health-checked deployments."
+  },
+  {
+    "id": "proj-08",
+    "title": "Automated Model Training & Experiment Tracking Pipeline",
+    "linked_phase_id": "phase-14",
+    "linked_phase_title": "Phase 14: MLOps and Production ML",
+    "difficulty": "Advanced",
+    "problem_statement": "Build an automated, version-controlled training pipeline using DVC and MLflow that tracks datasets, hyperparameters, metrics, and promotes winning models to Production registry.",
+    "prerequisites": [
+      "MLflow Tracking & Registry",
+      "DVC Pipelines",
+      "Git",
+      "Python Modular Pipelines"
+    ],
+    "dataset_name": "Versioned Tabular Benchmark Dataset",
+    "dataset_url": "https://www.openml.org/search?type=data&id=42165",
+    "tools_libraries": [
+      "MLflow",
+      "DVC",
+      "Scikit-Learn",
+      "XGBoost",
+      "YAML",
+      "Pytest"
+    ],
+    "folder_structure": "mlops-training-pipeline/\n├── params.yaml\n├── dvc.yaml\n├── src/\n│   ├── ingest.py\n│   ├── featurize.py\n│   ├── train.py\n│   └── evaluate.py\n└── README.md",
+    "steps": [
+      "Parameterize preprocessing and model hyperparameters inside params.yaml.",
+      "Define reproducible stages (ingest -> featurize -> train -> evaluate) in dvc.yaml.",
+      "Log all parameters, cross-validation metrics, confusion matrices, and model artifacts to MLflow.",
+      "Implement an automated promotion gate that registers a model version only if it beats the current Production metric."
+    ],
+    "expected_output": "End-to-end dvc repro DAG pipeline with full lineage in MLflow Model Registry.",
+    "github_instructions": "Include DVC DAG graph and MLflow experiment comparison screenshots in README.",
+    "deployment_instructions": "Connect DVC remote to an AWS S3 bucket and host MLflow tracking server.",
+    "interview_explanation": "Explain how DVC + Git + MLflow guarantee 100% reproducibility for any historical model binary in production."
+  },
+  {
+    "id": "proj-09",
+    "title": "End-to-End Cloud ML Deployment & Drift Monitoring on AWS",
+    "linked_phase_id": "phase-15",
+    "linked_phase_title": "Phase 15: Advanced ML Engineering and System Design",
+    "difficulty": "Capstone (Senior-Level)",
+    "problem_statement": "Deploy a complete cloud ML system on AWS (S3 + ECR + EC2) featuring automated CI/CD, live inference logging, and statistical data drift detection.",
+    "prerequisites": [
+      "AWS IAM, S3, EC2, ECR",
+      "Docker & GitHub Actions",
+      "FastAPI",
+      "Data Drift Monitoring"
+    ],
+    "dataset_name": "Production Inference & Reference Split Data",
+    "dataset_url": "https://docs.evidentlyai.com/",
+    "tools_libraries": [
+      "AWS (S3, EC2, ECR, IAM)",
+      "Docker",
+      "FastAPI",
+      "MLflow",
+      "Evidently / SciPy KS-Test",
+      "GitHub Actions"
+    ],
+    "folder_structure": "cloud-ml-platform/\n├── infra/aws_setup.md\n├── service/\n│   ├── api.py\n│   └── drift_monitor.py\n├── .github/workflows/deploy.yml\n├── Dockerfile\n└── README.md",
+    "steps": [
+      "Configure least-privilege AWS IAM roles, S3 artifact storage, and ECR container registry.",
+      "Automate build-test-push-deploy via GitHub Actions on merge to main.",
+      "Log incoming production feature distributions and run Kolmogorov-Smirnov / PSI drift checks against training baselines.",
+      "Trigger automated alerting when feature drift exceeds threshold."
+    ],
+    "expected_output": "Live cloud-hosted ML inference endpoint with automated CI/CD and drift monitoring report.",
+    "github_instructions": "Provide full AWS architecture diagram, cost-control teardown guide, and live API verification tests.",
+    "deployment_instructions": "Run containerized FastAPI + drift worker on AWS EC2 t3.small/medium with S3 artifact sync.",
+    "interview_explanation": "Demonstrate end-to-end ownership from raw data ingestion to AWS deployment, monitoring covariate shift, and automated retraining triggers."
+  }
+]

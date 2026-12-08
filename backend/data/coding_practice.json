@@ -1,0 +1,62 @@
+[
+  {
+    "id": "code-01",
+    "title": "Vectorized Cosine Similarity Matrix in NumPy",
+    "phase": "Phase 2 & 3: Linear Algebra + NumPy",
+    "difficulty": "Easy-Medium",
+    "problem": "Given two 2D NumPy arrays A (shape N x D) and B (shape M x D), compute the pairwise cosine similarity matrix of shape (N x M) without any Python for-loops, handling zero-norm vectors safely.",
+    "starter_code": "import numpy as np\n\ndef pairwise_cosine_similarity(A: np.ndarray, B: np.ndarray, eps: float = 1e-8) -> np.ndarray:\n    # TODO: Implement vectorized cosine similarity without loops\n    pass\n",
+    "solution_code": "import numpy as np\n\ndef pairwise_cosine_similarity(A: np.ndarray, B: np.ndarray, eps: float = 1e-8) -> np.ndarray:\n    A_norm = A / np.maximum(np.linalg.norm(A, axis=1, keepdims=True), eps)\n    B_norm = B / np.maximum(np.linalg.norm(B, axis=1, keepdims=True), eps)\n    return A_norm @ B_norm.T\n",
+    "explanation": "L2-normalizing each row along axis=1 with keepdims=True allows a single BLAS matrix multiplication (A_norm @ B_norm.T) in O(N*M*D) C-speed."
+  },
+  {
+    "id": "code-02",
+    "title": "Implement Mini-Batch Gradient Descent for Ridge Regression",
+    "phase": "Phase 5 & 6: Core ML & Linear Models",
+    "difficulty": "Medium",
+    "problem": "Implement Ridge Regression (L2 regularized MSE) from scratch in NumPy using mini-batch gradient descent. Remember not to regularize the bias intercept term.",
+    "starter_code": "import numpy as np\n\nclass RidgeGD:\n    def __init__(self, lr: float = 0.01, alpha: float = 0.1, epochs: int = 100, batch_size: int = 32):\n        self.lr = lr\n        self.alpha = alpha\n        self.epochs = epochs\n        self.batch_size = batch_size\n        self.w = None\n        self.b = 0.0\n\n    def fit(self, X: np.ndarray, y: np.ndarray):\n        # TODO: Implement mini-batch gradient descent with L2 penalty on w only\n        pass\n\n    def predict(self, X: np.ndarray) -> np.ndarray:\n        return X @ self.w + self.b\n",
+    "solution_code": "import numpy as np\n\nclass RidgeGD:\n    def __init__(self, lr: float = 0.01, alpha: float = 0.1, epochs: int = 100, batch_size: int = 32):\n        self.lr = lr\n        self.alpha = alpha\n        self.epochs = epochs\n        self.batch_size = batch_size\n        self.w = None\n        self.b = 0.0\n\n    def fit(self, X: np.ndarray, y: np.ndarray):\n        n_samples, n_features = X.shape\n        self.w = np.zeros(n_features, dtype=np.float64)\n        self.b = 0.0\n        rng = np.random.default_rng(42)\n        for _ in range(self.epochs):\n            indices = rng.permutation(n_samples)\n            X_shuf, y_shuf = X[indices], y[indices]\n            for start in range(0, n_samples, self.batch_size):\n                xb = X_shuf[start:start + self.batch_size]\n                yb = y_shuf[start:start + self.batch_size]\n                preds = xb @ self.w + self.b\n                err = preds - yb\n                dw = (2.0 / len(xb)) * (xb.T @ err) + 2.0 * self.alpha * self.w\n                db = (2.0 / len(xb)) * np.sum(err)\n                self.w -= self.lr * dw\n                self.b -= self.lr * db\n        return self\n\n    def predict(self, X: np.ndarray) -> np.ndarray:\n        return X @ self.w + self.b\n",
+    "explanation": "Regularizing the bias term b would shrink the baseline mean prediction toward zero. Only weights w receive the 2 * alpha * w gradient penalty."
+  },
+  {
+    "id": "code-03",
+    "title": "Leak-Free Scikit-Learn Preprocessing & Model Pipeline",
+    "phase": "Phase 4: Feature Engineering",
+    "difficulty": "Medium",
+    "problem": "Build a Scikit-Learn Pipeline using ColumnTransformer that imputes numeric columns with median + StandardScaler, and imputes categorical columns with 'missing' + OneHotEncoder(handle_unknown='ignore'), followed by LogisticRegression.",
+    "starter_code": "from sklearn.compose import ColumnTransformer\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.preprocessing import StandardScaler, OneHotEncoder\nfrom sklearn.linear_model import LogisticRegression\n\ndef build_tabular_pipeline(num_cols: list[str], cat_cols: list[str]) -> Pipeline:\n    # TODO: Return leak-free Pipeline\n    pass\n",
+    "solution_code": "from sklearn.compose import ColumnTransformer\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.preprocessing import StandardScaler, OneHotEncoder\nfrom sklearn.linear_model import LogisticRegression\n\ndef build_tabular_pipeline(num_cols: list[str], cat_cols: list[str]) -> Pipeline:\n    num_pipe = Pipeline([\n        (\"imputer\", SimpleImputer(strategy=\"median\")),\n        (\"scaler\", StandardScaler())\n    ])\n    cat_pipe = Pipeline([\n        (\"imputer\", SimpleImputer(strategy=\"constant\", fill_value=\"missing\")),\n        (\"encoder\", OneHotEncoder(handle_unknown=\"ignore\", sparse_output=False))\n    ])\n    preprocessor = ColumnTransformer([\n        (\"num\", num_pipe, num_cols),\n        (\"cat\", cat_pipe, cat_cols)\n    ])\n    return Pipeline([\n        (\"prep\", preprocessor),\n        (\"clf\", LogisticRegression(max_iter=1000, class_weight=\"balanced\"))\n    ])\n",
+    "explanation": "Wrapping imputation, scaling, encoding, and the estimator inside a single Pipeline guarantees statistics are fit solely on training folds during cross-validation."
+  },
+  {
+    "id": "code-04",
+    "title": "Scaled Dot-Product Attention in PyTorch",
+    "phase": "Phase 8 & 9: PyTorch & Transformers",
+    "difficulty": "Hard",
+    "problem": "Implement Scaled Dot-Product Attention: Attention(Q, K, V) = softmax((Q @ K^T) / sqrt(d_k) + mask) @ V in PyTorch supporting batched tensors (B, H, T, d_k).",
+    "starter_code": "import math\nimport torch\nimport torch.nn.functional as F\n\ndef scaled_dot_product_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, mask: torch.Tensor | None = None):\n    # TODO: Compute attention weights and weighted values\n    pass\n",
+    "solution_code": "import math\nimport torch\nimport torch.nn.functional as F\n\ndef scaled_dot_product_attention(Q: torch.Tensor, K: torch.Tensor, V: torch.Tensor, mask: torch.Tensor | None = None):\n    d_k = Q.size(-1)\n    scores = torch.matmul(Q, K.transpose(-2, -1)) / math.sqrt(d_k)\n    if mask is not None:\n        scores = scores.masked_fill(mask == 0, float(\"-inf\"))\n    attn_weights = F.softmax(scores, dim=-1)\n    output = torch.matmul(attn_weights, V)\n    return output, attn_weights\n",
+    "explanation": "Dividing by sqrt(d_k) prevents dot products from growing large in magnitude, keeping softmax out of saturated gradient regions."
+  },
+  {
+    "id": "code-05",
+    "title": "SQL 7-Day Rolling User Activity Window Function",
+    "phase": "Phase 10: SQL for ML Engineering",
+    "difficulty": "Medium",
+    "problem": "Write an analytical SQL query computing each user's 7-day rolling transaction sum ordered by activity_date to generate point-in-time ML features without future leakage.",
+    "starter_code": "-- Table: user_transactions(user_id INT, activity_date DATE, amount DECIMAL)\n-- TODO: Write SELECT query computing rolling_7d_amount per user_id\n",
+    "solution_code": "SELECT\n    user_id,\n    activity_date,\n    amount,\n    SUM(amount) OVER (\n        PARTITION BY user_id\n        ORDER BY activity_date\n        RANGE BETWEEN INTERVAL '6 days' PRECEDING AND CURRENT ROW\n    ) AS rolling_7d_amount\nFROM user_transactions\nORDER BY user_id, activity_date;\n",
+    "explanation": "Using RANGE BETWEEN INTERVAL '6 days' PRECEDING AND CURRENT ROW ensures exact point-in-time feature computation even when users have missing days."
+  },
+  {
+    "id": "code-06",
+    "title": "FastAPI Inference Endpoint with Pydantic Validation",
+    "phase": "Phase 11: FastAPI & ML Serving",
+    "difficulty": "Medium",
+    "problem": "Write a FastAPI POST /predict endpoint with strict Pydantic v2 input validation (rejecting negative age or invalid income) and returning predicted probability and risk label.",
+    "starter_code": "from fastapi import FastAPI\nfrom pydantic import BaseModel, Field\n\napp = FastAPI()\n\n# TODO: Define request/response schemas and POST /predict endpoint\n",
+    "solution_code": "from fastapi import FastAPI\nfrom pydantic import BaseModel, Field\n\napp = FastAPI(title=\"ML Inference Service\")\n\nclass InferenceRequest(BaseModel):\n    age: int = Field(..., ge=18, le=100)\n    annual_income: float = Field(..., gt=0)\n    debt_ratio: float = Field(..., ge=0.0, le=5.0)\n\nclass InferenceResponse(BaseModel):\n    default_probability: float\n    risk_tier: str\n\n@app.post(\"/predict\", response_model=InferenceResponse)\ndef predict(payload: InferenceRequest) -> InferenceResponse:\n    score = min(0.99, max(0.01, (payload.debt_ratio * 0.25) + (30000.0 / payload.annual_income) * 0.1))\n    tier = \"HIGH\" if score >= 0.5 else (\"MEDIUM\" if score >= 0.25 else \"LOW\")\n    return InferenceResponse(default_probability=round(score, 4), risk_tier=tier)\n",
+    "explanation": "Pydantic Field constraints validate payloads automatically at the HTTP boundary before features reach the ML model."
+  }
+]

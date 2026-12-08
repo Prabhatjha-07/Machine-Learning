@@ -1,0 +1,15 @@
+Set-Location -Path "X:\my_ml_journey"
+
+@'
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+.env
+.venv/
+backend/.venv/
+backend/backups/
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+'@ | Set-Content -Path ".gitignore" -Encoding UTF8

@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "title": "React.js Mastery Roadmap",
+    "subtitle": "Detailed Path with Topic-Specific Videos, Official React Docs, Notes, Code & Interview Prep"
+  },
+  "phases": [
+    {
+      "id": "react-phase-01",
+      "number": 1,
+      "title": "React Foundations & JSX",
+      "description": "Learn declarative UI thinking, JSX rules, functional components, props, composition, lists, keys, and controlled inputs.",
+      "stages": [
+        {
+          "id": "react-p01-s01",
+          "title": "Components, JSX & Props",
+          "topics": [
+            {
+              "id": "react-p01-s01-t01",
+              "title": "JSX & Functional Components",
+              "youtube_url": "https://www.youtube.com/watch?v=J0yxuHQhpJU",
+              "youtube_title": "ReactJS Course [2] - JSX, Components, Props",
+              "docs_url": "https://react.dev/reference/react/Fragment",
+              "docs_title": "React Docs: Fragment & Component Composition",
+              "subtopics": [
+                {
+                  "id": "react-p01-s01-t01-sub01",
+                  "title": "JSX Syntax, Expressions & Fragments",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=J0yxuHQhpJU",
+                  "youtube_title": "ReactJS Course [2] - JSX, Components, Props",
+                  "docs_url": "https://react.dev/reference/react/Fragment",
+                  "docs_title": "React Reference: <Fragment> (<>...</>)",
+                  "explanation": "JSX compiles declarative UI tags into React element calls. Inside curly braces ({}), you can evaluate JavaScript expressions, format values, or conditionally pick labels. DOM attributes use camelCase (such as className and htmlFor), and Fragments (<>...</>) group sibling nodes without adding extra DOM wrappers—use explicit <Fragment key={...}> when a key is needed.",
+                  "code_examples": "import { Fragment } from 'react';\n\nfunction GreetingCard({ name, unreadCount }: { name: string; unreadCount: number }) {\n  const statusText = unreadCount > 0 ? `${unreadCount} new notifications` : 'All caught up';\n\n  return (\n    <Fragment>\n      <h2 className=\"text-xl font-bold\">Welcome back, {name}</h2>\n      <p className=\"text-sm text-slate-400\" data-testid=\"status\">{statusText}</p>\n    </Fragment>\n  );\n}",
+                  "interview_questions": [
+                    "Why does JSX require a single root element or a Fragment?",
+                    "When should you use <Fragment key={id}> instead of shorthand <>...</>?"
+                  ],
+                  "related_subtopics": [
+                    "react-p01-s01-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p01-s01-t01-sub02",
+                  "title": "Props, Default Values & Children Composition",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=C-D1rUDKvYA",
+                  "youtube_title": "Props in React Function & Class Components (with props.children)",
+                  "docs_url": "https://react.dev/reference/react/Children",
+                  "docs_title": "React Reference: Children & Composition",
+                  "explanation": "Props flow unidirectionally from parent to child and must never be mutated inside a component. Destructure incoming props cleanly, define default parameter values for optional props, and pass nested elements through children to compose cards, layouts, and modals without rigid prop explosion.",
+                  "code_examples": "import React from 'react';\n\ninterface SectionCardProps {\n  title: string;\n  tag?: string;\n  children: React.ReactNode;\n}\n\nexport function SectionCard({ title, tag = 'Core', children }: SectionCardProps) {\n  return (\n    <section className=\"rounded-xl border border-slate-700 p-4 space-y-2\">\n      <header className=\"flex items-center justify-between\">\n        <h3 className=\"font-semibold\">{title}</h3>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{tag}</span>\n      </header>\n      <div>{children}</div>\n    </section>\n  );\n}",
+                  "interview_questions": [
+                    "Why are props read-only in React, and how should a child trigger changes?",
+                    "How does passing children improve reusability compared to passing many config props?"
+                  ],
+                  "related_subtopics": [
+                    "react-p01-s01-t01-sub01",
+                    "react-p02-s01-t01-sub01"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "react-p01-s02",
+          "title": "Rendering Logic & Events",
+          "topics": [
+            {
+              "id": "react-p01-s02-t01",
+              "title": "Conditional Rendering, Lists & Keys",
+              "youtube_url": "https://www.youtube.com/watch?v=7o5FPaVA9m0",
+              "youtube_title": "ReactJS Tutorial - 16 - Conditional Rendering",
+              "docs_url": "https://react.dev/learn/rendering-lists",
+              "docs_title": "React Learn: Rendering Lists & Keys",
+              "subtopics": [
+                {
+                  "id": "react-p01-s02-t01-sub01",
+                  "title": "Conditional Rendering Patterns",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=7o5FPaVA9m0",
+                  "youtube_title": "ReactJS Tutorial - 16 - Conditional Rendering",
+                  "docs_url": "https://react.dev/learn/conditional-rendering",
+                  "explanation": "Branch UI output using standard JavaScript: early if returns for loading/error/empty states, ternary expressions (? :) for two-way choices, and logical AND (&&) for optional elements. Always use an explicit boolean condition before && (such as items.length > 0 && <List />) so numeric 0 is not rendered into the DOM.",
+                  "code_examples": "export function ResultsBanner({ loading, error, count }: { loading: boolean; error: string | null; count: number }) {\n  if (loading) return <p className=\"text-slate-400\">Loading results...</p>;\n  if (error) return <p className=\"text-rose-400\">Error: {error}</p>;\n\n  return (\n    <div>\n      {count > 0 ? <p>{count} matching items</p> : <p>No matching items found.</p>}\n    </div>\n  );\n}",
+                  "interview_questions": [
+                    "Why does count && <List /> render 0 when count equals 0?",
+                    "When is an early if return cleaner than a nested ternary expression?"
+                  ],
+                  "related_subtopics": [
+                    "react-p01-s02-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p01-s02-t01-sub02",
+                  "title": "Mapping Lists & Choosing Stable Keys",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=yvds7HnTrJE&vl=ta",
+                  "youtube_title": "React Tutorial for Beginners #4: Lists & Conditional Rendering",
+                  "docs_url": "https://react.dev/learn/rendering-lists",
+                  "docs_title": "React Learn: Rendering Lists & Rules of Keys",
+                  "explanation": "Render collections by mapping data arrays with .map() and attaching a unique, stable key (such as a database or domain ID) to each top-level element inside the map. Stable keys let React preserve component state and match DOM nodes accurately when items are filtered, inserted, or reordered.",
+                  "code_examples": "interface CourseModule {\n  id: string;\n  name: string;\n}\n\nexport function ModuleList({ modules }: { modules: CourseModule[] }) {\n  return (\n    <ul className=\"space-y-1\">\n      {modules.map((mod) => (\n        <li key={mod.id} className=\"text-sm\">{mod.name}</li>\n      ))}\n    </ul>\n  );\n}",
+                  "interview_questions": [
+                    "What bugs can happen if you use the array index as a key on a sortable or filterable list?",
+                    "Must keys be globally unique across the entire app or unique among siblings?"
+                  ],
+                  "related_subtopics": [
+                    "react-p01-s02-t01-sub01"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "react-p01-s02-t02",
+              "title": "Handling Events & Forms",
+              "youtube_url": "https://www.youtube.com/watch?v=J0yxuHQhpJU",
+              "youtube_title": "ReactJS Course [2] - JSX, Components, Props",
+              "docs_url": "https://react.dev/learn/conditional-rendering",
+              "docs_title": "React Learn: Interactive UI & Event Handling",
+              "subtopics": [
+                {
+                  "id": "react-p01-s02-t02-sub01",
+                  "title": "Synthetic Events & Controlled Form Inputs",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=J0yxuHQhpJU",
+                  "youtube_title": "ReactJS Course [2] - JSX, Components, Props",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "docs_title": "React Reference: Hooks & Form State",
+                  "explanation": "Event handlers in React are passed as functions to camelCase props (onClick, onChange, onSubmit) rather than strings. In a controlled form input, React state holds the single source of truth via value and onChange, enabling instant validation, formatting, and clean submit handling with e.preventDefault().",
+                  "code_examples": "import React, { useState } from 'react';\n\nexport function SearchForm({ onSearch }: { onSearch: (query: string) => void }) {\n  const [query, setQuery] = useState('');\n\n  const handleSubmit = (e: React.FormEvent) => {\n    e.preventDefault();\n    onSearch(query.trim());\n  };\n\n  return (\n    <form onSubmit={handleSubmit} className=\"flex gap-2\">\n      <input\n        type=\"text\"\n        value={query}\n        onChange={(e) => setQuery(e.target.value)}\n        placeholder=\"Search topics...\"\n      />\n      <button type=\"submit\">Search</button>\n    </form>\n  );\n}",
+                  "interview_questions": [
+                    "How do controlled inputs keep form state and UI synchronized?",
+                    "Why do we call e.preventDefault() inside a form submit handler?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s01-t01-sub01"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "react-phase-02",
+      "number": 2,
+      "title": "State, Effects & Core Hooks",
+      "description": "Manage local and lifted state, synchronize with external systems via useEffect, reference DOM nodes/values with useRef, and build custom hooks.",
+      "stages": [
+        {
+          "id": "react-p02-s01",
+          "title": "State & Lifting State Up",
+          "topics": [
+            {
+              "id": "react-p02-s01-t01",
+              "title": "useState & Immutable State Updates",
+              "youtube_url": "https://www.youtube.com/watch?v=6wf5dIrryoQ",
+              "youtube_title": "All React Hooks Explained in 2 Hours",
+              "docs_url": "https://react.dev/reference/react/hooks",
+              "docs_title": "React Reference: State Hooks (useState & useReducer)",
+              "subtopics": [
+                {
+                  "id": "react-p02-s01-t01-sub01",
+                  "title": "useState Functional Updaters & Object/Array Immutability",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=6wf5dIrryoQ",
+                  "youtube_title": "All React Hooks Explained in 2 Hours",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "explanation": "useState stores state across renders and schedules a re-render when its setter is called. When computing new state from the previous value or queuing multiple updates in the same handler, use a functional updater (prev => ...). Always return new arrays/objects instead of mutating existing state in place.",
+                  "code_examples": "import { useState } from 'react';\n\nexport function ChecklistCounter() {\n  const [completedIds, setCompletedIds] = useState<string[]>([]);\n\n  const toggleId = (id: string) => {\n    setCompletedIds((prev) =>\n      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]\n    );\n  };\n\n  return (\n    <button onClick={() => toggleId('sub-01')}>\n      Completed: {completedIds.length}\n    </button>\n  );\n}",
+                  "interview_questions": [
+                    "Why does mutating an array with .push() directly on state fail to trigger a re-render?",
+                    "When is prev => prev + 1 required instead of count + 1?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s01-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p02-s01-t01-sub02",
+                  "title": "Lifting State Up & Derived State",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=4Ak2jFEIr9o",
+                  "youtube_title": "All React Hooks Tutorial (+ Building Custom Hooks)",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "docs_title": "React Reference: Managing Component State",
+                  "explanation": "When multiple components depend on the same state, lift that state up to their nearest shared ancestor and pass data/callbacks down via props. Derive computed values (like filtered lists or totals) directly during render rather than copying them into redundant state.",
+                  "code_examples": "import { useState } from 'react';\n\nexport function TopicFilter({ topics }: { topics: string[] }) {\n  const [filter, setFilter] = useState('');\n  const visibleTopics = topics.filter((t) => t.toLowerCase().includes(filter.toLowerCase()));\n\n  return (\n    <div className=\"space-y-2\">\n      <input value={filter} onChange={(e) => setFilter(e.target.value)} placeholder=\"Filter topics...\" />\n      <p className=\"text-xs text-slate-400\">{visibleTopics.length} shown</p>\n    </div>\n  );\n}",
+                  "interview_questions": [
+                    "How do you decide which component should own a piece of state?",
+                    "What problems arise when you mirror props or state into a second useState?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s01-t01-sub01"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "react-p02-s02",
+          "title": "Effects, Refs & Custom Hooks",
+          "topics": [
+            {
+              "id": "react-p02-s02-t01",
+              "title": "useEffect, useRef & Custom Hooks",
+              "youtube_url": "https://www.youtube.com/watch?v=F4XWxbIAcBA",
+              "youtube_title": "useState, useEffect, useContext & Custom Hooks",
+              "docs_url": "https://react.dev/reference/react/hooks",
+              "docs_title": "React Reference: Effect, Ref & Context Hooks",
+              "subtopics": [
+                {
+                  "id": "react-p02-s02-t01-sub01",
+                  "title": "useEffect Dependencies, Cleanup & Race Conditions",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=F4XWxbIAcBA",
+                  "youtube_title": "useState, useEffect, useContext & Custom Hooks",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "explanation": "useEffect synchronizes a component with external systems after commit—such as subscriptions, timers, or network fetches. Include every reactive value referenced inside the effect in its dependency array, and return a cleanup function so stale async results or old listeners do not leak.",
+                  "code_examples": "import { useEffect, useState } from 'react';\n\nexport function LessonLoader({ lessonId }: { lessonId: string }) {\n  const [title, setTitle] = useState('Loading...');\n\n  useEffect(() => {\n    let ignore = false;\n    fetch(`/api/lessons/${encodeURIComponent(lessonId)}`)\n      .then((r) => r.json())\n      .then((data) => {\n        if (!ignore) setTitle(data.title || lessonId);\n      });\n    return () => { ignore = true; };\n  }, [lessonId]);\n\n  return <div>{title}</div>;\n}",
+                  "interview_questions": [
+                    "How does an ignore/cleanup flag prevent out-of-order async race conditions?",
+                    "Why can updating a state variable inside useEffect without proper dependencies cause infinite re-renders?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s02-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p02-s02-t01-sub02",
+                  "title": "useRef for DOM Access & Mutable Non-Render Values",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=6wf5dIrryoQ",
+                  "youtube_title": "All React Hooks Explained in 2 Hours",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "docs_title": "React Reference: Ref Hooks (useRef)",
+                  "explanation": "useRef holds a mutable .current box that survives re-renders without triggering a re-render when mutated. Use it to access imperative DOM methods (like .focus() or .scrollIntoView()) or store IDs/counters that UI rendering does not directly depend on.",
+                  "code_examples": "import { useRef } from 'react';\n\nexport function QuickJumpInput() {\n  const inputRef = useRef<HTMLInputElement>(null);\n\n  return (\n    <div className=\"flex gap-2\">\n      <input ref={inputRef} placeholder=\"Jump to section...\" />\n      <button onClick={() => inputRef.current?.focus()}>Focus</button>\n    </div>\n  );\n}",
+                  "interview_questions": [
+                    "When should you use useRef instead of useState?",
+                    "Why should you avoid reading or writing ref.current during render?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s02-t01-sub03"
+                  ]
+                },
+                {
+                  "id": "react-p02-s02-t01-sub03",
+                  "title": "Building Reusable Custom Hooks",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=4Ak2jFEIr9o",
+                  "youtube_title": "All React Hooks Tutorial (+ Building Custom Hooks)",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "docs_title": "React Reference: Reusing Logic with Custom Hooks",
+                  "explanation": "Custom hooks (named useSomething) extract stateful logic and effects into reusable functions while following the Rules of Hooks. Every component calling a custom hook receives completely independent state instances.",
+                  "code_examples": "import { useState, useEffect } from 'react';\n\nexport function useInterval(callback: () => void, delayMs: number | null) {\n  useEffect(() => {\n    if (delayMs === null) return;\n    const id = window.setInterval(callback, delayMs);\n    return () => window.clearInterval(id);\n  }, [callback, delayMs]);\n}\n\nexport function SessionTimer() {\n  const [seconds, setSeconds] = useState(0);\n  useInterval(() => setSeconds((s) => s + 1), 1000);\n  return <span>{seconds}s</span>;\n}",
+                  "interview_questions": [
+                    "Do two components using the same custom hook share state or have separate state?",
+                    "Why must custom hooks start with the word 'use'?"
+                  ],
+                  "related_subtopics": [
+                    "react-p02-s02-t01-sub01",
+                    "react-p02-s02-t01-sub02"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "react-phase-03",
+      "number": 3,
+      "title": "Context, Reducers, Errors & Performance",
+      "description": "Share state across subtrees, model complex state transitions, catch render errors safely, and optimize re-renders.",
+      "stages": [
+        {
+          "id": "react-p03-s01",
+          "title": "Context, Reducers & Error Boundaries",
+          "topics": [
+            {
+              "id": "react-p03-s01-t01",
+              "title": "useContext, useReducer & Error Boundaries",
+              "youtube_url": "https://www.youtube.com/watch?v=F4XWxbIAcBA",
+              "youtube_title": "useState, useEffect, useContext & Custom Hooks",
+              "docs_url": "https://react.dev/reference/react/hooks",
+              "docs_title": "React Reference: useContext & useReducer",
+              "subtopics": [
+                {
+                  "id": "react-p03-s01-t01-sub01",
+                  "title": "useContext & useReducer for Shared State",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=F4XWxbIAcBA",
+                  "youtube_title": "useState, useEffect, useContext & Custom Hooks",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "explanation": "useContext passes values (such as theme or active roadmap track) deep into the tree without prop drilling through intermediate components. Combining useContext with useReducer centralizes state transitions into pure (state, action) => nextState logic.",
+                  "code_examples": "import React, { createContext, useContext, useReducer } from 'react';\n\ntype Action = { type: 'inc' } | { type: 'reset' };\nfunction counterReducer(state: number, action: Action): number {\n  if (action.type === 'inc') return state + 1;\n  if (action.type === 'reset') return 0;\n  return state;\n}\n\nconst CounterCtx = createContext<{ count: number; dispatch: React.Dispatch<Action> } | null>(null);\n\nexport function CounterProvider({ children }: { children: React.ReactNode }) {\n  const [count, dispatch] = useReducer(counterReducer, 0);\n  return <CounterCtx.Provider value={{ count, dispatch }}>{children}</CounterCtx.Provider>;\n}\n\nexport function useCounter() {\n  const ctx = useContext(CounterCtx);\n  if (!ctx) throw new Error('useCounter requires CounterProvider');\n  return ctx;\n}",
+                  "interview_questions": [
+                    "How does useReducer differ from useState for multi-step state transitions?",
+                    "Why should reducer functions remain pure without side effects?"
+                  ],
+                  "related_subtopics": [
+                    "react-p03-s01-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p03-s01-t01-sub02",
+                  "title": "Error Boundaries & Defensive UI Rendering",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=6wf5dIrryoQ",
+                  "youtube_title": "All React Hooks Explained in 2 Hours",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "docs_title": "React Reference: Resilient UI & Error Handling",
+                  "explanation": "Error boundaries wrap subtrees to catch rendering and lifecycle errors and render a recovery fallback instead of blanking the whole page. Keep in mind they do not catch errors inside event handlers or unawaited async callbacks—handle those with try/catch or state.",
+                  "code_examples": "import React from 'react';\n\ninterface BoundaryState { hasError: boolean }\n\nexport class PanelErrorBoundary extends React.Component<{ children: React.ReactNode }, BoundaryState> {\n  state: BoundaryState = { hasError: false };\n\n  static getDerivedStateFromError(): BoundaryState {\n    return { hasError: true };\n  }\n\n  render() {\n    if (this.state.hasError) {\n      return <div className=\"p-4 rounded border border-rose-500/40 text-rose-300\">Panel failed to render.</div>;\n    }\n    return this.props.children;\n  }\n}",
+                  "interview_questions": [
+                    "Which errors are not caught by an Error Boundary?",
+                    "Why is placing an error boundary around a specific feature/tab helpful?"
+                  ],
+                  "related_subtopics": [
+                    "react-p03-s02-t01-sub01"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "react-p03-s02",
+          "title": "Render Optimization & Code Splitting",
+          "topics": [
+            {
+              "id": "react-p03-s02-t01",
+              "title": "Memoization, Lazy Loading & Suspense",
+              "youtube_url": "https://www.youtube.com/watch?v=0-hl7me5dk4",
+              "youtube_title": "React Memo, useMemo and useCallback Hook in React",
+              "docs_url": "https://react.dev/reference/react/hooks",
+              "docs_title": "React Reference: Performance & Memoization Hooks",
+              "subtopics": [
+                {
+                  "id": "react-p03-s02-t01-sub01",
+                  "title": "React.memo, useMemo & useCallback",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=0-hl7me5dk4",
+                  "youtube_title": "React Memo, useMemo and useCallback Hook in React",
+                  "docs_url": "https://react.dev/reference/react/hooks",
+                  "explanation": "React.memo skips re-rendering a pure child component when its props are shallowly equal. useMemo memoizes expensive derived calculations, and useCallback preserves function identity across renders—measure with profiler tools first so you avoid unnecessary complexity.",
+                  "code_examples": "import React, { useMemo, useState, useCallback } from 'react';\n\nconst ActionButton = React.memo(function ActionButton({ onAction, label }: { onAction: () => void; label: string }) {\n  return <button onClick={onAction}>{label}</button>;\n});\n\nexport function SummaryWidget({ values }: { values: number[] }) {\n  const [count, setCount] = useState(0);\n  const sum = useMemo(() => values.reduce((acc, n) => acc + n, 0), [values]);\n  const increment = useCallback(() => setCount((c) => c + 1), []);\n\n  return <ActionButton onAction={increment} label={`Total: ${sum} | Clicked: ${count}`} />;\n}",
+                  "interview_questions": [
+                    "Why does passing a new inline arrow function defeat React.memo without useCallback?",
+                    "When can useMemo or useCallback hurt rather than help?"
+                  ],
+                  "related_subtopics": [
+                    "react-p03-s02-t01-sub02"
+                  ]
+                },
+                {
+                  "id": "react-p03-s02-t01-sub02",
+                  "title": "Code Splitting with React.lazy & Suspense",
+                  "visualizer_type": null,
+                  "youtube_url": "https://www.youtube.com/watch?v=FlBvMAc1U_Q",
+                  "youtube_title": "memo useMemo useCallback | Optimize React Performance",
+                  "docs_url": "https://react.dev/reference/react/Fragment",
+                  "docs_title": "React Reference: Component Rendering & Lazy Views",
+                  "explanation": "Splitting heavy tabs or large visualizers into separate chunks with React.lazy reduces initial bundle size. Wrapping lazy components in <Suspense fallback={...}> displays a loading indicator while the chunk downloads.",
+                  "code_examples": "import React, { Suspense, lazy } from 'react';\n\nconst HeavyAnalyticsView = lazy(() => import('./HeavyAnalyticsView'));\n\nexport function AnalyticsTab({ open }: { open: boolean }) {\n  if (!open) return null;\n  return (\n    <Suspense fallback={<div className=\"text-xs text-slate-400\">Loading module...</div>}>\n      <HeavyAnalyticsView />\n    </Suspense>\n  );\n}",
+                  "interview_questions": [
+                    "How does lazy loading improve initial page load time?",
+                    "What does the fallback prop in <Suspense> render while waiting?"
+                  ],
+                  "related_subtopics": [
+                    "react-p03-s02-t01-sub01"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
