@@ -26,6 +26,16 @@ export function setAuthToken(token: string | null) {
   }
 }
 
+async function fetchWithTimeout(url: string, init: RequestInit, timeoutMs: number): Promise<Response> {
+  const controller = new AbortController();
+  const timeoutId = window.setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...init, signal: controller.signal });
+  } finally {
+    window.clearTimeout(timeoutId);
+  }
+}
+
 async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   const token = getAuthToken();
   const headers: Record<string, string> = {
@@ -36,23 +46,27 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const controller = new AbortController();
-  const timeoutId = window.setTimeout(() => controller.abort(), 65000);
+  let res: Response | null = null;
+  let lastErr: any = null;
 
-  let res: Response;
-  try {
-    res = await fetch(`${API_BASE}${path}`, {
-      ...init,
-      headers,
-      signal: controller.signal,
-    });
-  } catch (err: any) {
-    if (err?.name === 'AbortError') {
-      throw new Error(`Request timed out connecting to ${API_BASE}. Is the backend running?`);
+  // Retry once on network/cold-start timeout (Render free tier takes ~50s to wake up)
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      res = await fetchWithTimeout(`${API_BASE}${path}`, { ...init, headers }, 75000);
+      break;
+    } catch (err: any) {
+      lastErr = err;
+      if (attempt === 0) {
+        await new Promise((r) => window.setTimeout(r, 2500));
+      }
     }
-    throw new Error(`Cannot reach backend at ${API_BASE}. Check if uvicorn is running.`);
-  } finally {
-    window.clearTimeout(timeoutId);
+  }
+
+  if (!res) {
+    if (lastErr?.name === 'AbortError') {
+      throw new Error(`Server at ${API_BASE} took too long to wake up. Please try again.`);
+    }
+    throw new Error(`Backend is waking up at ${API_BASE}. Wait 10 seconds and try again.`);
   }
 
   if (res.status === 401 && !path.startsWith('/api/auth/')) {
