@@ -1,4 +1,17 @@
 ﻿const API_BASE_URL = ((import.meta as any).env?.VITE_API_BASE_URL || 'http://127.0.0.1:8000').trim().replace(/\/+$/, '');
+
+const getAuthHeaders = (includeJson = false): Record<string, string> => {
+  const headers: Record<string, string> = {};
+  if (includeJson) {
+    headers["Content-Type"] = "application/json";
+  }
+  const token = typeof window !== "undefined" ? window.localStorage.getItem("ml_journey_auth_token") : null;
+  if (token) {
+    headers["Authorization"] = `Bearer ${token}`;
+  }
+  return headers;
+};
+
 import React, { useState, useEffect, useRef } from 'react';
 import {
   Play,
@@ -340,7 +353,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
     try {
       const startRes = await fetch(`${API_BASE_URL}/api/terminal/start`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: getAuthHeaders(true),
         body: JSON.stringify({ code }),
       });
       if (!startRes.ok) {
@@ -351,7 +364,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
 
       pollTimerRef.current = window.setInterval(async () => {
         try {
-          const pollRes = await fetch(`${API_BASE_URL}/api/terminal/poll/${session_id}`);
+          const pollRes = await fetch(`${API_BASE_URL}/api/terminal/poll/${session_id}`, { headers: getAuthHeaders(false) });
           const data = await pollRes.json();
           if (data.output) {
             setStdout((prev) => prev + data.output);
@@ -412,7 +425,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
 
       const execRes = await fetch(`${API_BASE_URL}/api/execute-python`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: getAuthHeaders(true),
         body: JSON.stringify({ code: harness, stdin_input: '' }),
       });
 
@@ -463,7 +476,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
     setTerminalInput('');
     await fetch(`${API_BASE_URL}/api/terminal/input`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: getAuthHeaders(true),
       body: JSON.stringify({ session_id: sessionId, line }),
     });
   };
