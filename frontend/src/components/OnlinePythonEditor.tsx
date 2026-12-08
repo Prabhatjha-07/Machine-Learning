@@ -365,6 +365,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
       pollTimerRef.current = window.setInterval(async () => {
         try {
           const pollRes = await fetch(`${API_BASE_URL}/api/terminal/poll/${session_id}`, { headers: getAuthHeaders(false) });
+          if (!pollRes.ok) { throw new Error(`Poll HTTP ${pollRes.status}`); }
           const data = await pollRes.json();
           if (data.output) {
             setStdout((prev) => prev + data.output);
@@ -376,7 +377,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
             setExecMs(Math.round((performance.now() - runStartRef.current) * 10) / 10);
           }
         } catch (err: any) {
-          setStderr((prev) => prev || Terminal polling stopped: );
+          setStderr((prev) => prev || `Terminal polling stopped: ${err?.message || 'Unknown error'}`);
           clearPoll();
           setSessionId(null);
           setRunning(false);
