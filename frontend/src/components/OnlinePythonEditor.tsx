@@ -1,3 +1,4 @@
+﻿const API_BASE_URL = ((import.meta as any).env?.VITE_API_BASE_URL || 'http://127.0.0.1:8000').trim().replace(/\/+$/, '');
 import React, { useState, useEffect, useRef } from 'react';
 import {
   Play,
@@ -337,7 +338,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
     runStartRef.current = performance.now();
 
     try {
-      const startRes = await fetch('/api/terminal/start', {
+      const startRes = await fetch(`/api/terminal/start`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ code }),
@@ -409,7 +410,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
         JSON.stringify(collectedInputs)
       );
 
-      const execRes = await fetch('/api/execute-python', {
+      const execRes = await fetch(`/api/execute-python`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ code: harness, stdin_input: '' }),
@@ -460,7 +461,7 @@ export const OnlinePythonEditor: React.FC<Props> = ({
     const line = terminalInput;
     setStdout((prev) => prev + line + '\n');
     setTerminalInput('');
-    await fetch('/api/terminal/input', {
+    await fetch(`/api/terminal/input`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ session_id: sessionId, line }),
