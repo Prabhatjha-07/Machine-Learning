@@ -1,9 +1,8 @@
-import React, { useState, useEffect, useCallback } from 'react';
+﻿import React, { useState, useEffect, useCallback } from 'react';
 import {
   LayoutDashboard,
   Map as MapIcon,
   Atom,
-  FolderGit2,
   RotateCcw,
   Code2,
   BarChart3,
@@ -12,6 +11,7 @@ import {
   Sparkles,
   Eye,
   LogOut,
+  FolderGit2,
 } from 'lucide-react';
 import { api, AuthUser, getAuthToken } from './api/client';
 import {
@@ -415,7 +415,11 @@ export default function App() {
             />
           )}
           {activeTab === 'projects' && (
-            <ProjectsHubPage projects={projects} onRefresh={loadAllData} onNotify={notify} />
+            <ProjectsHubPage
+              projects={projects}
+              onRefresh={loadAllData}
+              onNotify={notify}
+            />
           )}
           {activeTab === 'revision' && (
             <RevisionHubPage
@@ -426,7 +430,11 @@ export default function App() {
             />
           )}
           {activeTab === 'practice' && (
-            <CodingPracticePage challenges={challenges} onRefresh={loadAllData} onNotify={notify} />
+            <CodingPracticePage
+              challenges={challenges}
+              onRefresh={loadAllData}
+              onNotify={notify}
+            />
           )}
           {activeTab === 'analytics' && (
             <AnalyticsSettingsPage

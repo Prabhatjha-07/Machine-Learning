@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { ArrowLeft, ArrowRight, Bookmark, CheckCircle2, RotateCcw, ExternalLink, Youtube, BookOpen, Code2, AlertTriangle, HelpCircle, Save, ChevronRight, Layers, Sparkles } from 'lucide-react';
 import { api } from '../api/client';
 import { SubtopicDetail, SubtopicStatus } from '../types/roadmap';
@@ -135,7 +135,7 @@ export const SubtopicDetailPage: React.FC<Props> = ({ subtopicId, onSelectSubtop
       <div className="p-6 rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-slate-800 space-y-3">
         <div className="flex items-center justify-between">
           <h2 className="text-base font-bold flex items-center gap-2"><Code2 className="w-4 h-4 text-emerald-500" /> Python Implementation Example</h2>
-          <button onClick={() => { navigator.clipboard.writeText(data.code_examples); onNotify('Code copied'); }} className="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800">Copy Code</button>
+          <button onClick={() => { navigator.clipboard.writeText(data.code_examples || ""); onNotify('Code copied'); }} className="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800">Copy Code</button>
         </div>
         <pre className="p-4 rounded-xl bg-slate-950 text-emerald-300 font-mono text-xs sm:text-sm overflow-x-auto leading-relaxed"><code>{data.code_examples}</code></pre>
       </div>
@@ -178,3 +178,4 @@ export const SubtopicDetailPage: React.FC<Props> = ({ subtopicId, onSelectSubtop
     </div>
   );
 };
+

@@ -1,4 +1,9 @@
-﻿const API_BASE =
+﻿import type { RoadmapHierarchy, SubtopicSummary } from '../types/roadmap';
+
+export type { RoadmapHierarchy, SubtopicSummary };
+export type RoadmapResponse = RoadmapHierarchy;
+
+const API_BASE =
   (import.meta as any).env?.VITE_API_BASE_URL?.trim() || 'http://127.0.0.1:8000';
 
 const TOKEN_STORAGE_KEY = 'ml_journey_auth_token';
@@ -96,12 +101,17 @@ export const api = {
     setAuthToken(null);
   },
 
-  getRoadmap(track: 'ml' | 'react' = 'ml') {
-    return request<any>(`/api/roadmap?track=${encodeURIComponent(track)}`);
+  getRoadmap(track: 'ml' | 'react' | 'reactjs' = 'ml') {
+    const normalized = track === 'reactjs' ? 'react' : track;
+    return request<any>(`/api/roadmap?track=${encodeURIComponent(normalized)}`);
   },
 
   getSubtopicDetail(subtopicId: string) {
     return request<any>(`/api/subtopics/${encodeURIComponent(subtopicId)}`);
+  },
+
+  getSubtopic(subtopicId: string) {
+    return this.getSubtopicDetail(subtopicId);
   },
 
   updateSubtopicProgress(
@@ -151,8 +161,12 @@ export const api = {
     return request<any[]>('/api/revision');
   },
 
+  getRevision() {
+    return this.getRevisionItems();
+  },
+
   logStudySession(payload: {
-    subtopic_id?: string;
+    subtopic_id?: string | null;
     subtopic_title?: string;
     duration_seconds: number;
     study_date?: string;
@@ -160,7 +174,10 @@ export const api = {
   }) {
     return request<any>('/api/study-sessions', {
       method: 'POST',
-      body: JSON.stringify(payload),
+      body: JSON.stringify({
+        ...payload,
+        subtopic_id: payload.subtopic_id ?? undefined,
+      }),
     });
   },
 
@@ -183,10 +200,31 @@ export const api = {
     return request<any>('/api/export');
   },
 
+  exportData() {
+    return this.exportAll();
+  },
+
   restoreAll(data: any) {
     return request<any>('/api/restore', {
       method: 'POST',
       body: JSON.stringify({ data }),
+    });
+  },
+
+  restoreData(data: any) {
+    return this.restoreAll(data);
+  },
+
+  triggerBackup() {
+    return request<any>('/api/backup/now', {
+      method: 'POST',
+    });
+  },
+
+  executePython(code: string, stdinInput = '') {
+    return request<any>('/api/execute-python', {
+      method: 'POST',
+      body: JSON.stringify({ code, stdin_input: stdinInput }),
     });
   },
 };

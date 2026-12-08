@@ -62,9 +62,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
   return (
     <div className="space-y-6 pb-10">
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
-        {/* Left / Main Column: Active Lesson, KPIs, Phase Progress & Skills */}
         <div className="xl:col-span-8 space-y-6">
-          {/* Hero Current Position Banner */}
           <div className="rounded-2xl bg-gradient-to-r from-indigo-950/90 via-[#121829] to-emerald-950/80 border border-indigo-500/30 p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4 shadow-xl">
             <div className="space-y-1.5">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/20 text-indigo-300 border border-indigo-400/30">
@@ -100,7 +98,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             </div>
           </div>
 
-          {/* KPI Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="rounded-2xl bg-white dark:bg-[#111622] border border-slate-200 dark:border-slate-800 p-5">
               <div className="flex items-center justify-between text-xs text-slate-400 font-semibold mb-2">
@@ -157,7 +154,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
             </div>
           </div>
 
-          {/* Phase Progress Breakdown & Skills */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="lg:col-span-2 rounded-2xl bg-white dark:bg-[#111622] border border-slate-200 dark:border-slate-800 p-6 space-y-4">
               <div className="flex items-center justify-between">
@@ -224,7 +220,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
           </div>
         </div>
 
-        {/* Right Column: Monthly Streak & Progress Card */}
         <div className="xl:col-span-4">
           <StudyStreakCard
             userName={userName || data?.user?.display_name || 'Prabhat'}

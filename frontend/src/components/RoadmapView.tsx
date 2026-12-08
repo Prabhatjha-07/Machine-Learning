@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+﻿import React, { useEffect, useState } from 'react';
 import {
   Bookmark,
   CheckCircle2,
@@ -49,9 +49,9 @@ export const RoadmapView: React.FC<Props> = ({ track, onSelectSubtopic, onNotify
       setData(res);
       const initialPhases: Record<string, boolean> = {};
       const initialStages: Record<string, boolean> = {};
-      res.phases.forEach((p, pIdx) => {
+      res.phases.forEach((p: any, pIdx: number) => {
         initialPhases[p.id] = pIdx === 0;
-        p.stages.forEach((s, sIdx) => {
+        p.stages.forEach((s: any, sIdx: number) => {
           initialStages[s.id] = pIdx === 0 && sIdx === 0;
         });
       });
