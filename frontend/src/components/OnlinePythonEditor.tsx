@@ -375,7 +375,8 @@ export const OnlinePythonEditor: React.FC<Props> = ({
             setRunning(false);
             setExecMs(Math.round((performance.now() - runStartRef.current) * 10) / 10);
           }
-        } catch {
+        } catch (err: any) {
+          setStderr((prev) => prev || Terminal polling stopped: );
           clearPoll();
           setSessionId(null);
           setRunning(false);
