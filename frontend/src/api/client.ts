@@ -49,7 +49,6 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   let res: Response | null = null;
   let lastErr: any = null;
 
-  // Retry once on network/cold-start timeout (Render free tier takes ~50s to wake up)
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       res = await fetchWithTimeout(`${API_BASE}${path}`, { ...init, headers }, 75000);
@@ -147,6 +146,10 @@ export const api = {
 
   getDashboard() {
     return request<any>('/api/dashboard');
+  },
+
+  getWorkloadPlan() {
+    return request<any>('/api/workload-plan');
   },
 
   getProjects() {

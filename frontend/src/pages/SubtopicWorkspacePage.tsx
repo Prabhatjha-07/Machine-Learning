@@ -13,6 +13,8 @@ import {
   Youtube,
   ExternalLink,
   FileText,
+  CheckSquare,
+  Layers,
 } from 'lucide-react';
 import { api } from '../api/client';
 import { SubtopicDetail } from '../types/roadmap';
@@ -45,33 +47,46 @@ export const SubtopicWorkspacePage: React.FC<Props> = ({
     completed_at: null,
   };
 
+  const subAny = subtopic as any;
+  const priorityTier: number = subAny?.priority_tier ?? 1;
+  const estimatedHours: number = subAny?.estimated_hours ?? 3.0;
+  const difficultyLevel: string = subAny?.difficulty_level ?? 'Beginner';
+  const completionCriteria: string[] = Array.isArray(subAny?.completion_criteria)
+    ? subAny.completion_criteria
+    : [];
+  const prerequisiteDetails: { id: string; title: string }[] = Array.isArray(
+    subAny?.prerequisite_details
+  )
+    ? subAny.prerequisite_details
+    : [];
+
   const interviewQuestions = Array.isArray(subtopic?.interview_questions)
     ? subtopic.interview_questions
     : [];
 
-  const relatedDetails = Array.isArray((subtopic as any)?.related_details)
-    ? (subtopic as any).related_details
+  const relatedDetails = Array.isArray(subAny?.related_details)
+    ? subAny.related_details
     : [];
 
   const starterCode =
     typeof subtopic?.code_examples === 'string' ? subtopic.code_examples : '';
 
   const youtubeUrl =
-    typeof (subtopic as any)?.youtube_url === 'string'
-      ? (subtopic as any).youtube_url.trim()
+    typeof subAny?.youtube_url === 'string'
+      ? subAny.youtube_url.trim()
       : '';
   const youtubeTitle =
-    typeof (subtopic as any)?.youtube_title === 'string' && (subtopic as any).youtube_title.trim()
-      ? (subtopic as any).youtube_title.trim()
+    typeof subAny?.youtube_title === 'string' && subAny.youtube_title.trim()
+      ? subAny.youtube_title.trim()
       : `${subtopic?.title || 'Topic'} — Video Guide`;
 
   const docsUrl =
-    typeof (subtopic as any)?.docs_url === 'string'
-      ? (subtopic as any).docs_url.trim()
+    typeof subAny?.docs_url === 'string'
+      ? subAny.docs_url.trim()
       : '';
   const docsTitle =
-    typeof (subtopic as any)?.docs_title === 'string' && (subtopic as any).docs_title.trim()
-      ? (subtopic as any).docs_title.trim()
+    typeof subAny?.docs_title === 'string' && subAny.docs_title.trim()
+      ? subAny.docs_title.trim()
       : 'Official Documentation';
 
   const [status, setStatus] = useState<string>(safeProgress.status || 'Not Started');
@@ -141,6 +156,20 @@ export const SubtopicWorkspacePage: React.FC<Props> = ({
   const isReactSubtopic =
     typeof subtopic?.id === 'string' && subtopic.id.startsWith('react-');
 
+  const tierLabel =
+    priorityTier === 1
+      ? 'Tier 1 • Core Employability'
+      : priorityTier === 2
+      ? 'Tier 2 • Secondary Differentiation'
+      : 'Tier 3 • Optional Stretch';
+
+  const tierStyle =
+    priorityTier === 1
+      ? 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300'
+      : priorityTier === 2
+      ? 'bg-indigo-500/15 border-indigo-500/30 text-indigo-300'
+      : 'bg-amber-500/15 border-amber-500/30 text-amber-300';
+
   return (
     <div className="space-y-6 pb-12">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -185,12 +214,22 @@ export const SubtopicWorkspacePage: React.FC<Props> = ({
       </div>
 
       <div className="p-6 rounded-2xl bg-white dark:bg-[#111622] border border-slate-200 dark:border-slate-800 space-y-4">
-        <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-indigo-400">
-          <span>Phase {subtopic.phase_number ?? 1}: {subtopic.phase_title ?? ''}</span>
-          <span>•</span>
-          <span>{subtopic.stage_title ?? ''}</span>
-          <span>•</span>
-          <span>{subtopic.topic_title ?? ''}</span>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-indigo-400">
+            <span>Phase {subtopic.phase_number ?? 1}: {subtopic.phase_title ?? ''}</span>
+            <span>•</span>
+            <span>{subtopic.stage_title ?? ''}</span>
+            <span>•</span>
+            <span>{subtopic.topic_title ?? ''}</span>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className={`px-2.5 py-1 rounded-lg border text-[11px] font-bold flex items-center gap-1 ${tierStyle}`}>
+              <Layers className="w-3 h-3" /> {tierLabel}
+            </span>
+            <span className="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 text-[11px] font-mono">
+              Est. {estimatedHours}h • {difficultyLevel}
+            </span>
+          </div>
         </div>
 
         <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
@@ -200,6 +239,34 @@ export const SubtopicWorkspacePage: React.FC<Props> = ({
         <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           {subtopic.explanation || ''}
         </p>
+
+        {completionCriteria.length > 0 && (
+          <div className="p-4 rounded-xl bg-emerald-950/20 border border-emerald-500/25 space-y-2">
+            <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-300">
+              <CheckSquare className="w-3.5 h-3.5" /> Mastery & Completion Criteria
+            </div>
+            <ul className="space-y-1.5 text-xs text-slate-200 list-disc list-inside">
+              {completionCriteria.map((crit, i) => (
+                <li key={i}>{crit}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {prerequisiteDetails.length > 0 && (
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="font-semibold text-slate-400">Prerequisites:</span>
+            {prerequisiteDetails.map((pre) => (
+              <button
+                key={pre.id}
+                onClick={() => onSelectSubtopic(pre.id)}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-indigo-300 font-medium transition"
+              >
+                {pre.title}
+              </button>
+            ))}
+          </div>
+        )}
 
         {(youtubeUrl || docsUrl) && (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

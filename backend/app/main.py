@@ -8,7 +8,6 @@ import time
 import uuid
 from datetime import datetime, date, timedelta
 from typing import Dict, Any, List
-from app.tier_planner import compute_study_capacity
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -29,6 +28,7 @@ from app.schemas import (
     RestorePayload,
 )
 from app.auth import hash_password, verify_password, create_access_token, get_current_user
+from app.tier_planner import classify_priority_tier, compute_study_capacity, adjust_workload_by_tier
 
 Base.metadata.create_all(bind=engine)
 run_schema_migrations()
@@ -39,7 +39,7 @@ CORS_ORIGINS = [
     if origin.strip()
 ]
 
-app = FastAPI(title="MY ML JOURNEY API", version="3.0.0")
+app = FastAPI(title="MY ML JOURNEY API", version="3.1.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=CORS_ORIGINS or ["*"],
@@ -96,6 +96,20 @@ def _index_roadmap(roadmap_obj: Dict[str, Any], collect_ordered: bool = False):
                 for sub in topic["subtopics"]:
                     vis = sub.get("visualizer_type") or infer_visualizer_type(phase["id"], topic["id"], sub["title"])
                     sub["visualizer_type"] = vis
+                    tier = classify_priority_tier(sub["title"], sub.get("priority_tier"))
+                    sub["priority_tier"] = tier
+                    est_hours = sub.get("estimated_hours") if sub.get("estimated_hours") is not None else 3.0
+                    sub["estimated_hours"] = est_hours
+                    difficulty = sub.get("difficulty_level") or (
+                        "Beginner" if tier == 1 else ("Intermediate" if tier == 2 else "Advanced")
+                    )
+                    sub["difficulty_level"] = difficulty
+                    criteria = sub.get("completion_criteria") or [
+                        f"Implement working code examples for {sub['title']} without copy-pasting.",
+                        "Pass verification exercises and explain trade-offs aloud.",
+                    ]
+                    sub["completion_criteria"] = criteria
+
                     yt_url = sub.get("youtube_url") or sub.get("video_url") or topic_yt_url
                     yt_title = sub.get("youtube_title") or topic_yt_title
                     docs_url = sub.get("docs_url") or topic_docs_url
@@ -103,6 +117,10 @@ def _index_roadmap(roadmap_obj: Dict[str, Any], collect_ordered: bool = False):
                     entry = {
                         **sub,
                         "visualizer_type": vis,
+                        "priority_tier": tier,
+                        "estimated_hours": est_hours,
+                        "difficulty_level": difficulty,
+                        "completion_criteria": criteria,
                         "youtube_url": yt_url,
                         "youtube_title": yt_title,
                         "docs_url": docs_url,
@@ -216,6 +234,34 @@ def get_me(current_user: User = Depends(get_current_user), db: Session = Depends
     }
 
 
+def build_tier_progress(db: Session, user_id: int) -> Dict[str, Any]:
+    rows = {
+        r.subtopic_id: r.status
+        for r in db.query(SubtopicProgress).filter(SubtopicProgress.user_id == user_id).all()
+    }
+    counts = {1: [0, 0, 0.0, 0.0], 2: [0, 0, 0.0, 0.0], 3: [0, 0, 0.0, 0.0]}
+    for sub in ORDERED_SUBTOPICS:
+        t = int(sub.get("priority_tier") or 1)
+        if t not in counts:
+            t = 1
+        est = float(sub.get("estimated_hours") or 0.0)
+        counts[t][1] += 1
+        counts[t][3] += est
+        if rows.get(sub["id"]) == "Completed":
+            counts[t][0] += 1
+            counts[t][2] += est
+    return {
+        f"tier_{k}": {
+            "completed": counts[k][0],
+            "total": counts[k][1],
+            "pct": round((counts[k][0] / counts[k][1]) * 100, 1) if counts[k][1] else 0.0,
+            "completed_hours": round(counts[k][2], 1),
+            "total_hours": round(counts[k][3], 1),
+        }
+        for k in (1, 2, 3)
+    }
+
+
 def compute_hierarchy_progress(
     db: Session,
     user_id: int,
@@ -261,6 +307,14 @@ def compute_hierarchy_progress(
                         revision_count += 1
                     if bookmarked:
                         bookmarked_count += 1
+
+                    prereqs = sub.get("prerequisites", [])
+                    prereqs_met = all(
+                        progress_rows.get(pid) is not None and progress_rows[pid].status == "Completed"
+                        for pid in prereqs
+                        if pid in SUBTOPIC_INDEX
+                    )
+
                     sub_summaries.append({
                         "id": sub["id"],
                         "title": sub["title"],
@@ -274,6 +328,12 @@ def compute_hierarchy_progress(
                         "time_spent_seconds": rec.time_spent_seconds if rec else 0,
                         "has_notes": bool(rec and rec.notes.strip()),
                         "has_saved_code": bool(rec and rec.saved_code.strip()),
+                        "priority_tier": sub.get("priority_tier", 1),
+                        "estimated_hours": sub.get("estimated_hours", 3.0),
+                        "difficulty_level": sub.get("difficulty_level", "Beginner"),
+                        "completion_criteria": sub.get("completion_criteria", []),
+                        "prerequisites": prereqs,
+                        "prerequisites_met": prereqs_met,
                     })
                 t_pct = round((t_completed / t_total) * 100, 1) if t_total else 0.0
                 t_status = "Completed" if (t_total > 0 and t_completed == t_total) else ("In Progress" if t_completed > 0 else "Not Started")
@@ -330,6 +390,7 @@ def compute_hierarchy_progress(
             "total_subtopics": total_subtopics,
             "completion_pct": overall_pct,
         },
+        "tier_progress": build_tier_progress(db, user_id),
         "phases": phases_summary,
     }
 
@@ -496,6 +557,38 @@ def get_reactjs_roadmap(
     return compute_hierarchy_progress(db, current_user.id, REACTJS_ROADMAP_DATA)
 
 
+@app.get("/api/workload-plan")
+def get_workload_plan(
+    current_user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    ensure_user_seeded(db, current_user.id)
+    settings = db.query(LearnerSettings).filter(LearnerSettings.user_id == current_user.id).first()
+    progress_map = {
+        r.subtopic_id: r.status
+        for r in db.query(SubtopicProgress).filter(SubtopicProgress.user_id == current_user.id).all()
+    }
+    remaining_items = [
+        {
+            "id": item["id"],
+            "title": item["title"],
+            "phase_number": item["phase_number"],
+            "phase_title": item["phase_title"],
+            "priority_tier": item.get("priority_tier", 1),
+            "estimated_hours": item.get("estimated_hours", 3.0),
+        }
+        for item in ORDERED_SUBTOPICS
+        if progress_map.get(item["id"], "Not Started") != "Completed"
+    ]
+    cap = compute_study_capacity(
+        getattr(settings, "weekday_study_hours", None),
+        getattr(settings, "weekend_study_hours", None),
+    )
+    grad_date = getattr(settings, "graduation_date", "2027-08-27") or "2027-08-27"
+    plan = adjust_workload_by_tier(remaining_items, cap.get("estimated_monthly_study_hours"), grad_date)
+    return {"capacity": cap, "plan": plan}
+
+
 @app.get("/api/subtopics/{subtopic_id}")
 def get_subtopic_detail(
     subtopic_id: str,
@@ -534,9 +627,15 @@ def get_subtopic_detail(
         for rid in sub_data.get("related_subtopics", [])
         if rid in SUBTOPIC_INDEX
     ]
+    prerequisite_details = [
+        {"id": pid, "title": SUBTOPIC_INDEX[pid]["title"]}
+        for pid in sub_data.get("prerequisites", [])
+        if pid in SUBTOPIC_INDEX
+    ]
     return {
         **sub_data,
         "related_details": related_details,
+        "prerequisite_details": prerequisite_details,
         "progress": {
             "status": rec.status,
             "bookmarked": rec.bookmarked,
@@ -618,27 +717,6 @@ def update_subtopic_progress(
 
 
 @app.get("/api/dashboard")
-
-def build_tier_progress(db):
-    from app.models import SubtopicProgress
-    rows = {r.subtopic_id: r.status for r in db.query(SubtopicProgress).all()}
-    counts = {1: [0, 0], 2: [0, 0], 3: [0, 0]}
-    for sub in ORDERED_SUBTOPICS:
-        t = int(sub.get("priority_tier") or 1)
-        if t not in counts:
-            t = 1
-        counts[t][1] += 1
-        if rows.get(sub["id"]) == "Completed":
-            counts[t][0] += 1
-    return {
-        f"tier_{k}": {
-            "completed": counts[k][0],
-            "total": counts[k][1],
-            "pct": round((counts[k][0] / counts[k][1]) * 100, 1) if counts[k][1] else 0.0,
-        }
-        for k in (1, 2, 3)
-    }
-
 def get_dashboard(
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
@@ -688,6 +766,12 @@ def get_dashboard(
             "display_name": current_user.display_name,
         },
         "overall": hierarchy["overall"],
+        "tier_progress": hierarchy["tier_progress"],
+        "graduation_date": getattr(settings, "graduation_date", "2027-08-27") or "2027-08-27",
+        "study_capacity": compute_study_capacity(
+            getattr(settings, "weekday_study_hours", None),
+            getattr(settings, "weekend_study_hours", None),
+        ),
         "current_position": {
             "phase_id": next_sub["phase_id"],
             "phase_number": next_sub["phase_number"],
@@ -724,10 +808,7 @@ def get_dashboard(
                 "status": p["status"],
             }
             for p in hierarchy["phases"]
-        ],,
-        "graduation_date": getattr(settings, "graduation_date", "2027-08-27"),
-        "study_capacity": compute_study_capacity(getattr(settings, "weekday_study_hours", None), getattr(settings, "weekend_study_hours", None)),
-        "tier_progress": build_tier_progress(db)
+        ],
     }
 
 
@@ -973,6 +1054,9 @@ def get_settings(
         "target_daily_minutes": s.target_daily_minutes,
         "theme": s.theme,
         "last_active_subtopic_id": s.last_active_subtopic_id,
+        "graduation_date": getattr(s, "graduation_date", "2027-08-27") or "2027-08-27",
+        "weekday_study_hours": getattr(s, "weekday_study_hours", None),
+        "weekend_study_hours": getattr(s, "weekend_study_hours", None),
         "backups": backups[:15],
     }
 
@@ -1009,6 +1093,9 @@ def export_all_records(
             "target_daily_minutes": settings.target_daily_minutes,
             "theme": settings.theme,
             "last_active_subtopic_id": settings.last_active_subtopic_id,
+            "graduation_date": getattr(settings, "graduation_date", "2027-08-27"),
+            "weekday_study_hours": getattr(settings, "weekday_study_hours", None),
+            "weekend_study_hours": getattr(settings, "weekend_study_hours", None),
         },
         "subtopic_progress": [
             {

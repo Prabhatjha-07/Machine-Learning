@@ -273,7 +273,11 @@ export default function App() {
     { key: 'reactjs', label: 'React.js Roadmap', icon: <Atom className="w-4 h-4" /> },
     { key: 'visualizer', label: 'Concept Visualizer', icon: <Eye className="w-4 h-4" /> },
     { key: 'practice', label: 'Python Compiler', icon: <Code2 className="w-4 h-4" /> },
-    { key: 'projects', label: 'Projects (9)', icon: <FolderGit2 className="w-4 h-4" /> },
+    {
+      key: 'projects',
+      label: `Projects (${projects.length || 13})`,
+      icon: <FolderGit2 className="w-4 h-4" />,
+    },
     {
       key: 'revision',
       label: 'Revision Hub',
@@ -382,6 +386,7 @@ export default function App() {
               userName={currentUser.display_name}
               onSelectSubtopic={handleSelectSubtopic}
               onNavigateTab={(t) => setActiveTab(t as TabKey)}
+              onRefresh={loadAllData}
             />
           )}
           {activeTab === 'roadmap' && (

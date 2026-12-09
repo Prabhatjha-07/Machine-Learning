@@ -139,7 +139,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for What is Python? and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub02",
@@ -198,7 +199,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Variables and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub03",
@@ -257,7 +259,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Variable naming conventions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub04",
@@ -316,7 +319,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Integer and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub05",
@@ -375,7 +379,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Float and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub06",
@@ -434,7 +439,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub07",
@@ -493,7 +499,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Boolean and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub08",
@@ -552,7 +559,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Type checking and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub09",
@@ -611,7 +619,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Type conversion and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub10",
@@ -670,7 +679,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Dynamic typing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub11",
@@ -729,7 +739,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Multiple variable assignment and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub12",
@@ -788,7 +799,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Constants and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub13",
@@ -847,7 +859,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Input and output and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t01-sub14",
@@ -905,7 +918,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Comments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -969,7 +983,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Arithmetic operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub02",
@@ -1028,7 +1043,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Comparison operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub03",
@@ -1087,7 +1103,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Logical operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub04",
@@ -1146,7 +1163,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Assignment operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub05",
@@ -1205,7 +1223,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Identity operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub06",
@@ -1264,7 +1283,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Membership operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub07",
@@ -1323,7 +1343,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bitwise operators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t02-sub08",
@@ -1381,7 +1402,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Operator precedence and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -1445,7 +1467,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String creation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub02",
@@ -1504,7 +1527,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String indexing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub03",
@@ -1563,7 +1587,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String slicing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub04",
@@ -1622,7 +1647,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String immutability and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub05",
@@ -1681,7 +1707,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String concatenation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub06",
@@ -1740,7 +1767,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String formatting and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub07",
@@ -1799,7 +1827,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for f-strings and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub08",
@@ -1858,7 +1887,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Common string methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub09",
@@ -1917,7 +1947,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String searching and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub10",
@@ -1976,7 +2007,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String splitting and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t03-sub11",
@@ -2034,7 +2066,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for String joining and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -2098,7 +2131,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for If statements and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub02",
@@ -2157,7 +2191,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for If-else and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub03",
@@ -2216,7 +2251,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Elif and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub04",
@@ -2275,7 +2311,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Nested conditions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub05",
@@ -2334,7 +2371,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for For loops and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub06",
@@ -2393,7 +2431,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for While loops and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub07",
@@ -2452,7 +2491,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Range and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub08",
@@ -2511,7 +2551,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Break and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub09",
@@ -2570,7 +2611,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Continue and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub10",
@@ -2629,7 +2671,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pass and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub11",
@@ -2688,7 +2731,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Nested loops and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s01-t04-sub12",
@@ -2746,7 +2790,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for List comprehensions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -2816,7 +2861,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Function definition and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub02",
@@ -2875,7 +2921,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Function calling and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub03",
@@ -2934,7 +2981,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Parameters and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub04",
@@ -2993,7 +3041,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Arguments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub05",
@@ -3052,7 +3101,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Return statements and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub06",
@@ -3111,7 +3161,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Default arguments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub07",
@@ -3170,7 +3221,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Keyword arguments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub08",
@@ -3229,7 +3281,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Positional arguments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub09",
@@ -3288,7 +3341,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for *args and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub10",
@@ -3347,7 +3401,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for **kwargs and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub11",
@@ -3406,7 +3461,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Lambda functions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub12",
@@ -3465,7 +3521,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Scope and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub13",
@@ -3524,7 +3581,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Recursion and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub14",
@@ -3583,7 +3641,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Map and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub15",
@@ -3642,7 +3701,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Filter and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t05-sub16",
@@ -3700,7 +3760,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Zip and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -3764,7 +3825,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Lists and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub02",
@@ -3823,7 +3885,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for List indexing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub03",
@@ -3882,7 +3945,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for List slicing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub04",
@@ -3941,7 +4005,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for List methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub05",
@@ -4000,7 +4065,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Tuples and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub06",
@@ -4059,7 +4125,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Sets and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub07",
@@ -4118,7 +4185,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Set operations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub08",
@@ -4177,7 +4245,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Dictionaries and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub09",
@@ -4236,7 +4305,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Dictionary methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub10",
@@ -4295,7 +4365,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Nested dictionaries and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub11",
@@ -4354,7 +4425,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Mutable and immutable objects and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s02-t06-sub12",
@@ -4412,7 +4484,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Shallow and deep copying and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -4482,7 +4555,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Classes and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub02",
@@ -4541,7 +4615,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Objects and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub03",
@@ -4600,7 +4675,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Constructors and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub04",
@@ -4659,7 +4735,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Instance variables and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub05",
@@ -4718,7 +4795,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Class variables and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub06",
@@ -4777,7 +4855,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Instance methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub07",
@@ -4836,7 +4915,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Class methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub08",
@@ -4895,7 +4975,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Static methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub09",
@@ -4954,7 +5035,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Inheritance and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub10",
@@ -5013,7 +5095,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Encapsulation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub11",
@@ -5072,7 +5155,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Polymorphism and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub12",
@@ -5131,7 +5215,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Abstraction and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t07-sub13",
@@ -5189,7 +5274,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Method overriding and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -5253,7 +5339,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Modules and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub02",
@@ -5312,7 +5399,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Packages and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub03",
@@ -5371,7 +5459,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Import statements and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub04",
@@ -5430,7 +5519,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Exception handling and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub05",
@@ -5489,7 +5579,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for File handling and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub06",
@@ -5548,7 +5639,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for JSON and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub07",
@@ -5607,7 +5699,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Iterators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub08",
@@ -5666,7 +5759,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Generators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub09",
@@ -5725,7 +5819,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Decorators and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub10",
@@ -5784,7 +5879,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Context managers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub11",
@@ -5843,7 +5939,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Virtual environments and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub12",
@@ -5902,7 +5999,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for pip and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p01-s03-t08-sub13",
@@ -5960,7 +6058,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for requirements.txt and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -6038,7 +6137,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Scalars, Vectors, and Geometric Intuition and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t01-sub02",
@@ -6097,7 +6197,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Vector Addition and Scalar Multiplication and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t01-sub03",
@@ -6156,7 +6257,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Dot Product and Orthogonal Projections and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t01-sub04",
@@ -6215,7 +6317,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Cosine Similarity in High Dimensions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t01-sub05",
@@ -6274,7 +6377,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for L1, L2, and L-infinity Vector Norms and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t01-sub06",
@@ -6332,7 +6436,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Linear Independence, Span, and Basis Vectors and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-ext-01",
@@ -6374,7 +6479,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Information Theory, Entropy, Cross-Entropy and KL Divergence and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-ext-02",
@@ -6416,7 +6522,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Learning-Rate Schedules, Adam, AdamW and Neural Optimization and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -6480,7 +6587,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Matrix Multiplication as Linear Transformations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t02-sub02",
@@ -6539,7 +6647,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Transpose, Identity, and Diagonal Matrices and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t02-sub03",
@@ -6598,7 +6707,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Determinants and Matrix Invertibility and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t02-sub04",
@@ -6657,7 +6767,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Rank of a Matrix and Systems of Linear Equations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t02-sub05",
@@ -6716,7 +6827,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Eigenvalues and Eigenvectors Intuition and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s01-t02-sub06",
@@ -6774,7 +6886,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Singular Value Decomposition (SVD) & PCA Link and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -6844,7 +6957,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Limits, Continuity, and Rate of Change and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s02-t01-sub02",
@@ -6903,7 +7017,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Power, Product, Quotient, and Chain Rule and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s02-t01-sub03",
@@ -6962,7 +7077,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Partial Derivatives in Multivariable Functions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s02-t01-sub04",
@@ -7021,7 +7137,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for The Gradient Vector and Direction of Steepest Ascent and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s02-t01-sub05",
@@ -7080,7 +7197,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Jacobian and Hessian Matrices and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s02-t01-sub06",
@@ -7138,7 +7256,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Convex vs Non-Convex Functions & Local Minima and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -7208,7 +7327,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Random Variables (Discrete vs Continuous) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t01-sub02",
@@ -7267,7 +7387,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Conditional Probability and Independence and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t01-sub03",
@@ -7326,7 +7447,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bayes Theorem and Prior/Posterior Intuition and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t01-sub04",
@@ -7385,7 +7507,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bernoulli, Binomial, and Poisson Distributions and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t01-sub05",
@@ -7444,7 +7567,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Normal (Gaussian) Distribution and Z-Scores and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t01-sub06",
@@ -7502,7 +7626,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Central Limit Theorem (CLT) and Law of Large Numbers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -7566,7 +7691,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Mean, Median, Mode, Variance, and Standard Deviation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t02-sub02",
@@ -7625,7 +7751,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Percentiles, Quartiles, IQR, and Boxplot Outliers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t02-sub03",
@@ -7684,7 +7811,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Covariance and Pearson vs Spearman Correlation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t02-sub04",
@@ -7743,7 +7871,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Hypothesis Testing, Null Hypothesis, and p-values and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t02-sub05",
@@ -7802,7 +7931,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Confidence Intervals and A/B Testing Fundamentals and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p02-s03-t02-sub06",
@@ -7860,7 +7990,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Maximum Likelihood Estimation (MLE) Intuition and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -7938,7 +8069,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for ndarray Creation, dtypes, and Memory Contiguity and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s01-t01-sub02",
@@ -7997,7 +8129,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Array Indexing, Slicing, and Boolean Masking and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s01-t01-sub03",
@@ -8056,7 +8189,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Reshaping, Ravel, Flatten, and Axis Semantics and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s01-t01-sub04",
@@ -8115,7 +8249,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for NumPy Broadcasting Rules and Vectorization and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s01-t01-sub05",
@@ -8174,7 +8309,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Universal Functions (ufuncs) and Aggregations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s01-t01-sub06",
@@ -8232,7 +8368,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Linear Algebra & Random Number Generation in NumPy and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -8302,7 +8439,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Series and DataFrame Architecture and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub02",
@@ -8361,7 +8499,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Reading CSV, Parquet, JSON, and SQL Sources and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub03",
@@ -8420,7 +8559,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Label-based (.loc) vs Position-based (.iloc) Indexing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub04",
@@ -8479,7 +8619,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Filtering, Querying, and Sorting DataFrames and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub05",
@@ -8538,7 +8679,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for GroupBy Split-Apply-Combine Operations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub06",
@@ -8597,7 +8739,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Merging, Joining, and Concatenating Tables and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s02-t01-sub07",
@@ -8655,7 +8798,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pivot Tables, MultiIndex, and Time-Series Resampling and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -8725,7 +8869,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Univariate Analysis: Histograms, KDE, and Countplots and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s03-t01-sub02",
@@ -8784,7 +8929,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bivariate & Multivariate Analysis: Scatter, Pairplots, Heatmaps and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s03-t01-sub03",
@@ -8843,7 +8989,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Detecting Skewness, Kurtosis, and Distribution Shifts and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p03-s03-t01-sub04",
@@ -8901,7 +9048,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Data Leakage Identification During EDA and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -8979,7 +9127,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for MCAR, MAR, and MNAR Missingness Mechanisms and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s01-t01-sub02",
@@ -9038,7 +9187,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Mean, Median, Mode, and End-of-Distribution Imputation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s01-t01-sub03",
@@ -9097,7 +9247,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for KNN Imputer and Iterative (MICE) Imputation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s01-t01-sub04",
@@ -9156,7 +9307,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Outlier Detection: Z-Score, IQR, and Winsorization and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s01-t01-sub05",
@@ -9214,7 +9366,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Deduplication and Schema Validation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -9284,7 +9437,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Standardization (Z-Score) vs Min-Max vs Robust Scaling and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t01-sub02",
@@ -9343,7 +9497,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for One-Hot Encoding, Ordinal Encoding, and Dummy Variable Trap and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t01-sub03",
@@ -9402,7 +9557,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Target Encoding and Frequency Encoding for High Cardinality and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t01-sub04",
@@ -9461,7 +9617,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Log, Box-Cox, and Yeo-Johnson Power Transformations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t01-sub05",
@@ -9520,7 +9677,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Binning, Discretization, and Polynomial Features and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t01-sub06",
@@ -9578,7 +9736,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Scikit-Learn ColumnTransformer and Pipeline API and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -9642,7 +9801,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Filter Methods: Variance Threshold & Mutual Information and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t02-sub02",
@@ -9701,7 +9861,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Wrapper Methods: Recursive Feature Elimination (RFE) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t02-sub03",
@@ -9760,7 +9921,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Embedded Methods: L1 Lasso & Tree Feature Importance and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p04-s02-t02-sub04",
@@ -9818,7 +9980,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Principal Component Analysis (PCA) Implementation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -9896,7 +10059,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Supervised, Unsupervised, and Reinforcement Learning and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Advanced"
                 },
                 {
                   "id": "p05-s01-t01-sub02",
@@ -9955,7 +10119,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Train, Validation, and Test Splits (Stratified & Time-Based) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s01-t01-sub03",
@@ -10014,7 +10179,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bias-Variance Tradeoff and Model Complexity and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s01-t01-sub04",
@@ -10073,7 +10239,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Overfitting, Underfitting, and Regularization (L1/L2) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s01-t01-sub05",
@@ -10132,7 +10299,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Batch, Stochastic, and Mini-Batch Gradient Descent and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s01-t01-sub06",
@@ -10190,7 +10358,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Cross-Validation: K-Fold, Stratified K-Fold, GroupKFold and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -10260,7 +10429,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Regression Metrics: MAE, MSE, RMSE, R2, and Adjusted R2 and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s02-t01-sub02",
@@ -10319,7 +10489,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Confusion Matrix: Precision, Recall, Specificity, and F1-Score and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s02-t01-sub03",
@@ -10378,7 +10549,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for ROC-AUC Curve vs Precision-Recall Curve (Imbalanced Data) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s02-t01-sub04",
@@ -10437,7 +10609,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Log-Loss (Binary Cross-Entropy) and Calibration and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s02-t01-sub05",
@@ -10496,7 +10669,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Handling Class Imbalance: Class Weights, SMOTE, Threshold Tuning and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p05-s02-t01-sub06",
@@ -10554,7 +10728,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for GridSearchCV, RandomizedSearchCV, and Optuna Bayesian Tuning and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -10632,7 +10807,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Ordinary Least Squares (OLS) & Closed-Form Normal Equation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t01-sub02",
@@ -10691,7 +10867,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Assumptions of Linear Regression & Residual Diagnostics and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t01-sub03",
@@ -10750,7 +10927,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Ridge (L2), Lasso (L1), and ElasticNet Regression and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t01-sub04",
@@ -10809,7 +10987,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Logistic Regression: Sigmoid, Log-Odds, and Decision Boundary and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t01-sub05",
@@ -10867,7 +11046,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Multiclass Logistic Regression (Softmax & One-vs-Rest) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -10931,7 +11111,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for K-Nearest Neighbors (KNN) & Curse of Dimensionality and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t02-sub02",
@@ -10990,7 +11171,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Naive Bayes: Gaussian, Multinomial, and Bernoulli Variants and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t02-sub03",
@@ -11049,7 +11231,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Support Vector Machines (SVM): Hard vs Soft Margin & Hinge Loss and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s01-t02-sub04",
@@ -11107,7 +11290,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Kernel Trick: RBF, Polynomial, and Linear Kernels and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -11177,7 +11361,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for CART Algorithm: Gini Impurity, Entropy, and Information Gain and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub02",
@@ -11236,7 +11421,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pre-Pruning vs Post-Pruning (Cost-Complexity Pruning) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub03",
@@ -11295,7 +11481,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Bagging and Random Forests (Bootstrap & Out-of-Bag Score) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub04",
@@ -11354,7 +11541,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for AdaBoost and Gradient Boosting Machines (GBM) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub05",
@@ -11413,7 +11601,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for XGBoost Architecture: Regularized Objective & Sparsity Awareness and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub06",
@@ -11472,7 +11661,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for LightGBM (Leaf-wise Growth) and CatBoost (Ordered Boosting) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p06-s02-t01-sub07",
@@ -11530,7 +11720,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Model Explainability with SHAP Values and Permutation Importance and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             },
@@ -11594,7 +11785,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for K-Means Clustering, K-Means++, and Elbow/Silhouette Methods and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Advanced"
                 },
                 {
                   "id": "p06-s02-t02-sub02",
@@ -11653,7 +11845,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for DBSCAN and Hierarchical Agglomerative Clustering and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Advanced"
                 },
                 {
                   "id": "p06-s02-t02-sub03",
@@ -11711,7 +11904,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Isolation Forest and Local Outlier Factor for Anomaly Detection and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -11789,7 +11983,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for SELECT, WHERE, GROUP BY, HAVING, and Aggregations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s01-t01-sub02",
@@ -11848,7 +12043,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for INNER, LEFT, RIGHT, and FULL OUTER Joins and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s01-t01-sub03",
@@ -11907,7 +12103,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Common Table Expressions (CTEs) and Subqueries and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s01-t01-sub04",
@@ -11966,7 +12163,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Window Functions: ROW_NUMBER, RANK, LAG, LEAD and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s01-t01-sub05",
@@ -12024,7 +12222,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Query Optimization, Indexing, and SQLAlchemy Integration and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -12094,7 +12293,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Git Internals: Staging, Commits, Branches, and HEAD and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s02-t01-sub02",
@@ -12153,7 +12353,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Merge vs Rebase, Conflict Resolution, and Cherry-Pick and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s02-t01-sub03",
@@ -12212,7 +12413,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pull Requests, Code Reviews, and Conventional Commits and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p10-s02-t01-sub04",
@@ -12270,7 +12472,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pre-commit Hooks, Linting (Ruff/Black), and Pytest Suites and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -12348,7 +12551,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Structuring ML Repositories (src/, configs/, tests/, notebooks/) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p07-s01-t01-sub02",
@@ -12407,7 +12611,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Building Leak-Free Scikit-Learn Inference Pipelines and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p07-s01-t01-sub03",
@@ -12466,7 +12671,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Model Serialization with Joblib and ONNX and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p07-s01-t01-sub04",
@@ -12524,7 +12730,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Error Analysis & Business Metric Alignment and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -12602,7 +12809,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for REST API Architecture, HTTP Methods, and Status Codes and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p11-s01-t01-sub02",
@@ -12661,7 +12869,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Pydantic v2 Schema Validation for Feature Payloads and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p11-s01-t01-sub03",
@@ -12720,7 +12929,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Lifespan Events: Loading ML Artifacts Once at Startup and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p11-s01-t01-sub04",
@@ -12779,7 +12989,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Async Endpoints, Background Tasks, and Batch Prediction and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p11-s01-t01-sub05",
@@ -12837,7 +13048,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for API Testing with Pytest TestClient and Structured Logging and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -12899,7 +13111,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for LLM API Integration and Structured Outputs and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p17-s01-t01-sub02",
@@ -12941,7 +13154,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Prompt Engineering Fundamentals and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p17-s01-t01-sub03",
@@ -12983,7 +13197,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Document Processing and Chunking and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p17-ext-01",
@@ -13025,7 +13240,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for FAISS, Chroma, Qdrant, Hybrid Search, Reranking and RAG Metrics and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p17-ext-02",
@@ -13067,7 +13283,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for LoRA/PEFT, Quantization, Guardrails, Observability and vLLM Serving and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 }
               ]
             },
@@ -13115,7 +13332,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Embeddings and Semantic Similarity and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p17-s01-t02-sub02",
@@ -13157,7 +13375,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Vector Databases and Basic RAG Application and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -13235,7 +13454,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Perceptron, Multi-Layer Perceptron (MLP), and Universal Approximation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub02",
@@ -13294,7 +13514,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for PyTorch Tensors, GPU Device Management, and Broadcasting and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub03",
@@ -13353,7 +13574,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Computational Graphs and PyTorch Autograd Engine and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub04",
@@ -13412,7 +13634,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Activation Functions: ReLU, LeakyReLU, GELU, Sigmoid, Softmax and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub05",
@@ -13471,7 +13694,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Loss Functions: CrossEntropyLoss, BCEWithLogitsLoss, MSELoss and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub06",
@@ -13530,7 +13754,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Optimizers: SGD with Momentum, RMSprop, Adam, and AdamW and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub07",
@@ -13589,7 +13814,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Regularization: Dropout, BatchNorm, LayerNorm, and Weight Decay and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s01-t01-sub08",
@@ -13647,7 +13873,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Custom PyTorch Dataset, DataLoader, and Checkpointing and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-ext-01",
@@ -13689,7 +13916,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Mixed Precision, Gradient Clipping, Schedulers, Seeds and Single-Batch Overfit and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-ext-02",
@@ -13731,7 +13959,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Manual Self-Attention, Multi-Head Attention, Transformer from Scratch and nanoGPT and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 }
               ]
             }
@@ -13801,7 +14030,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for 2D Convolutions, Stride, Padding, and Pooling Layers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s02-t01-sub02",
@@ -13860,7 +14090,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Classic Architectures: ResNet Skip Connections & EfficientNet and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p08-s02-t01-sub03",
@@ -13919,7 +14150,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Transfer Learning & Fine-Tuning Pretrained Vision Backbones and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p08-s02-t01-sub04",
@@ -13977,7 +14209,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Data Augmentation with Torchvision & Albumentations and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -14055,7 +14288,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Tokenization: WordPiece, BPE, and Subword Tokenizers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s01-t01-sub02",
@@ -14114,7 +14348,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for TF-IDF, Word2Vec, and Dense Vector Embeddings and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s01-t01-sub03",
@@ -14173,7 +14408,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Self-Attention and Multi-Head Attention Mechanics and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s01-t01-sub04",
@@ -14232,7 +14468,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Transformer Encoder-Decoder Architecture & Positional Encoding and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s01-t01-sub05",
@@ -14291,7 +14528,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Fine-Tuning BERT/DeBERTa with Hugging Face Transformers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p09-s01-t01-sub06",
@@ -14349,7 +14587,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Semantic Search, Vector Databases, and RAG Fundamentals and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -14419,7 +14658,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for OpenCV Image Processing Fundamentals and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s02-t01-sub02",
@@ -14478,7 +14718,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Object Detection Concepts: Bounding Boxes, IoU, Non-Max Suppression and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s02-t01-sub03",
@@ -14537,7 +14778,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for YOLO Architecture & Inference Pipeline and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p09-s02-t01-sub04",
@@ -14595,7 +14837,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Vision Transformer (ViT) Patch Embeddings and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -14673,7 +14916,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Docker Architecture: Images, Containers, Layers, and Caching and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p13-s01-t01-sub02",
@@ -14732,7 +14976,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Writing Slim Multi-Stage Dockerfiles for Python ML Apps and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p13-s01-t01-sub03",
@@ -14791,7 +15036,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Docker Volumes, Networks, and Environment Secrets and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p13-s01-t01-sub04",
@@ -14849,7 +15095,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Docker Compose for Multi-Container ML + DB Stacks and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -14927,7 +15174,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for AWS IAM: Users, Roles, Least-Privilege Policies, and Keys and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p12-s01-t01-sub02",
@@ -14986,7 +15234,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Amazon S3: Buckets, Versioning, Lifecycle Rules, and Boto3 and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p12-s01-t01-sub03",
@@ -15045,7 +15294,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Amazon EC2: Instance Types, Security Groups, SSH, and GPU VMs and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p12-s01-t01-sub04",
@@ -15103,7 +15353,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Amazon ECR & ECS/Fargate for Containerized Model Hosting and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -15181,7 +15432,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for MLflow Tracking: Logging Parameters, Metrics, and Artifacts and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p14-s01-t01-sub02",
@@ -15240,7 +15492,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for MLflow Model Registry: Staging, Production, and Rollbacks and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p14-s01-t01-sub03",
@@ -15299,7 +15552,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for DVC (Data Version Control) with Remote S3 Storage and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p14-s01-t01-sub04",
@@ -15357,7 +15611,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Reproducible DAG Training Pipelines with dvc.yaml and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 }
               ]
             }
@@ -15427,7 +15682,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for GitHub Actions CI/CD Workflows for Automated Testing & Docker Push and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p14-s02-t01-sub02",
@@ -15486,7 +15742,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Data Drift, Covariate Shift, and Concept Drift Detection (Evidently) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p14-s02-t01-sub03",
@@ -15544,7 +15801,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Latency Monitoring, Shadow Deployments, and Retraining Triggers and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -15622,7 +15880,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Online vs Batch Inference & Feature Stores (Feast Concepts) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p15-s01-t01-sub02",
@@ -15681,7 +15940,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Two-Tower Retrieval & Ranking Architecture (Recommendations/Ads) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p15-s01-t01-sub03",
@@ -15740,7 +16000,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Real-Time Fraud Detection System Architecture (<50ms SLA) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p15-s01-t01-sub04",
@@ -15798,7 +16059,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Model Optimization: Quantization, Distillation, and ONNX Runtime and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Advanced"
                 }
               ]
             }
@@ -15876,7 +16138,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Implementing ML Algorithms from Scratch in NumPy (Live Coding) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p16-s01-t01-sub02",
@@ -15935,7 +16198,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for DSA + Python Coding Patterns for ML Engineer Rounds and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p16-s01-t01-sub03",
@@ -15994,7 +16258,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for STAR Method Behavioral Stories & Project Deep-Dive Defense and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p16-s01-t01-sub04",
@@ -16053,7 +16318,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for ATS-Optimized International ML Engineer Resume & GitHub Audit and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p16-s01-t01-sub05",
@@ -16111,7 +16377,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Country-Specific Strategy: EU Blue Card (DE/NL), UK Skilled Worker, SG EP, UAE, US and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -16173,7 +16440,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for RAG Evaluation and Retrieval Metrics and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p18-s01-t01-sub02",
@@ -16215,7 +16483,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Reranking and Advanced RAG and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 }
               ]
             }
@@ -16269,7 +16538,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for LangChain and LangGraph Workflows and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p18-s02-t01-sub02",
@@ -16311,7 +16581,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for AI Agents, Tool Calling and MCP Fundamentals and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 }
               ]
             }
@@ -16373,7 +16644,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Production APIs and LLM Evaluation and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Intermediate"
                 },
                 {
                   "id": "p19-s01-t01-sub02",
@@ -16415,7 +16687,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Docker and Cloud Deployment and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p19-ext-01",
@@ -16457,7 +16730,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Linux, Shell, Networking, Pytest, Auth, Async, ETL/Airflow/Spark and MLOps and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p19-ext-02",
@@ -16499,7 +16773,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Statistical Significance, Calibration, Thresholds, RecSys/Search, System Design and 4 Flagship Projects and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }
@@ -16561,7 +16836,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for Early Applications, Referrals and Mock Interviews and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 },
                 {
                   "id": "p20-s01-t01-sub02",
@@ -16603,7 +16879,8 @@
                   ],
                   "mini_assignments": [
                     "Complete a short practical check for International Pathways and Official Sources (Checked Dec 9, 2026) and note failure modes."
-                  ]
+                  ],
+                  "difficulty_level": "Beginner"
                 }
               ]
             }

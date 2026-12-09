@@ -310,5 +310,150 @@
     "github_instructions": "Provide full AWS architecture diagram, cost-control teardown guide, and live API verification tests.",
     "deployment_instructions": "Run containerized FastAPI + drift worker on AWS EC2 t3.small/medium with S3 artifact sync.",
     "interview_explanation": "Demonstrate end-to-end ownership from raw data ingestion to AWS deployment, monitoring covariate shift, and automated retraining triggers."
+  },
+  {
+    "id": "proj-10",
+    "title": "End-to-End Classical ML API (Tier 1 Core)",
+    "linked_phase_id": "phase-11",
+    "linked_phase_title": "Phase 9: FastAPI and ML Application Development",
+    "difficulty": "Intermediate",
+    "priority_tier": 1,
+    "problem_statement": "Build and containerize a production-grade tabular ML inference service with FastAPI, Pydantic v2 schema validation, structured logging, pytest suite, and Docker.",
+    "prerequisites": [
+      "Python 3.11",
+      "Scikit-Learn Pipelines",
+      "FastAPI & Pydantic",
+      "Docker",
+      "Pytest"
+    ],
+    "dataset_name": "UCI Credit / Tabular Benchmark Dataset",
+    "dataset_url": "https://archive.ics.uci.edu/",
+    "tools_libraries": [
+      "Python 3.11",
+      "Scikit-Learn",
+      "FastAPI",
+      "Uvicorn",
+      "Pydantic",
+      "Docker",
+      "Pytest"
+    ],
+    "folder_structure": "classical-ml-api/\n??? app/\n?   ??? main.py\n?   ??? schemas.py\n?   ??? model_loader.py\n??? tests/test_api.py\n??? models/pipeline.joblib\n??? Dockerfile\n??? README.md",
+    "steps": [
+      "Train and validate a leakage-free Scikit-Learn preprocessing + gradient boosting pipeline.",
+      "Expose /health and /predict endpoints in FastAPI with strict Pydantic input validation and latency headers.",
+      "Write pytest integration tests covering valid payloads, malformed inputs, and edge cases.",
+      "Package the service into a slim multi-stage Docker image and verify local container inference."
+    ],
+    "expected_output": "Containerized FastAPI service achieving <25ms p95 inference latency with 100% passing pytest suite.",
+    "github_instructions": "Include curl/httpie request examples, OpenAPI screenshots, and CI workflow badge in README.",
+    "deployment_instructions": "Run via docker build -t ml-api . && docker run -p 8000:8000 ml-api or deploy to AWS ECS/EC2.",
+    "interview_explanation": "Explain model artifact serialization, input schema enforcement, async vs sync FastAPI workers, and container reproducibility."
+  },
+  {
+    "id": "proj-11",
+    "title": "Production RAG Knowledge Assistant (Tier 1 Core)",
+    "linked_phase_id": "phase-17",
+    "linked_phase_title": "Phase 10: Early Applied AI, LLM APIs and Basic RAG",
+    "difficulty": "Intermediate",
+    "priority_tier": 1,
+    "problem_statement": "Build a citation-backed Retrieval-Augmented Generation assistant over technical documentation with semantic chunking, vector search, grounded prompting, and hallucination checks.",
+    "prerequisites": [
+      "LLM APIs & Structured Outputs",
+      "Embeddings & Cosine Similarity",
+      "Vector Databases",
+      "FastAPI"
+    ],
+    "dataset_name": "Curated Technical Docs & Engineering Runbooks Corpus",
+    "dataset_url": "https://python.langchain.com/docs/",
+    "tools_libraries": [
+      "Python 3.11",
+      "OpenAI / Anthropic SDK",
+      "Qdrant / ChromaDB",
+      "FastAPI",
+      "Pytest"
+    ],
+    "folder_structure": "rag-knowledge-assistant/\n??? ingest/\n?   ??? chunker.py\n?   ??? indexer.py\n??? retrieval/\n?   ??? retriever.py\n??? api/main.py\n??? eval/test_groundedness.py\n??? README.md",
+    "steps": [
+      "Implement metadata-preserving recursive chunking with source file and section headers.",
+      "Generate embeddings and index documents into a persistent vector store with metadata filters.",
+      "Build a FastAPI /ask endpoint enforcing strict context grounding and inline source citations.",
+      "Evaluate retrieval recall@k and answer faithfulness on a 25-question golden test set."
+    ],
+    "expected_output": "Grounded Q&A API returning answers with exact chunk citations and fallback refusal when context is missing.",
+    "github_instructions": "Document chunk size experiments, retrieval recall metrics, and prompt templates in README.",
+    "deployment_instructions": "Deploy FastAPI backend + persistent vector volume via Docker Compose.",
+    "interview_explanation": "Explain chunking trade-offs, embedding similarity vs keyword search, prompt injection defenses, and faithfulness evaluation."
+  },
+  {
+    "id": "proj-12",
+    "title": "Multi-Step AI Agent Workflow with Tool Calling (Tier 2 Secondary)",
+    "linked_phase_id": "phase-18",
+    "linked_phase_title": "Phase 18: Advanced RAG, LangGraph, AI Agents and MCP",
+    "difficulty": "Advanced",
+    "priority_tier": 2,
+    "problem_statement": "Design a stateful tool-calling AI agent using LangGraph/MCP that plans multi-step research and SQL/Python analysis tasks with human-in-the-loop guardrails.",
+    "prerequisites": [
+      "Basic RAG",
+      "Structured Tool Calling",
+      "State Machines / LangGraph",
+      "API Error Handling"
+    ],
+    "dataset_name": "Enterprise Analytics & Support Ticket Sandbox",
+    "dataset_url": "https://langchain-ai.github.io/langgraph/",
+    "tools_libraries": [
+      "Python 3.11",
+      "LangGraph",
+      "MCP SDK",
+      "SQLite / Postgres",
+      "FastAPI",
+      "Pytest"
+    ],
+    "folder_structure": "ai-agent-workflow/\n??? agent/\n?   ??? graph.py\n?   ??? tools.py\n?   ??? guardrails.py\n??? api/server.py\n??? tests/test_agent_traces.py\n??? README.md",
+    "steps": [
+      "Define typed agent state and deterministic tool schemas for SQL lookup, Python calculation, and doc retrieval.",
+      "Implement cyclic planner-executor-verifier nodes with max-iteration caps and tool timeout handling.",
+      "Add structured execution trace logging for every tool call and state transition.",
+      "Write deterministic mock-LLM tests verifying loop termination and invalid-tool recovery."
+    ],
+    "expected_output": "Stateful multi-step agent resolving complex multi-tool queries with bounded latency and full trace logs.",
+    "github_instructions": "Include LangGraph state diagram, sample execution traces, and failure recovery benchmarks.",
+    "deployment_instructions": "Expose via streaming SSE endpoint in FastAPI containerized with Docker.",
+    "interview_explanation": "Compare single-prompt chains vs cyclic state graphs, bounded autonomy, tool schema validation, and cost/latency controls."
+  },
+  {
+    "id": "proj-13",
+    "title": "Full-Stack ML/AI Application (FastAPI + React + Docker)",
+    "linked_phase_id": "phase-19",
+    "linked_phase_title": "Phase 19: Production AI APIs, LLM Evaluation and Deployment",
+    "difficulty": "Advanced",
+    "priority_tier": 1,
+    "problem_statement": "Build a complete full-stack AI web application combining a React TypeScript frontend, FastAPI async backend, evaluation telemetry, and single-command Docker Compose deployment.",
+    "prerequisites": [
+      "FastAPI",
+      "React + TypeScript",
+      "LLM / ML Inference API",
+      "Docker Compose"
+    ],
+    "dataset_name": "User-Uploaded Documents & Live Evaluation Telemetry",
+    "dataset_url": "https://fastapi.tiangolo.com/",
+    "tools_libraries": [
+      "React 18",
+      "TypeScript",
+      "Tailwind CSS",
+      "FastAPI",
+      "SQLite/Postgres",
+      "Docker Compose"
+    ],
+    "folder_structure": "fullstack-ai-app/\n??? backend/\n??? frontend/\n??? docker-compose.yml\n??? README.md",
+    "steps": [
+      "Build FastAPI REST + streaming endpoints with token usage, latency, and feedback persistence.",
+      "Create a responsive React + TypeScript interface with real-time response streaming and citation drawer.",
+      "Add automated golden-dataset regression tests in CI before container build.",
+      "Orchestrate frontend, backend, and database with a single docker-compose up command."
+    ],
+    "expected_output": "Production-ready full-stack AI app running end-to-end via Docker Compose with latency & quality metrics.",
+    "github_instructions": "Include architecture diagram, UI walkthrough GIF/screenshots, and one-command setup instructions.",
+    "deployment_instructions": "Deploy backend on AWS ECS/EC2 and frontend on Vercel/CloudFront or unified Docker Compose host.",
+    "interview_explanation": "Walk through end-to-end request lifecycle, streaming UX, telemetry collection, and containerized deployment."
   }
 ]
