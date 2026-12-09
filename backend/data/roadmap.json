@@ -10015,6 +10015,60 @@
                     "Complete a short practical check for Scikit-Learn ColumnTransformer and Pipeline API and note failure modes."
                   ],
                   "difficulty_level": "Beginner"
+                },
+                {
+                  "id": "p04-s02-t01-sub07",
+                  "title": "Practical Feature Selection and Ablation Exercises",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.0,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Systematic feature selection combines variance/correlation filtering, mutual information, permutation importance, and group-wise ablation runs inside cross-validation.",
+                  "why_it_matters_ml": "Removes noisy, collinear, and leaky features that slow inference and hurt generalization.",
+                  "prerequisites": [
+                    "Core foundations of Data Cleaning, Feature & Data Engineering"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Practical Feature Selection and Ablation Exercises with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Practical Feature Selection and Ablation Exercises inside a reproducible Feature Selection & Ablation pipeline."
+                  ],
+                  "code_examples": "import numpy as np\nfrom sklearn.feature_selection import mutual_info_classif\n\nX = np.array([[0.1, 9.0], [0.2, 8.5], [0.9, 1.2], [0.8, 1.0]])\ny = np.array([0, 0, 1, 1])\nprint('Mutual info scores:', np.round(mutual_info_classif(X, y, random_state=42), 3))",
+                  "practical_applications": [
+                    "Production Feature Selection & Ablation workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Practical Feature Selection and Ablation Exercises.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Practical Feature Selection and Ablation Exercises on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Practical Feature Selection and Ablation Exercises."
+                  ],
+                  "interview_questions": [
+                    "Why is permutation importance on a validation fold more reliable than default tree split-count importance?"
+                  ],
+                  "completion_criteria": [
+                    "Run permutation importance and feature-group ablation inside CV folds",
+                    "Eliminate features with zero or negative validation lift"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Practical Feature Selection and Ablation Exercises",
+                    "Implement and validate Practical Feature Selection and Ablation Exercises in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Practical Feature Selection and Ablation Exercises."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Practical Feature Selection and Ablation Exercises ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Practical+Feature+Selection+and+Ablation+Exercises+machine+learning",
+                    "alternative_title": "Practical Feature Selection and Ablation Exercises Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Practical+Feature+Selection+and+Ablation+Exercises+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
                 }
               ]
             },
@@ -10767,13 +10821,13 @@
                   "related_subtopics": [
                     "p05-s01-t01-sub02"
                   ],
-                  "priority_tier": 3,
+                  "priority_tier": 1,
                   "estimated_hours": 6.0,
                   "completion_criteria": [
                     "Understand core concepts and ML relevance of Supervised, Unsupervised, and Reinforcement Learning",
                     "Implement and run working code examples without errors"
                   ],
-                  "difficulty": "Advanced",
+                  "difficulty": "Foundation",
                   "learning_objectives": [
                     "Understand core concepts of Supervised, Unsupervised, and Reinforcement Learning",
                     "Apply Supervised, Unsupervised, and Reinforcement Learning practically in ML/AI engineering"
@@ -11839,6 +11893,126 @@
               ]
             }
           ]
+        },
+        {
+          "id": "p05-s03",
+          "title": "Stage 3: Specialized Classical ML Domains",
+          "topics": [
+            {
+              "id": "p05-s03-t01",
+              "title": "Specialized Classical ML Domains",
+              "subtopics": [
+                {
+                  "id": "p05-s03-t01-sub01",
+                  "title": "Time-Series Forecasting Fundamentals",
+                  "priority_tier": 2,
+                  "estimated_hours": 4.0,
+                  "difficulty_level": "Intermediate",
+                  "difficulty": "Intermediate",
+                  "explanation": "Time-series forecasting models trend, seasonality, and autocorrelation using strict chronological splits (TimeSeriesSplit), lag/rolling features, ETS/ARIMA baselines, and gradient-boosted tabular forecasters.",
+                  "why_it_matters_ml": "Standard random k-fold CV leaks future values into training and produces wildly optimistic forecasting metrics.",
+                  "prerequisites": [
+                    "Core foundations of Core Machine Learning"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Time-Series Forecasting Fundamentals with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Time-Series Forecasting Fundamentals inside a reproducible Specialized Classical ML Domains pipeline."
+                  ],
+                  "code_examples": "import pandas as pd\n\ns = pd.Series([100, 105, 102, 110, 115, 120])\ndf = pd.DataFrame({'y': s, 'lag_1': s.shift(1), 'rolling_3': s.shift(1).rolling(3).mean()})\nprint(df.dropna())",
+                  "practical_applications": [
+                    "Production Specialized Classical ML Domains workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Time-Series Forecasting Fundamentals.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Time-Series Forecasting Fundamentals on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Time-Series Forecasting Fundamentals."
+                  ],
+                  "interview_questions": [
+                    "Why does random train/test splitting cause severe data leakage in time-series forecasting?"
+                  ],
+                  "completion_criteria": [
+                    "Build lag and rolling-window features without lookahead leakage",
+                    "Evaluate forecasts with MAE, RMSE, and sMAPE using expanding-window CV"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Time-Series Forecasting Fundamentals",
+                    "Implement and validate Time-Series Forecasting Fundamentals in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Time-Series Forecasting Fundamentals."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Time-Series Forecasting Fundamentals ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Time-Series+Forecasting+Fundamentals+machine+learning",
+                    "alternative_title": "Time-Series Forecasting Fundamentals Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Time-Series+Forecasting+Fundamentals+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p05-s03-t01-sub02",
+                  "title": "Recommendation Systems Fundamentals",
+                  "priority_tier": 2,
+                  "estimated_hours": 4.0,
+                  "difficulty_level": "Intermediate",
+                  "difficulty": "Intermediate",
+                  "explanation": "Modern recommender systems use a two-stage funnel?fast candidate generation (collaborative filtering, matrix factorization, or two-tower embeddings) followed by feature-rich ranking?evaluated with Precision@K, Recall@K, and NDCG@K.",
+                  "why_it_matters_ml": "Powers e-commerce, media feeds, and personalized search across consumer internet companies.",
+                  "prerequisites": [
+                    "Core foundations of Core Machine Learning"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Recommendation Systems Fundamentals with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Recommendation Systems Fundamentals inside a reproducible Specialized Classical ML Domains pipeline."
+                  ],
+                  "code_examples": "import numpy as np\n\ndef ndcg_at_k(relevances, k=3):\n    rel = np.asarray(relevances[:k], dtype=float)\n    dcg = np.sum(rel / np.log2(np.arange(2, len(rel) + 2)))\n    ideal = np.sort(relevances)[::-1][:k]\n    idcg = np.sum(ideal / np.log2(np.arange(2, len(ideal) + 2)))\n    return round(float(dcg / idcg), 4) if idcg > 0 else 0.0\n\nprint('NDCG@3:', ndcg_at_k([3, 0, 2, 1], k=3))",
+                  "practical_applications": [
+                    "Production Specialized Classical ML Domains workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Recommendation Systems Fundamentals.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Recommendation Systems Fundamentals on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Recommendation Systems Fundamentals."
+                  ],
+                  "interview_questions": [
+                    "Why do large-scale recommender systems separate candidate retrieval from heavy feature-based ranking?"
+                  ],
+                  "completion_criteria": [
+                    "Implement collaborative filtering and two-stage retrieval + ranking",
+                    "Evaluate recommendations using NDCG@K, Recall@K, and cold-start handling"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Recommendation Systems Fundamentals",
+                    "Implement and validate Recommendation Systems Fundamentals in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Recommendation Systems Fundamentals."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Recommendation Systems Fundamentals ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Recommendation+Systems+Fundamentals+machine+learning",
+                    "alternative_title": "Recommendation Systems Fundamentals Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Recommendation+Systems+Fundamentals+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -12877,13 +13051,13 @@
                   "related_subtopics": [
                     "p06-s02-t02-sub02"
                   ],
-                  "priority_tier": 3,
+                  "priority_tier": 2,
                   "estimated_hours": 6.0,
                   "completion_criteria": [
                     "Understand core concepts and ML relevance of K-Means Clustering, K-Means++, and Elbow/Silhouette Methods",
                     "Implement and run working code examples without errors"
                   ],
-                  "difficulty": "Advanced",
+                  "difficulty": "Intermediate",
                   "learning_objectives": [
                     "Understand core concepts of K-Means Clustering, K-Means++, and Elbow/Silhouette Methods",
                     "Apply K-Means Clustering, K-Means++, and Elbow/Silhouette Methods practically in ML/AI engineering"
@@ -12937,13 +13111,13 @@
                     "p06-s02-t02-sub01",
                     "p06-s02-t02-sub03"
                   ],
-                  "priority_tier": 3,
+                  "priority_tier": 2,
                   "estimated_hours": 6.0,
                   "completion_criteria": [
                     "Understand core concepts and ML relevance of DBSCAN and Hierarchical Agglomerative Clustering",
                     "Implement and run working code examples without errors"
                   ],
-                  "difficulty": "Advanced",
+                  "difficulty": "Intermediate",
                   "learning_objectives": [
                     "Understand core concepts of DBSCAN and Hierarchical Agglomerative Clustering",
                     "Apply DBSCAN and Hierarchical Agglomerative Clustering practically in ML/AI engineering"
@@ -14061,6 +14235,228 @@
                   "related_subtopics": []
                 }
               ]
+            },
+            {
+              "id": "p07-s01-t03",
+              "title": "Portfolio Engineering & Production Proof Standards",
+              "subtopics": [
+                {
+                  "id": "p07-s01-t03-sub01",
+                  "title": "README and Architecture Documentation",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Recruiter-ready repositories include a clear problem statement, Mermaid/PNG architecture diagram, dataset provenance, reproducible setup steps, and API curl examples.",
+                  "why_it_matters_ml": "Engineers and hiring managers judge repository clarity within the first 30 seconds of opening GitHub.",
+                  "prerequisites": [
+                    "Core foundations of Machine Learning Projects"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying README and Architecture Documentation with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating README and Architecture Documentation inside a reproducible Portfolio Engineering & Production Proof Standards pipeline."
+                  ],
+                  "code_examples": "required_readme_blocks = ['Overview & Business Problem', 'Architecture Diagram', 'Evaluation Results Table', 'Docker Quickstart', 'API Usage & Failure Modes']\nprint('README Checklist:', required_readme_blocks)",
+                  "practical_applications": [
+                    "Production Portfolio Engineering & Production Proof Standards workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing README and Architecture Documentation.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating README and Architecture Documentation on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for README and Architecture Documentation."
+                  ],
+                  "interview_questions": [
+                    "What architecture details should every ML/AI GitHub README communicate clearly?"
+                  ],
+                  "completion_criteria": [
+                    "Write complete architecture documentation with system diagrams for all 4 flagship repos",
+                    "Verify a fresh clone runs end-to-end from README instructions"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of README and Architecture Documentation",
+                    "Implement and validate README and Architecture Documentation in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of README and Architecture Documentation."
+                  ],
+                  "video_resources": {
+                    "primary_title": "README and Architecture Documentation ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=README+and+Architecture+Documentation+machine+learning",
+                    "alternative_title": "README and Architecture Documentation Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=README+and+Architecture+Documentation+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p07-s01-t03-sub02",
+                  "title": "Unit and Integration Tests for Every Flagship Project",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.0,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Every flagship repository enforces pytest unit tests for feature transforms/retrieval logic and FastAPI TestClient integration tests for schema validation and prediction endpoints.",
+                  "why_it_matters_ml": "Proves software engineering discipline and prevents regressions during refactoring.",
+                  "prerequisites": [
+                    "Core foundations of Machine Learning Projects"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Unit and Integration Tests for Every Flagship Project with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Unit and Integration Tests for Every Flagship Project inside a reproducible Portfolio Engineering & Production Proof Standards pipeline."
+                  ],
+                  "code_examples": "def test_feature_shape_invariant():\n    sample = {'amount': 120.0, 'hour': 14}\n    assert sample['amount'] >= 0 and 0 <= sample['hour'] <= 23\n\ntest_feature_shape_invariant()\nprint('Unit test passed')",
+                  "practical_applications": [
+                    "Production Portfolio Engineering & Production Proof Standards workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Unit and Integration Tests for Every Flagship Project.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Unit and Integration Tests for Every Flagship Project on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Unit and Integration Tests for Every Flagship Project."
+                  ],
+                  "interview_questions": [
+                    "How do you write fast, deterministic unit tests for ML pipelines without downloading multi-gigabyte datasets in CI?"
+                  ],
+                  "completion_criteria": [
+                    "Add pytest unit + API integration tests across all 4 flagship repositories",
+                    "Run pytest automatically on every push via GitHub Actions"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Unit and Integration Tests for Every Flagship Project",
+                    "Implement and validate Unit and Integration Tests for Every Flagship Project in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Unit and Integration Tests for Every Flagship Project."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Unit and Integration Tests for Every Flagship Project ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Unit+and+Integration+Tests+for+Every+Flagship+Project+machine+learning",
+                    "alternative_title": "Unit and Integration Tests for Every Flagship Project Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Unit+and+Integration+Tests+for+Every+Flagship+Project+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p07-s01-t03-sub03",
+                  "title": "Public Deployment and Live Demo",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.0,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Deploying flagship applications to public cloud endpoints (Render, AWS EC2/ECS, Hugging Face Spaces, Vercel) with a live URL and 90-second walkthrough video turns code into tangible proof.",
+                  "why_it_matters_ml": "Live interactive demos dramatically increase recruiter response rates compared to static Jupyter notebooks.",
+                  "prerequisites": [
+                    "Core foundations of Machine Learning Projects"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Public Deployment and Live Demo with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Public Deployment and Live Demo inside a reproducible Portfolio Engineering & Production Proof Standards pipeline."
+                  ],
+                  "code_examples": "demo_checklist = ['Live /health and /docs Swagger URL', 'Seeded sample payloads for 1-click testing', '90-second Loom/MP4 walkthrough linked in README']\nprint('Public Demo Standards:', demo_checklist)",
+                  "practical_applications": [
+                    "Production Portfolio Engineering & Production Proof Standards workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Public Deployment and Live Demo.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Public Deployment and Live Demo on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Public Deployment and Live Demo."
+                  ],
+                  "interview_questions": [
+                    "How do you keep a publicly deployed ML/LLM demo responsive and cost-capped against traffic spikes?"
+                  ],
+                  "completion_criteria": [
+                    "Deploy flagship APIs publicly with working health/docs endpoints",
+                    "Record and embed a concise demo walkthrough in each flagship README"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Public Deployment and Live Demo",
+                    "Implement and validate Public Deployment and Live Demo in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Public Deployment and Live Demo."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Public Deployment and Live Demo ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Public+Deployment+and+Live+Demo+machine+learning",
+                    "alternative_title": "Public Deployment and Live Demo Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Public+Deployment+and+Live+Demo+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p07-s01-t03-sub04",
+                  "title": "Measurable Project Results and Failure Analysis",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Strong portfolio repositories report baseline-vs-final metric tables (PR-AUC, Recall@5, MRR, p95 latency) alongside an honest error/failure analysis documenting edge cases and next improvements.",
+                  "why_it_matters_ml": "Demonstrates scientific rigor and production maturity during technical project-defense interviews.",
+                  "prerequisites": [
+                    "Core foundations of Machine Learning Projects"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Measurable Project Results and Failure Analysis with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Measurable Project Results and Failure Analysis inside a reproducible Portfolio Engineering & Production Proof Standards pipeline."
+                  ],
+                  "code_examples": "results_table = [\n    {'stage': 'Baseline', 'metric': 0.74, 'p95_ms': 12},\n    {'stage': 'Engineered + Tuned', 'metric': 0.88, 'p95_ms': 19},\n]\nfor row in results_table:\n    print(row)",
+                  "practical_applications": [
+                    "Production Portfolio Engineering & Production Proof Standards workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Measurable Project Results and Failure Analysis.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Measurable Project Results and Failure Analysis on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Measurable Project Results and Failure Analysis."
+                  ],
+                  "interview_questions": [
+                    "Why do senior interviewers value an honest failure-analysis section almost as much as headline accuracy metrics?"
+                  ],
+                  "completion_criteria": [
+                    "Publish quantitative baseline-to-final benchmark tables in every flagship README",
+                    "Document top 3 observed failure modes with concrete examples"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Measurable Project Results and Failure Analysis",
+                    "Implement and validate Measurable Project Results and Failure Analysis in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Measurable Project Results and Failure Analysis."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Measurable Project Results and Failure Analysis ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Measurable+Project+Results+and+Failure+Analysis+machine+learning",
+                    "alternative_title": "Measurable Project Results and Failure Analysis Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Measurable+Project+Results+and+Failure+Analysis+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                }
+              ]
             }
           ]
         }
@@ -14597,9 +14993,9 @@
                   "video_resources": [],
                   "documentation_url": "https://huggingface.co/docs",
                   "related_subtopics": [],
-                  "priority_tier": 2,
+                  "priority_tier": 3,
                   "estimated_hours": 5.0,
-                  "difficulty": "Intermediate",
+                  "difficulty": "Advanced",
                   "completion_criteria": [
                     "Explain LoRA/PEFT, Quantization, Guardrails, Observability and vLLM Serving clearly and identify edge cases",
                     "Run a working implementation or verification for LoRA/PEFT, Quantization, Guardrails, Observability and vLLM Serving"
@@ -14717,6 +15113,60 @@
                     "alternative_title": "Token Usage and API Cost Optimization Deep Dive",
                     "alternative_channel": "freeCodeCamp",
                     "alternative_url": "https://www.youtube.com/results?search_query=Token+Usage+and+API+Cost+Optimization+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p17-s01-t01-sub08",
+                  "title": "Prompt Versioning and Experimentation",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Prompt engineering in production treats system/user prompt templates as versioned artifacts (Git/YAML/MLflow) evaluated side-by-side against fixed test inputs before rollout.",
+                  "why_it_matters_ml": "Prevents untracked prompt edits from silently breaking JSON schemas or degrading answer accuracy.",
+                  "prerequisites": [
+                    "Core foundations of Early Applied AI, LLM APIs and Basic RAG"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Prompt Versioning and Experimentation with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Prompt Versioning and Experimentation inside a reproducible LLM API Integration & Guardrails pipeline."
+                  ],
+                  "code_examples": "PROMPTS = {\n    'v1.0': 'Summarize this ticket in 2 sentences: {text}',\n    'v1.1': 'Extract root cause and customer impact in <=40 words: {text}',\n}\nprint('Active prompt versions:', list(PROMPTS.keys()))",
+                  "practical_applications": [
+                    "Production LLM API Integration & Guardrails workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Prompt Versioning and Experimentation.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Prompt Versioning and Experimentation on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Prompt Versioning and Experimentation."
+                  ],
+                  "interview_questions": [
+                    "Why should prompts be versioned and regression-tested just like application code?"
+                  ],
+                  "completion_criteria": [
+                    "Store prompt templates with semantic version tags and changelogs",
+                    "Run A/B prompt comparisons on a fixed golden input set"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Prompt Versioning and Experimentation",
+                    "Implement and validate Prompt Versioning and Experimentation in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Prompt Versioning and Experimentation."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Prompt Versioning and Experimentation ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Prompt+Versioning+and+Experimentation+machine+learning",
+                    "alternative_title": "Prompt Versioning and Experimentation Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Prompt+Versioning+and+Experimentation+python"
                   },
                   "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
                   "related_subtopics": []
@@ -17406,13 +17856,13 @@
                   "related_subtopics": [
                     "p14-s01-t01-sub02"
                   ],
-                  "priority_tier": 2,
+                  "priority_tier": 1,
                   "estimated_hours": 5.0,
                   "completion_criteria": [
                     "Understand core concepts and ML relevance of MLflow Tracking: Logging Parameters, Metrics, and Artifacts",
                     "Implement and run working code examples without errors"
                   ],
-                  "difficulty": "Intermediate",
+                  "difficulty": "Foundation",
                   "learning_objectives": [
                     "Understand core concepts of MLflow Tracking: Logging Parameters, Metrics, and Artifacts",
                     "Apply MLflow Tracking: Logging Parameters, Metrics, and Artifacts practically in ML/AI engineering"
@@ -18171,6 +18621,222 @@
                     "alternative_title": "Model Version Comparison and Registry Promotion Deep Dive",
                     "alternative_channel": "freeCodeCamp",
                     "alternative_url": "https://www.youtube.com/results?search_query=Model+Version+Comparison+and+Registry+Promotion+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p14-s02-t02-sub08",
+                  "title": "API Authentication and Security",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.0,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Production inference APIs enforce API key / OAuth2 JWT authentication, per-client rate limiting, strict Pydantic payload size limits, secret management via env/vaults, and CORS hardening.",
+                  "why_it_matters_ml": "Protects paid GPU/LLM inference endpoints from unauthorized abuse, quota exhaustion, and injection payloads.",
+                  "prerequisites": [
+                    "Core foundations of MLOps and Production ML"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying API Authentication and Security with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating API Authentication and Security inside a reproducible Production Reliability & Lifecycle Governance pipeline."
+                  ],
+                  "code_examples": "import hmac\n\ndef verify_api_key(provided: str, expected: str) -> bool:\n    return hmac.compare_digest(provided.encode(), expected.encode())\n\nprint('Valid key:', verify_api_key('sk-prod-123', 'sk-prod-123'))",
+                  "practical_applications": [
+                    "Production Production Reliability & Lifecycle Governance workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing API Authentication and Security.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating API Authentication and Security on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for API Authentication and Security."
+                  ],
+                  "interview_questions": [
+                    "Why should you use constant-time comparison (hmac.compare_digest) when validating API keys?"
+                  ],
+                  "completion_criteria": [
+                    "Implement FastAPI header API-key/JWT dependency authentication and rate limiting",
+                    "Store all credentials in environment secrets never committed to Git"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of API Authentication and Security",
+                    "Implement and validate API Authentication and Security in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of API Authentication and Security."
+                  ],
+                  "video_resources": {
+                    "primary_title": "API Authentication and Security ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=API+Authentication+and+Security+machine+learning",
+                    "alternative_title": "API Authentication and Security Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=API+Authentication+and+Security+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p14-s02-t02-sub09",
+                  "title": "Monitoring API Errors and Resource Usage",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Service telemetry tracks HTTP 4xx/5xx error rates, CPU/RAM utilization, GPU VRAM pressure, and structured correlation IDs so infrastructure bottlenecks are isolated rapidly.",
+                  "why_it_matters_ml": "Distinguishes model degradation from container OOM kills, thread starvation, or upstream timeouts.",
+                  "prerequisites": [
+                    "Core foundations of MLOps and Production ML"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Monitoring API Errors and Resource Usage with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Monitoring API Errors and Resource Usage inside a reproducible Production Reliability & Lifecycle Governance pipeline."
+                  ],
+                  "code_examples": "def summarize_health(total_req, err_5xx, cpu_pct, mem_pct):\n    err_rate = round(err_5xx / max(1, total_req), 4)\n    return {'error_rate': err_rate, 'cpu_pct': cpu_pct, 'mem_pct': mem_pct, 'healthy': err_rate < 0.01 and mem_pct < 85}\n\nprint(summarize_health(1000, 3, 42.0, 68.5))",
+                  "practical_applications": [
+                    "Production Production Reliability & Lifecycle Governance workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Monitoring API Errors and Resource Usage.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Monitoring API Errors and Resource Usage on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Monitoring API Errors and Resource Usage."
+                  ],
+                  "interview_questions": [
+                    "What metrics help you diagnose whether an API latency spike is caused by CPU saturation, memory swapping, or model inference?"
+                  ],
+                  "completion_criteria": [
+                    "Expose /metrics and structured JSON error logs with request IDs",
+                    "Configure alerts on 5xx spikes and container memory >85%"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Monitoring API Errors and Resource Usage",
+                    "Implement and validate Monitoring API Errors and Resource Usage in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Monitoring API Errors and Resource Usage."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Monitoring API Errors and Resource Usage ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Monitoring+API+Errors+and+Resource+Usage+machine+learning",
+                    "alternative_title": "Monitoring API Errors and Resource Usage Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Monitoring+API+Errors+and+Resource+Usage+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p14-s02-t02-sub10",
+                  "title": "Model Serving Load Testing",
+                  "priority_tier": 2,
+                  "estimated_hours": 3.0,
+                  "difficulty_level": "Intermediate",
+                  "difficulty": "Intermediate",
+                  "explanation": "Load testing (Locust / k6 / vegeta) simulates concurrent traffic ramps to measure maximum sustainable RPS, p95/p99 tail latency, and worker concurrency limits before launch.",
+                  "why_it_matters_ml": "Reveals GIL contention, batch-size bottlenecks, and connection-pool exhaustion before real users hit the API.",
+                  "prerequisites": [
+                    "Core foundations of MLOps and Production ML"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Model Serving Load Testing with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Model Serving Load Testing inside a reproducible Production Reliability & Lifecycle Governance pipeline."
+                  ],
+                  "code_examples": "latencies = [14, 16, 18, 21, 24, 29, 35, 42, 68, 110]\nlatencies.sort()\np95 = latencies[int(0.95 * len(latencies)) - 1]\nprint(f'Simulated RPS=120 | p95={p95}ms | max={latencies[-1]}ms')",
+                  "practical_applications": [
+                    "Production Production Reliability & Lifecycle Governance workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Model Serving Load Testing.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Model Serving Load Testing on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Model Serving Load Testing."
+                  ],
+                  "interview_questions": [
+                    "Why can an ML endpoint look fast at 1 request/sec (20ms) yet degrade to 800ms at 50 concurrent requests?"
+                  ],
+                  "completion_criteria": [
+                    "Run a Locust or k6 load test against your FastAPI ML container",
+                    "Document max RPS and p95 latency under concurrency in project README"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Model Serving Load Testing",
+                    "Implement and validate Model Serving Load Testing in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Model Serving Load Testing."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Model Serving Load Testing ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Model+Serving+Load+Testing+machine+learning",
+                    "alternative_title": "Model Serving Load Testing Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Model+Serving+Load+Testing+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p14-s02-t02-sub11",
+                  "title": "Deployment Rollback Practice",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "Hands-on rollback drills practice reverting a broken model alias or container image tag in under 2 minutes while verifying /health and golden prediction parity afterward.",
+                  "why_it_matters_ml": "An untested rollback runbook fails during live incidents; practicing rollback ensures calm, deterministic recovery.",
+                  "prerequisites": [
+                    "Core foundations of MLOps and Production ML"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Deployment Rollback Practice with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Deployment Rollback Practice inside a reproducible Production Reliability & Lifecycle Governance pipeline."
+                  ],
+                  "code_examples": "deploy_history = ['img:v1.0-champion', 'img:v1.1-bad-schema']\nactive = deploy_history.pop()\nrolled_back_to = deploy_history[-1]\nprint(f'Rolled back {active} -> {rolled_back_to}')",
+                  "practical_applications": [
+                    "Production Production Reliability & Lifecycle Governance workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Deployment Rollback Practice.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Deployment Rollback Practice on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Deployment Rollback Practice."
+                  ],
+                  "interview_questions": [
+                    "Walk through the exact commands and checks you execute during an emergency production model rollback."
+                  ],
+                  "completion_criteria": [
+                    "Execute and document a full model + container rollback drill in your MLOps flagship repo",
+                    "Verify post-rollback smoke tests pass automatically"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Deployment Rollback Practice",
+                    "Implement and validate Deployment Rollback Practice in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Deployment Rollback Practice."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Deployment Rollback Practice ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Deployment+Rollback+Practice+machine+learning",
+                    "alternative_title": "Deployment Rollback Practice Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Deployment+Rollback+Practice+python"
                   },
                   "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
                   "related_subtopics": []
@@ -19294,6 +19960,114 @@
                   },
                   "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
                   "related_subtopics": []
+                },
+                {
+                  "id": "p18-s01-t01-sub07",
+                  "title": "LLM Evaluation Frameworks and Evaluation Datasets",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.5,
+                  "difficulty_level": "Intermediate",
+                  "difficulty": "Foundation",
+                  "explanation": "Automated LLM evaluation harnesses (RAGAS, DeepEval, Promptfoo) score versioned golden Q&A datasets across retrieval recall, groundedness, and task completion.",
+                  "why_it_matters_ml": "Replaces subjective 'vibe checks' with repeatable CI regression gates.",
+                  "prerequisites": [
+                    "Core foundations of Advanced RAG, LangGraph, AI Agents and MCP"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying LLM Evaluation Frameworks and Evaluation Datasets with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating LLM Evaluation Frameworks and Evaluation Datasets inside a reproducible Retrieval Evaluation, Reranking and Advanced RAG pipeline."
+                  ],
+                  "code_examples": "golden_dataset = [\n    {'question': 'What is the refund window?', 'expected_doc': 'policy_v2.pdf', 'ground_truth': '30 calendar days from delivery.'}\n]\nprint('Golden eval rows:', len(golden_dataset))",
+                  "practical_applications": [
+                    "Production Retrieval Evaluation, Reranking and Advanced RAG workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing LLM Evaluation Frameworks and Evaluation Datasets.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating LLM Evaluation Frameworks and Evaluation Datasets on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for LLM Evaluation Frameworks and Evaluation Datasets."
+                  ],
+                  "interview_questions": [
+                    "How do you construct a balanced golden evaluation dataset for a RAG system without overfitting to easy questions?"
+                  ],
+                  "completion_criteria": [
+                    "Curate a 50+ row golden evaluation dataset covering normal, edge, and unanswerable queries",
+                    "Automate RAGAS/DeepEval scoring in CI"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of LLM Evaluation Frameworks and Evaluation Datasets",
+                    "Implement and validate LLM Evaluation Frameworks and Evaluation Datasets in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of LLM Evaluation Frameworks and Evaluation Datasets."
+                  ],
+                  "video_resources": {
+                    "primary_title": "LLM Evaluation Frameworks and Evaluation Datasets ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=LLM+Evaluation+Frameworks+and+Evaluation+Datasets+machine+learning",
+                    "alternative_title": "LLM Evaluation Frameworks and Evaluation Datasets Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=LLM+Evaluation+Frameworks+and+Evaluation+Datasets+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p18-s01-t01-sub08",
+                  "title": "LLM-as-Judge Limitations and Calibration",
+                  "priority_tier": 1,
+                  "estimated_hours": 2.5,
+                  "difficulty_level": "Beginner",
+                  "difficulty": "Foundation",
+                  "explanation": "LLM-as-judge evaluators exhibit position bias (favoring the first response), verbosity bias (preferring longer text), and self-enhancement bias unless calibrated with position swapping, explicit rubrics, and human spot-checks.",
+                  "why_it_matters_ml": "Uncalibrated LLM judges routinely approve verbose hallucinations over concise, accurate answers.",
+                  "prerequisites": [
+                    "Core foundations of Advanced RAG, LangGraph, AI Agents and MCP"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying LLM-as-Judge Limitations and Calibration with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating LLM-as-Judge Limitations and Calibration inside a reproducible Retrieval Evaluation, Reranking and Advanced RAG pipeline."
+                  ],
+                  "code_examples": "def swap_position_scores(score_ab, score_ba):\n    return round((score_ab + (1.0 - score_ba)) / 2.0, 3)\n\nprint('Position-debiased win rate:', swap_position_scores(0.8, 0.3))",
+                  "practical_applications": [
+                    "Production Retrieval Evaluation, Reranking and Advanced RAG workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing LLM-as-Judge Limitations and Calibration.",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating LLM-as-Judge Limitations and Calibration on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for LLM-as-Judge Limitations and Calibration."
+                  ],
+                  "interview_questions": [
+                    "Name three systematic biases in LLM-as-a-judge evaluation and how you mitigate each."
+                  ],
+                  "completion_criteria": [
+                    "Mitigate position and verbosity bias via randomized A/B swapping and deterministic rubrics",
+                    "Measure Cohen's kappa agreement between LLM judge and human labels"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of LLM-as-Judge Limitations and Calibration",
+                    "Implement and validate LLM-as-Judge Limitations and Calibration in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of LLM-as-Judge Limitations and Calibration."
+                  ],
+                  "video_resources": {
+                    "primary_title": "LLM-as-Judge Limitations and Calibration ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=LLM-as-Judge+Limitations+and+Calibration+machine+learning",
+                    "alternative_title": "LLM-as-Judge Limitations and Calibration Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=LLM-as-Judge+Limitations+and+Calibration+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
                 }
               ]
             }
@@ -19571,7 +20345,7 @@
                   "related_subtopics": [],
                   "priority_tier": 1,
                   "estimated_hours": 5.0,
-                  "difficulty": "Intermediate",
+                  "difficulty": "Foundation",
                   "completion_criteria": [
                     "Explain Statistical Significance, Calibration, Thresholds, RecSys/Search, System Design and 4 Flagship Projects clearly and identify edge cases",
                     "Run a working implementation or verification for Statistical Significance, Calibration, Thresholds, RecSys/Search, System Design and 4 Flagship Projects"
@@ -19689,6 +20463,60 @@
                     "alternative_title": "Model Serving Fundamentals with vLLM Deep Dive",
                     "alternative_channel": "freeCodeCamp",
                     "alternative_url": "https://www.youtube.com/results?search_query=Model+Serving+Fundamentals+with+vLLM+python"
+                  },
+                  "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
+                  "related_subtopics": []
+                },
+                {
+                  "id": "p19-s01-t01-sub07",
+                  "title": "Caching and Streaming Implementation (FastAPI + Redis)",
+                  "priority_tier": 1,
+                  "estimated_hours": 3.5,
+                  "difficulty_level": "Intermediate",
+                  "difficulty": "Foundation",
+                  "explanation": "Production AI endpoints combine Redis exact/semantic response caching with FastAPI StreamingResponse (Server-Sent Events) to cut repeat latency to <15ms and stream first tokens immediately.",
+                  "why_it_matters_ml": "Directly lowers API spend and improves perceived responsiveness on high-traffic endpoints.",
+                  "prerequisites": [
+                    "Core foundations of Production AI APIs, LLM Evaluation and Deployment"
+                  ],
+                  "conceptual_examples": [
+                    "Engineering mental model: Applying Caching and Streaming Implementation (FastAPI + Redis) with deterministic inputs, clear failure checks, and measurable metrics.",
+                    "Production scenario: Integrating Caching and Streaming Implementation (FastAPI + Redis) inside a reproducible Production API Development, LLM Evaluation and Deployment pipeline."
+                  ],
+                  "code_examples": "import hashlib\n\ndef cache_key(model: str, prompt: str) -> str:\n    return hashlib.sha256(f'{model}:{prompt.strip()}'.encode()).hexdigest()\n\nprint('Redis key:', cache_key('gpt-4o-mini', 'Explain Redis caching')[:16])",
+                  "practical_applications": [
+                    "Production Production API Development, LLM Evaluation and Deployment workflows",
+                    "End-to-end ML/AI portfolio systems and technical interviews"
+                  ],
+                  "common_mistakes": [
+                    "Skipping validation or baseline benchmarks when implementing Caching and Streaming Implementation (FastAPI + Redis).",
+                    "Ignoring edge cases, latency budgets, or data leakage."
+                  ],
+                  "coding_exercises": [
+                    "Implement a clean, type-annotated Python module demonstrating Caching and Streaming Implementation (FastAPI + Redis) on realistic data.",
+                    "Write automated pytest checks verifying edge cases and invariants for Caching and Streaming Implementation (FastAPI + Redis)."
+                  ],
+                  "interview_questions": [
+                    "When is semantic embedding caching risky compared to exact-match hash caching?"
+                  ],
+                  "completion_criteria": [
+                    "Implement FastAPI SSE token streaming and Redis response caching with TTL",
+                    "Track cache hit rate and p95 Time-to-First-Token"
+                  ],
+                  "learning_objectives": [
+                    "Master the mechanics and trade-offs of Caching and Streaming Implementation (FastAPI + Redis)",
+                    "Implement and validate Caching and Streaming Implementation (FastAPI + Redis) in Python"
+                  ],
+                  "mini_assignments": [
+                    "Build and test a working implementation of Caching and Streaming Implementation (FastAPI + Redis)."
+                  ],
+                  "video_resources": {
+                    "primary_title": "Caching and Streaming Implementation (FastAPI + Redis) ? Practical ML Engineering Guide",
+                    "primary_channel": "CampusX / StatQuest / Andrej Karpathy",
+                    "primary_url": "https://www.youtube.com/results?search_query=Caching+and+Streaming+Implementation+(FastAPI+++Redis)+machine+learning",
+                    "alternative_title": "Caching and Streaming Implementation (FastAPI + Redis) Deep Dive",
+                    "alternative_channel": "freeCodeCamp",
+                    "alternative_url": "https://www.youtube.com/results?search_query=Caching+and+Streaming+Implementation+(FastAPI+++Redis)+python"
                   },
                   "documentation_url": "https://scikit-learn.org/stable/user_guide.html",
                   "related_subtopics": []
