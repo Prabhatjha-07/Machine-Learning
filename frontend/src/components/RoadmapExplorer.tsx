@@ -13,6 +13,7 @@ export const RoadmapExplorer: React.FC<Props> = ({ roadmap, onSelectSubtopic }) 
   const [expandedTopics, setExpandedTopics] = useState<Record<string, boolean>>({ 'p01-s01-t01': true });
   const [searchQuery, setSearchQuery] = useState('');
   const [statusFilter, setStatusFilter] = useState<string>('ALL');
+  const [tierFilter, setTierFilter] = useState<string>('ALL');
 
   const toggle = (setter: React.Dispatch<React.SetStateAction<Record<string, boolean>>>, id: string) => {
     setter((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -48,6 +49,12 @@ export const RoadmapExplorer: React.FC<Props> = ({ roadmap, onSelectSubtopic }) 
             <option value="Completed">Completed</option>
             <option value="Needs Revision">Needs Revision</option>
           </select>
+          <select value={tierFilter} onChange={(e) => setTierFilter(e.target.value)} className="px-3 py-2 rounded-xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-slate-800 text-sm">
+            <option value="ALL">All Tiers</option>
+            <option value="1">Tier 1: Essentials</option>
+            <option value="2">Tier 2: Advanced</option>
+            <option value="3">Tier 3: Post-Grad (Aug 27, 2027+)</option>
+          </select>
         </div>
       </div>
 
@@ -59,14 +66,16 @@ export const RoadmapExplorer: React.FC<Props> = ({ roadmap, onSelectSubtopic }) 
               const matchingSubs = topic.subtopics.filter((sub) => {
                 const matchesText = !q || sub.title.toLowerCase().includes(q) || topic.title.toLowerCase().includes(q) || phase.title.toLowerCase().includes(q);
                 const matchesStatus = statusFilter === 'ALL' || sub.status === statusFilter;
-                return matchesText && matchesStatus;
+                const subTier = sub.priority_tier ?? 1;
+                const matchesTier = tierFilter === 'ALL' || String(subTier) === tierFilter;
+                return matchesText && matchesStatus && matchesTier;
               });
               return { ...topic, subtopics: matchingSubs };
             }).filter((t) => t.subtopics.length > 0);
             return { ...stage, topics: matchingTopics };
           }).filter((s) => s.topics.length > 0);
 
-          if ((q || statusFilter !== 'ALL') && matchingStages.length === 0) return null;
+          if ((q || statusFilter !== 'ALL' || tierFilter !== 'ALL') && matchingStages.length === 0) return null;
 
           return (
             <div key={phase.id} className="rounded-2xl bg-white dark:bg-[#121620] border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">

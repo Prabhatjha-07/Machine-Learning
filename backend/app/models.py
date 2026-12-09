@@ -1,5 +1,6 @@
 from datetime import datetime, date
 from sqlalchemy import (
+    Float,
     Column,
     Integer,
     String,
@@ -89,3 +90,6 @@ class LearnerSettings(Base):
     target_daily_minutes = Column(Integer, default=120)
     theme = Column(String(20), default="dark")
     last_active_subtopic_id = Column(String(120), default="p01-s01-t01-sub01")
+    graduation_date = Column(String(32), nullable=True, default="2027-08-27")
+    weekday_study_hours = Column(Float, nullable=True)
+    weekend_study_hours = Column(Float, nullable=True)

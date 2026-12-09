@@ -24,6 +24,9 @@ export interface SubtopicSummary {
   time_spent_seconds: number;
   has_notes: boolean;
   has_saved_code: boolean;
+  priority_tier?: 1 | 2 | 3;
+  estimated_hours?: number | null;
+  completion_criteria?: string[];
 }
 
 export interface TopicSummary {
@@ -111,6 +114,9 @@ export interface SubtopicDetail {
   documentation_url: string;
   video_resources: VideoResources;
   prerequisites: string[];
+  priority_tier?: 1 | 2 | 3;
+  estimated_hours?: number | null;
+  completion_criteria?: string[];
   conceptual_examples: string[];
   why_it_matters_ml: string;
   practical_applications: string[];

@@ -54,6 +54,14 @@ def run_schema_migrations():
                 cols = {c["name"] for c in inspector.get_columns(table)}
                 if "user_id" not in cols:
                     conn.execute(text(f"ALTER TABLE {table} ADD COLUMN user_id INTEGER"))
+        if "learner_settings" in inspector.get_table_names():
+            ls_cols = {c["name"] for c in inspector.get_columns("learner_settings")}
+            if "graduation_date" not in ls_cols:
+                conn.execute(text("ALTER TABLE learner_settings ADD COLUMN graduation_date VARCHAR(32) DEFAULT '2027-08-27'"))
+            if "weekday_study_hours" not in ls_cols:
+                conn.execute(text("ALTER TABLE learner_settings ADD COLUMN weekday_study_hours FLOAT"))
+            if "weekend_study_hours" not in ls_cols:
+                conn.execute(text("ALTER TABLE learner_settings ADD COLUMN weekend_study_hours FLOAT"))
 
 
 def create_automatic_backup(tag: str = "auto") -> str | None:

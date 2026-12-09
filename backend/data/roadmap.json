@@ -22,7 +22,36 @@
       ]
     },
     "total_phases": 16,
-    "total_subtopics": 256
+    "total_subtopics": 256,
+    "graduation_target": "2027-08-27",
+    "dsa_excluded": true,
+    "schedule_milestones": [
+      {
+        "window": "Dec 2026 - Jan 2027",
+        "focus": "Foundations, Classical ML, SQL, Git, Resume & LinkedIn",
+        "career_action": "Resume, LinkedIn, GitHub setup & first project publication"
+      },
+      {
+        "window": "Feb 2027",
+        "focus": "Early Applied AI, Embeddings, Basic RAG, Vector DBs & Basic FastAPI",
+        "career_action": "Start active job applications & referral outreach"
+      },
+      {
+        "window": "Mar 2027",
+        "focus": "PyTorch, Neural Nets, Attention/Transformers, Advanced RAG, Agents & MCP",
+        "career_action": "Start regular mock interviews & project defense prep"
+      },
+      {
+        "window": "Apr 2027",
+        "focus": "Production Engineering, FastAPI, Docker, AWS, MLflow/DVC, CI/CD & LLM Eval",
+        "career_action": "Deploy production AI/ML application & continue applications"
+      },
+      {
+        "window": "May - Aug 2027 (Target Graduation: 2027-08-27)",
+        "focus": "3-4 Flagship Projects, Portfolio, ML System Design & Interview Readiness",
+        "career_action": "Active applications, referrals, mock interviews & international pathways"
+      }
+    ]
   },
   "phases": [
     {
@@ -81,6 +110,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/introduction.html",
                   "related_subtopics": [
                     "p01-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of What is Python?",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -126,6 +161,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub01",
                     "p01-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Variables",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -171,6 +212,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub02",
                     "p01-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Variable naming conventions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -216,6 +263,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub03",
                     "p01-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Integer",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -261,6 +314,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub04",
                     "p01-s01-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Float",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -306,6 +365,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub05",
                     "p01-s01-t01-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -351,6 +416,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub06",
                     "p01-s01-t01-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Boolean",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -396,6 +467,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub07",
                     "p01-s01-t01-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Type checking",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -441,6 +518,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub08",
                     "p01-s01-t01-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Type conversion",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -486,6 +569,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub09",
                     "p01-s01-t01-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Dynamic typing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -531,6 +620,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub10",
                     "p01-s01-t01-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Multiple variable assignment",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -576,6 +671,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub11",
                     "p01-s01-t01-sub13"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Constants",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -621,6 +722,12 @@
                   "related_subtopics": [
                     "p01-s01-t01-sub12",
                     "p01-s01-t01-sub14"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Input and output",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -665,6 +772,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/introduction.html",
                   "related_subtopics": [
                     "p01-s01-t01-sub13"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Comments",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -715,6 +828,12 @@
                   "documentation_url": "https://docs.python.org/3/reference/expressions.html",
                   "related_subtopics": [
                     "p01-s01-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Arithmetic operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -760,6 +879,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub01",
                     "p01-s01-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Comparison operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -805,6 +930,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub02",
                     "p01-s01-t02-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Logical operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -850,6 +981,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub03",
                     "p01-s01-t02-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Assignment operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -895,6 +1032,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub04",
                     "p01-s01-t02-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Identity operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -940,6 +1083,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub05",
                     "p01-s01-t02-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Membership operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -985,6 +1134,12 @@
                   "related_subtopics": [
                     "p01-s01-t02-sub06",
                     "p01-s01-t02-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bitwise operators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1029,6 +1184,12 @@
                   "documentation_url": "https://docs.python.org/3/reference/expressions.html",
                   "related_subtopics": [
                     "p01-s01-t02-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Operator precedence",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -1079,6 +1240,12 @@
                   "documentation_url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str",
                   "related_subtopics": [
                     "p01-s01-t03-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String creation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1124,6 +1291,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub01",
                     "p01-s01-t03-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String indexing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1169,6 +1342,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub02",
                     "p01-s01-t03-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String slicing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1214,6 +1393,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub03",
                     "p01-s01-t03-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String immutability",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1259,6 +1444,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub04",
                     "p01-s01-t03-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String concatenation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1304,6 +1495,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub05",
                     "p01-s01-t03-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String formatting",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1349,6 +1546,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub06",
                     "p01-s01-t03-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of f-strings",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1394,6 +1597,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub07",
                     "p01-s01-t03-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Common string methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1439,6 +1648,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub08",
                     "p01-s01-t03-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String searching",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1484,6 +1699,12 @@
                   "related_subtopics": [
                     "p01-s01-t03-sub09",
                     "p01-s01-t03-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String splitting",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1528,6 +1749,12 @@
                   "documentation_url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str",
                   "related_subtopics": [
                     "p01-s01-t03-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of String joining",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -1578,6 +1805,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/controlflow.html",
                   "related_subtopics": [
                     "p01-s01-t04-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of If statements",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1623,6 +1856,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub01",
                     "p01-s01-t04-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of If-else",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1668,6 +1907,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub02",
                     "p01-s01-t04-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Elif",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1713,6 +1958,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub03",
                     "p01-s01-t04-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Nested conditions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1758,6 +2009,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub04",
                     "p01-s01-t04-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of For loops",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1803,6 +2060,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub05",
                     "p01-s01-t04-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of While loops",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1848,6 +2111,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub06",
                     "p01-s01-t04-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Range",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1893,6 +2162,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub07",
                     "p01-s01-t04-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Break",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1938,6 +2213,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub08",
                     "p01-s01-t04-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Continue",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -1983,6 +2264,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub09",
                     "p01-s01-t04-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pass",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2028,6 +2315,12 @@
                   "related_subtopics": [
                     "p01-s01-t04-sub10",
                     "p01-s01-t04-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Nested loops",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2072,6 +2365,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/controlflow.html",
                   "related_subtopics": [
                     "p01-s01-t04-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of List comprehensions",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -2128,6 +2427,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
                   "related_subtopics": [
                     "p01-s02-t05-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Function definition",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2173,6 +2478,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub01",
                     "p01-s02-t05-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Function calling",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2218,6 +2529,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub02",
                     "p01-s02-t05-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Parameters",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2263,6 +2580,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub03",
                     "p01-s02-t05-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Arguments",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2308,6 +2631,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub04",
                     "p01-s02-t05-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Return statements",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2353,6 +2682,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub05",
                     "p01-s02-t05-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Default arguments",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2398,6 +2733,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub06",
                     "p01-s02-t05-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Keyword arguments",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2443,6 +2784,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub07",
                     "p01-s02-t05-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Positional arguments",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2488,6 +2835,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub08",
                     "p01-s02-t05-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of *args",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2533,6 +2886,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub09",
                     "p01-s02-t05-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of **kwargs",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2578,6 +2937,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub10",
                     "p01-s02-t05-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Lambda functions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2623,6 +2988,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub11",
                     "p01-s02-t05-sub13"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Scope",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2668,6 +3039,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub12",
                     "p01-s02-t05-sub14"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Recursion",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2713,6 +3090,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub13",
                     "p01-s02-t05-sub15"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Map",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2758,6 +3141,12 @@
                   "related_subtopics": [
                     "p01-s02-t05-sub14",
                     "p01-s02-t05-sub16"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Filter",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2802,6 +3191,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
                   "related_subtopics": [
                     "p01-s02-t05-sub15"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Zip",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -2852,6 +3247,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/datastructures.html",
                   "related_subtopics": [
                     "p01-s02-t06-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Lists",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2897,6 +3298,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub01",
                     "p01-s02-t06-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of List indexing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2942,6 +3349,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub02",
                     "p01-s02-t06-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of List slicing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -2987,6 +3400,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub03",
                     "p01-s02-t06-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of List methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3032,6 +3451,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub04",
                     "p01-s02-t06-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Tuples",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3077,6 +3502,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub05",
                     "p01-s02-t06-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Sets",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3122,6 +3553,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub06",
                     "p01-s02-t06-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Set operations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3167,6 +3604,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub07",
                     "p01-s02-t06-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Dictionaries",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3212,6 +3655,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub08",
                     "p01-s02-t06-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Dictionary methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3257,6 +3706,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub09",
                     "p01-s02-t06-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Nested dictionaries",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3302,6 +3757,12 @@
                   "related_subtopics": [
                     "p01-s02-t06-sub10",
                     "p01-s02-t06-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Mutable and immutable objects",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3346,6 +3807,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/datastructures.html",
                   "related_subtopics": [
                     "p01-s02-t06-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Shallow and deep copying",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -3402,6 +3869,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/classes.html",
                   "related_subtopics": [
                     "p01-s03-t07-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Classes",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3447,6 +3920,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub01",
                     "p01-s03-t07-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Objects",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3492,6 +3971,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub02",
                     "p01-s03-t07-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Constructors",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3537,6 +4022,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub03",
                     "p01-s03-t07-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Instance variables",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3582,6 +4073,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub04",
                     "p01-s03-t07-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Class variables",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3627,6 +4124,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub05",
                     "p01-s03-t07-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Instance methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3672,6 +4175,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub06",
                     "p01-s03-t07-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Class methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3717,6 +4226,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub07",
                     "p01-s03-t07-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Static methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3762,6 +4277,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub08",
                     "p01-s03-t07-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Inheritance",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3807,6 +4328,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub09",
                     "p01-s03-t07-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Encapsulation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3852,6 +4379,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub10",
                     "p01-s03-t07-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Polymorphism",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3897,6 +4430,12 @@
                   "related_subtopics": [
                     "p01-s03-t07-sub11",
                     "p01-s03-t07-sub13"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Abstraction",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -3941,6 +4480,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/classes.html",
                   "related_subtopics": [
                     "p01-s03-t07-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Method overriding",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -3991,6 +4536,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/errors.html",
                   "related_subtopics": [
                     "p01-s03-t08-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Modules",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4036,6 +4587,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub01",
                     "p01-s03-t08-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Packages",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4081,6 +4638,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub02",
                     "p01-s03-t08-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Import statements",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4126,6 +4689,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub03",
                     "p01-s03-t08-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Exception handling",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4171,6 +4740,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub04",
                     "p01-s03-t08-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of File handling",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4216,6 +4791,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub05",
                     "p01-s03-t08-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of JSON",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4261,6 +4842,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub06",
                     "p01-s03-t08-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Iterators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4306,6 +4893,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub07",
                     "p01-s03-t08-sub09"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Generators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4351,6 +4944,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub08",
                     "p01-s03-t08-sub10"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Decorators",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4396,6 +4995,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub09",
                     "p01-s03-t08-sub11"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Context managers",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4441,6 +5046,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub10",
                     "p01-s03-t08-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Virtual environments",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4486,6 +5097,12 @@
                   "related_subtopics": [
                     "p01-s03-t08-sub11",
                     "p01-s03-t08-sub13"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of pip",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4530,6 +5147,12 @@
                   "documentation_url": "https://docs.python.org/3/tutorial/errors.html",
                   "related_subtopics": [
                     "p01-s03-t08-sub12"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of requirements.txt",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -4594,6 +5217,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
                   "related_subtopics": [
                     "p02-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Scalars, Vectors, and Geometric Intuition",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4639,6 +5268,12 @@
                   "related_subtopics": [
                     "p02-s01-t01-sub01",
                     "p02-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Vector Addition and Scalar Multiplication",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4684,6 +5319,12 @@
                   "related_subtopics": [
                     "p02-s01-t01-sub02",
                     "p02-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Dot Product and Orthogonal Projections",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4729,6 +5370,12 @@
                   "related_subtopics": [
                     "p02-s01-t01-sub03",
                     "p02-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Cosine Similarity in High Dimensions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4774,6 +5421,12 @@
                   "related_subtopics": [
                     "p02-s01-t01-sub04",
                     "p02-s01-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of L1, L2, and L-infinity Vector Norms",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4818,6 +5471,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
                   "related_subtopics": [
                     "p02-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Linear Independence, Span, and Basis Vectors",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -4868,6 +5527,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
                   "related_subtopics": [
                     "p02-s01-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Matrix Multiplication as Linear Transformations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4913,6 +5578,12 @@
                   "related_subtopics": [
                     "p02-s01-t02-sub01",
                     "p02-s01-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Transpose, Identity, and Diagonal Matrices",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -4958,6 +5629,12 @@
                   "related_subtopics": [
                     "p02-s01-t02-sub02",
                     "p02-s01-t02-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Determinants and Matrix Invertibility",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5003,6 +5680,12 @@
                   "related_subtopics": [
                     "p02-s01-t02-sub03",
                     "p02-s01-t02-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Rank of a Matrix and Systems of Linear Equations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5048,6 +5731,12 @@
                   "related_subtopics": [
                     "p02-s01-t02-sub04",
                     "p02-s01-t02-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Eigenvalues and Eigenvectors Intuition",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5092,6 +5781,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
                   "related_subtopics": [
                     "p02-s01-t02-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Singular Value Decomposition (SVD) & PCA Link",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -5148,6 +5843,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/optimize.html",
                   "related_subtopics": [
                     "p02-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Limits, Continuity, and Rate of Change",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5193,6 +5894,12 @@
                   "related_subtopics": [
                     "p02-s02-t01-sub01",
                     "p02-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Power, Product, Quotient, and Chain Rule",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5238,6 +5945,12 @@
                   "related_subtopics": [
                     "p02-s02-t01-sub02",
                     "p02-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Partial Derivatives in Multivariable Functions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5283,6 +5996,12 @@
                   "related_subtopics": [
                     "p02-s02-t01-sub03",
                     "p02-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of The Gradient Vector and Direction of Steepest Ascent",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5328,6 +6047,12 @@
                   "related_subtopics": [
                     "p02-s02-t01-sub04",
                     "p02-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Jacobian and Hessian Matrices",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5372,6 +6097,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/optimize.html",
                   "related_subtopics": [
                     "p02-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Convex vs Non-Convex Functions & Local Minima",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -5428,6 +6159,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
                   "related_subtopics": [
                     "p02-s03-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Random Variables (Discrete vs Continuous)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5473,6 +6210,12 @@
                   "related_subtopics": [
                     "p02-s03-t01-sub01",
                     "p02-s03-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Conditional Probability and Independence",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5518,6 +6261,12 @@
                   "related_subtopics": [
                     "p02-s03-t01-sub02",
                     "p02-s03-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bayes Theorem and Prior/Posterior Intuition",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5563,6 +6312,12 @@
                   "related_subtopics": [
                     "p02-s03-t01-sub03",
                     "p02-s03-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bernoulli, Binomial, and Poisson Distributions",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5608,6 +6363,12 @@
                   "related_subtopics": [
                     "p02-s03-t01-sub04",
                     "p02-s03-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Normal (Gaussian) Distribution and Z-Scores",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5652,6 +6413,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
                   "related_subtopics": [
                     "p02-s03-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Central Limit Theorem (CLT) and Law of Large Numbers",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -5702,6 +6469,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
                   "related_subtopics": [
                     "p02-s03-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Mean, Median, Mode, Variance, and Standard Deviation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5747,6 +6520,12 @@
                   "related_subtopics": [
                     "p02-s03-t02-sub01",
                     "p02-s03-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Percentiles, Quartiles, IQR, and Boxplot Outliers",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5792,6 +6571,12 @@
                   "related_subtopics": [
                     "p02-s03-t02-sub02",
                     "p02-s03-t02-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Covariance and Pearson vs Spearman Correlation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5837,6 +6622,12 @@
                   "related_subtopics": [
                     "p02-s03-t02-sub03",
                     "p02-s03-t02-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Hypothesis Testing, Null Hypothesis, and p-values",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5882,6 +6673,12 @@
                   "related_subtopics": [
                     "p02-s03-t02-sub04",
                     "p02-s03-t02-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Confidence Intervals and A/B Testing Fundamentals",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -5926,6 +6723,12 @@
                   "documentation_url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
                   "related_subtopics": [
                     "p02-s03-t02-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Maximum Likelihood Estimation (MLE) Intuition",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -5990,6 +6793,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
                   "related_subtopics": [
                     "p03-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of ndarray Creation, dtypes, and Memory Contiguity",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6035,6 +6844,12 @@
                   "related_subtopics": [
                     "p03-s01-t01-sub01",
                     "p03-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Array Indexing, Slicing, and Boolean Masking",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6080,6 +6895,12 @@
                   "related_subtopics": [
                     "p03-s01-t01-sub02",
                     "p03-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Reshaping, Ravel, Flatten, and Axis Semantics",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6125,6 +6946,12 @@
                   "related_subtopics": [
                     "p03-s01-t01-sub03",
                     "p03-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of NumPy Broadcasting Rules and Vectorization",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6170,6 +6997,12 @@
                   "related_subtopics": [
                     "p03-s01-t01-sub04",
                     "p03-s01-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Universal Functions (ufuncs) and Aggregations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6214,6 +7047,12 @@
                   "documentation_url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
                   "related_subtopics": [
                     "p03-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Linear Algebra & Random Number Generation in NumPy",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -6270,6 +7109,12 @@
                   "documentation_url": "https://pandas.pydata.org/docs/user_guide/10min.html",
                   "related_subtopics": [
                     "p03-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Series and DataFrame Architecture",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6315,6 +7160,12 @@
                   "related_subtopics": [
                     "p03-s02-t01-sub01",
                     "p03-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Reading CSV, Parquet, JSON, and SQL Sources",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6360,6 +7211,12 @@
                   "related_subtopics": [
                     "p03-s02-t01-sub02",
                     "p03-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Label-based (.loc) vs Position-based (.iloc) Indexing",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6405,6 +7262,12 @@
                   "related_subtopics": [
                     "p03-s02-t01-sub03",
                     "p03-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Filtering, Querying, and Sorting DataFrames",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6450,6 +7313,12 @@
                   "related_subtopics": [
                     "p03-s02-t01-sub04",
                     "p03-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of GroupBy Split-Apply-Combine Operations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6495,6 +7364,12 @@
                   "related_subtopics": [
                     "p03-s02-t01-sub05",
                     "p03-s02-t01-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Merging, Joining, and Concatenating Tables",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6539,6 +7414,12 @@
                   "documentation_url": "https://pandas.pydata.org/docs/user_guide/10min.html",
                   "related_subtopics": [
                     "p03-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pivot Tables, MultiIndex, and Time-Series Resampling",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -6595,6 +7476,12 @@
                   "documentation_url": "https://seaborn.pydata.org/tutorial.html",
                   "related_subtopics": [
                     "p03-s03-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Univariate Analysis: Histograms, KDE, and Countplots",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6640,6 +7527,12 @@
                   "related_subtopics": [
                     "p03-s03-t01-sub01",
                     "p03-s03-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bivariate & Multivariate Analysis: Scatter, Pairplots, Heatmaps",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6685,6 +7578,12 @@
                   "related_subtopics": [
                     "p03-s03-t01-sub02",
                     "p03-s03-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Detecting Skewness, Kurtosis, and Distribution Shifts",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6729,6 +7628,12 @@
                   "documentation_url": "https://seaborn.pydata.org/tutorial.html",
                   "related_subtopics": [
                     "p03-s03-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Data Leakage Identification During EDA",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -6793,6 +7698,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of MCAR, MAR, and MNAR Missingness Mechanisms",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6838,6 +7749,12 @@
                   "related_subtopics": [
                     "p04-s01-t01-sub01",
                     "p04-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Mean, Median, Mode, and End-of-Distribution Imputation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6883,6 +7800,12 @@
                   "related_subtopics": [
                     "p04-s01-t01-sub02",
                     "p04-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of KNN Imputer and Iterative (MICE) Imputation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6928,6 +7851,12 @@
                   "related_subtopics": [
                     "p04-s01-t01-sub03",
                     "p04-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Outlier Detection: Z-Score, IQR, and Winsorization",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -6972,6 +7901,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Deduplication and Schema Validation",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -7028,6 +7963,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Standardization (Z-Score) vs Min-Max vs Robust Scaling",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7073,6 +8014,12 @@
                   "related_subtopics": [
                     "p04-s02-t01-sub01",
                     "p04-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of One-Hot Encoding, Ordinal Encoding, and Dummy Variable Trap",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7118,6 +8065,12 @@
                   "related_subtopics": [
                     "p04-s02-t01-sub02",
                     "p04-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Target Encoding and Frequency Encoding for High Cardinality",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7163,6 +8116,12 @@
                   "related_subtopics": [
                     "p04-s02-t01-sub03",
                     "p04-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Log, Box-Cox, and Yeo-Johnson Power Transformations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7208,6 +8167,12 @@
                   "related_subtopics": [
                     "p04-s02-t01-sub04",
                     "p04-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Binning, Discretization, and Polynomial Features",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7252,6 +8217,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Scikit-Learn ColumnTransformer and Pipeline API",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -7302,6 +8273,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s02-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Filter Methods: Variance Threshold & Mutual Information",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7347,6 +8324,12 @@
                   "related_subtopics": [
                     "p04-s02-t02-sub01",
                     "p04-s02-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Wrapper Methods: Recursive Feature Elimination (RFE)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7392,6 +8375,12 @@
                   "related_subtopics": [
                     "p04-s02-t02-sub02",
                     "p04-s02-t02-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Embedded Methods: L1 Lasso & Tree Feature Importance",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7436,6 +8425,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/preprocessing.html",
                   "related_subtopics": [
                     "p04-s02-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Principal Component Analysis (PCA) Implementation",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -7500,6 +8495,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p05-s01-t01-sub02"
+                  ],
+                  "priority_tier": 3,
+                  "estimated_hours": 6.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Supervised, Unsupervised, and Reinforcement Learning",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7545,6 +8546,12 @@
                   "related_subtopics": [
                     "p05-s01-t01-sub01",
                     "p05-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Train, Validation, and Test Splits (Stratified & Time-Based)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7590,6 +8597,12 @@
                   "related_subtopics": [
                     "p05-s01-t01-sub02",
                     "p05-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bias-Variance Tradeoff and Model Complexity",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7635,6 +8648,12 @@
                   "related_subtopics": [
                     "p05-s01-t01-sub03",
                     "p05-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Overfitting, Underfitting, and Regularization (L1/L2)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7680,6 +8699,12 @@
                   "related_subtopics": [
                     "p05-s01-t01-sub04",
                     "p05-s01-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Batch, Stochastic, and Mini-Batch Gradient Descent",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7724,6 +8749,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p05-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Cross-Validation: K-Fold, Stratified K-Fold, GroupKFold",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -7780,6 +8811,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p05-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Regression Metrics: MAE, MSE, RMSE, R2, and Adjusted R2",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7825,6 +8862,12 @@
                   "related_subtopics": [
                     "p05-s02-t01-sub01",
                     "p05-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Confusion Matrix: Precision, Recall, Specificity, and F1-Score",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7870,6 +8913,12 @@
                   "related_subtopics": [
                     "p05-s02-t01-sub02",
                     "p05-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of ROC-AUC Curve vs Precision-Recall Curve (Imbalanced Data)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7915,6 +8964,12 @@
                   "related_subtopics": [
                     "p05-s02-t01-sub03",
                     "p05-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Log-Loss (Binary Cross-Entropy) and Calibration",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -7960,6 +9015,12 @@
                   "related_subtopics": [
                     "p05-s02-t01-sub04",
                     "p05-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Handling Class Imbalance: Class Weights, SMOTE, Threshold Tuning",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8004,6 +9065,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p05-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of GridSearchCV, RandomizedSearchCV, and Optuna Bayesian Tuning",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -8068,6 +9135,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/linear_model.html",
                   "related_subtopics": [
                     "p06-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Ordinary Least Squares (OLS) & Closed-Form Normal Equation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8113,6 +9186,12 @@
                   "related_subtopics": [
                     "p06-s01-t01-sub01",
                     "p06-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Assumptions of Linear Regression & Residual Diagnostics",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8158,6 +9237,12 @@
                   "related_subtopics": [
                     "p06-s01-t01-sub02",
                     "p06-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Ridge (L2), Lasso (L1), and ElasticNet Regression",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8203,6 +9288,12 @@
                   "related_subtopics": [
                     "p06-s01-t01-sub03",
                     "p06-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Logistic Regression: Sigmoid, Log-Odds, and Decision Boundary",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8247,6 +9338,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/linear_model.html",
                   "related_subtopics": [
                     "p06-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Multiclass Logistic Regression (Softmax & One-vs-Rest)",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -8297,6 +9394,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
                   "related_subtopics": [
                     "p06-s01-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of K-Nearest Neighbors (KNN) & Curse of Dimensionality",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8342,6 +9445,12 @@
                   "related_subtopics": [
                     "p06-s01-t02-sub01",
                     "p06-s01-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Naive Bayes: Gaussian, Multinomial, and Bernoulli Variants",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8387,6 +9496,12 @@
                   "related_subtopics": [
                     "p06-s01-t02-sub02",
                     "p06-s01-t02-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Support Vector Machines (SVM): Hard vs Soft Margin & Hinge Loss",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8431,6 +9546,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
                   "related_subtopics": [
                     "p06-s01-t02-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Kernel Trick: RBF, Polynomial, and Linear Kernels",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -8487,6 +9608,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/tree.html",
                   "related_subtopics": [
                     "p06-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of CART Algorithm: Gini Impurity, Entropy, and Information Gain",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8532,6 +9659,12 @@
                   "related_subtopics": [
                     "p06-s02-t01-sub01",
                     "p06-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pre-Pruning vs Post-Pruning (Cost-Complexity Pruning)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8577,6 +9710,12 @@
                   "related_subtopics": [
                     "p06-s02-t01-sub02",
                     "p06-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Bagging and Random Forests (Bootstrap & Out-of-Bag Score)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8622,6 +9761,12 @@
                   "related_subtopics": [
                     "p06-s02-t01-sub03",
                     "p06-s02-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of AdaBoost and Gradient Boosting Machines (GBM)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8667,6 +9812,12 @@
                   "related_subtopics": [
                     "p06-s02-t01-sub04",
                     "p06-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of XGBoost Architecture: Regularized Objective & Sparsity Awareness",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8712,6 +9863,12 @@
                   "related_subtopics": [
                     "p06-s02-t01-sub05",
                     "p06-s02-t01-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of LightGBM (Leaf-wise Growth) and CatBoost (Ordered Boosting)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8756,6 +9913,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/tree.html",
                   "related_subtopics": [
                     "p06-s02-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Model Explainability with SHAP Values and Permutation Importance",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -8806,6 +9969,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/ensemble.html",
                   "related_subtopics": [
                     "p06-s02-t02-sub02"
+                  ],
+                  "priority_tier": 3,
+                  "estimated_hours": 6.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of K-Means Clustering, K-Means++, and Elbow/Silhouette Methods",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8851,6 +10020,12 @@
                   "related_subtopics": [
                     "p06-s02-t02-sub01",
                     "p06-s02-t02-sub03"
+                  ],
+                  "priority_tier": 3,
+                  "estimated_hours": 6.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of DBSCAN and Hierarchical Agglomerative Clustering",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -8895,6 +10070,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/modules/ensemble.html",
                   "related_subtopics": [
                     "p06-s02-t02-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Isolation Forest and Local Outlier Factor for Anomaly Detection",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -8959,6 +10140,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p07-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Structuring ML Repositories (src/, configs/, tests/, notebooks/)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9004,6 +10191,12 @@
                   "related_subtopics": [
                     "p07-s01-t01-sub01",
                     "p07-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Building Leak-Free Scikit-Learn Inference Pipelines",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9049,6 +10242,12 @@
                   "related_subtopics": [
                     "p07-s01-t01-sub02",
                     "p07-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Model Serialization with Joblib and ONNX",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9093,6 +10292,12 @@
                   "documentation_url": "https://scikit-learn.org/stable/getting_started.html",
                   "related_subtopics": [
                     "p07-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Error Analysis & Business Metric Alignment",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -9157,6 +10362,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p08-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Perceptron, Multi-Layer Perceptron (MLP), and Universal Approximation",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9202,6 +10413,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub01",
                     "p08-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of PyTorch Tensors, GPU Device Management, and Broadcasting",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9247,6 +10464,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub02",
                     "p08-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Computational Graphs and PyTorch Autograd Engine",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9292,6 +10515,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub03",
                     "p08-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Activation Functions: ReLU, LeakyReLU, GELU, Sigmoid, Softmax",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9337,6 +10566,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub04",
                     "p08-s01-t01-sub06"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Loss Functions: CrossEntropyLoss, BCEWithLogitsLoss, MSELoss",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9382,6 +10617,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub05",
                     "p08-s01-t01-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Optimizers: SGD with Momentum, RMSprop, Adam, and AdamW",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9427,6 +10668,12 @@
                   "related_subtopics": [
                     "p08-s01-t01-sub06",
                     "p08-s01-t01-sub08"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Regularization: Dropout, BatchNorm, LayerNorm, and Weight Decay",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9471,6 +10718,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p08-s01-t01-sub07"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Custom PyTorch Dataset, DataLoader, and Checkpointing",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -9527,6 +10780,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p08-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of 2D Convolutions, Stride, Padding, and Pooling Layers",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9572,6 +10831,12 @@
                   "related_subtopics": [
                     "p08-s02-t01-sub01",
                     "p08-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Classic Architectures: ResNet Skip Connections & EfficientNet",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9617,6 +10882,12 @@
                   "related_subtopics": [
                     "p08-s02-t01-sub02",
                     "p08-s02-t01-sub04"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Transfer Learning & Fine-Tuning Pretrained Vision Backbones",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9661,6 +10932,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p08-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Data Augmentation with Torchvision & Albumentations",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -9725,6 +11002,12 @@
                   "documentation_url": "https://huggingface.co/docs/transformers/index",
                   "related_subtopics": [
                     "p09-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Tokenization: WordPiece, BPE, and Subword Tokenizers",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9770,6 +11053,12 @@
                   "related_subtopics": [
                     "p09-s01-t01-sub01",
                     "p09-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of TF-IDF, Word2Vec, and Dense Vector Embeddings",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9815,6 +11104,12 @@
                   "related_subtopics": [
                     "p09-s01-t01-sub02",
                     "p09-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Self-Attention and Multi-Head Attention Mechanics",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9860,6 +11155,12 @@
                   "related_subtopics": [
                     "p09-s01-t01-sub03",
                     "p09-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Transformer Encoder-Decoder Architecture & Positional Encoding",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9905,6 +11206,12 @@
                   "related_subtopics": [
                     "p09-s01-t01-sub04",
                     "p09-s01-t01-sub06"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Fine-Tuning BERT/DeBERTa with Hugging Face Transformers",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -9949,6 +11256,12 @@
                   "documentation_url": "https://huggingface.co/docs/transformers/index",
                   "related_subtopics": [
                     "p09-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Semantic Search, Vector Databases, and RAG Fundamentals",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -10005,6 +11318,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p09-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of OpenCV Image Processing Fundamentals",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10050,6 +11369,12 @@
                   "related_subtopics": [
                     "p09-s02-t01-sub01",
                     "p09-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Object Detection Concepts: Bounding Boxes, IoU, Non-Max Suppression",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10095,6 +11420,12 @@
                   "related_subtopics": [
                     "p09-s02-t01-sub02",
                     "p09-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of YOLO Architecture & Inference Pipeline",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10139,6 +11470,12 @@
                   "documentation_url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
                   "related_subtopics": [
                     "p09-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Vision Transformer (ViT) Patch Embeddings",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -10203,6 +11540,12 @@
                   "documentation_url": "https://git-scm.com/doc",
                   "related_subtopics": [
                     "p10-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of SELECT, WHERE, GROUP BY, HAVING, and Aggregations",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10248,6 +11591,12 @@
                   "related_subtopics": [
                     "p10-s01-t01-sub01",
                     "p10-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of INNER, LEFT, RIGHT, and FULL OUTER Joins",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10293,6 +11642,12 @@
                   "related_subtopics": [
                     "p10-s01-t01-sub02",
                     "p10-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Common Table Expressions (CTEs) and Subqueries",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10338,6 +11693,12 @@
                   "related_subtopics": [
                     "p10-s01-t01-sub03",
                     "p10-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Window Functions: ROW_NUMBER, RANK, LAG, LEAD",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10382,6 +11743,12 @@
                   "documentation_url": "https://git-scm.com/doc",
                   "related_subtopics": [
                     "p10-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Query Optimization, Indexing, and SQLAlchemy Integration",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -10438,6 +11805,12 @@
                   "documentation_url": "https://git-scm.com/doc",
                   "related_subtopics": [
                     "p10-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Git Internals: Staging, Commits, Branches, and HEAD",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10483,6 +11856,12 @@
                   "related_subtopics": [
                     "p10-s02-t01-sub01",
                     "p10-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Merge vs Rebase, Conflict Resolution, and Cherry-Pick",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10528,6 +11907,12 @@
                   "related_subtopics": [
                     "p10-s02-t01-sub02",
                     "p10-s02-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pull Requests, Code Reviews, and Conventional Commits",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10572,6 +11957,12 @@
                   "documentation_url": "https://git-scm.com/doc",
                   "related_subtopics": [
                     "p10-s02-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pre-commit Hooks, Linting (Ruff/Black), and Pytest Suites",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -10636,6 +12027,12 @@
                   "documentation_url": "https://fastapi.tiangolo.com/tutorial/",
                   "related_subtopics": [
                     "p11-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of REST API Architecture, HTTP Methods, and Status Codes",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10681,6 +12078,12 @@
                   "related_subtopics": [
                     "p11-s01-t01-sub01",
                     "p11-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Pydantic v2 Schema Validation for Feature Payloads",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10726,6 +12129,12 @@
                   "related_subtopics": [
                     "p11-s01-t01-sub02",
                     "p11-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Lifespan Events: Loading ML Artifacts Once at Startup",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10771,6 +12180,12 @@
                   "related_subtopics": [
                     "p11-s01-t01-sub03",
                     "p11-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Async Endpoints, Background Tasks, and Batch Prediction",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10815,6 +12230,12 @@
                   "documentation_url": "https://fastapi.tiangolo.com/tutorial/",
                   "related_subtopics": [
                     "p11-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of API Testing with Pytest TestClient and Structured Logging",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -10879,6 +12300,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p12-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of AWS IAM: Users, Roles, Least-Privilege Policies, and Keys",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10924,6 +12351,12 @@
                   "related_subtopics": [
                     "p12-s01-t01-sub01",
                     "p12-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Amazon S3: Buckets, Versioning, Lifecycle Rules, and Boto3",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -10969,6 +12402,12 @@
                   "related_subtopics": [
                     "p12-s01-t01-sub02",
                     "p12-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Amazon EC2: Instance Types, Security Groups, SSH, and GPU VMs",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11013,6 +12452,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p12-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Amazon ECR & ECS/Fargate for Containerized Model Hosting",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -11077,6 +12522,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p13-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Docker Architecture: Images, Containers, Layers, and Caching",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11122,6 +12573,12 @@
                   "related_subtopics": [
                     "p13-s01-t01-sub01",
                     "p13-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Writing Slim Multi-Stage Dockerfiles for Python ML Apps",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11167,6 +12624,12 @@
                   "related_subtopics": [
                     "p13-s01-t01-sub02",
                     "p13-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Docker Volumes, Networks, and Environment Secrets",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11211,6 +12674,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p13-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Docker Compose for Multi-Container ML + DB Stacks",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -11275,6 +12744,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p14-s01-t01-sub02"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of MLflow Tracking: Logging Parameters, Metrics, and Artifacts",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11320,6 +12795,12 @@
                   "related_subtopics": [
                     "p14-s01-t01-sub01",
                     "p14-s01-t01-sub03"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of MLflow Model Registry: Staging, Production, and Rollbacks",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11365,6 +12846,12 @@
                   "related_subtopics": [
                     "p14-s01-t01-sub02",
                     "p14-s01-t01-sub04"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of DVC (Data Version Control) with Remote S3 Storage",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11409,6 +12896,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p14-s01-t01-sub03"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Reproducible DAG Training Pipelines with dvc.yaml",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -11465,6 +12958,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p14-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of GitHub Actions CI/CD Workflows for Automated Testing & Docker Push",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11510,6 +13009,12 @@
                   "related_subtopics": [
                     "p14-s02-t01-sub01",
                     "p14-s02-t01-sub03"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Data Drift, Covariate Shift, and Concept Drift Detection (Evidently)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11554,6 +13059,12 @@
                   "documentation_url": "https://mlflow.org/docs/latest/index.html",
                   "related_subtopics": [
                     "p14-s02-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Latency Monitoring, Shadow Deployments, and Retraining Triggers",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -11618,6 +13129,12 @@
                   "documentation_url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
                   "related_subtopics": [
                     "p15-s01-t01-sub02"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Online vs Batch Inference & Feature Stores (Feast Concepts)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11663,6 +13180,12 @@
                   "related_subtopics": [
                     "p15-s01-t01-sub01",
                     "p15-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Two-Tower Retrieval & Ranking Architecture (Recommendations/Ads)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11708,6 +13231,12 @@
                   "related_subtopics": [
                     "p15-s01-t01-sub02",
                     "p15-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Real-Time Fraud Detection System Architecture (<50ms SLA)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11752,6 +13281,12 @@
                   "documentation_url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
                   "related_subtopics": [
                     "p15-s01-t01-sub03"
+                  ],
+                  "priority_tier": 3,
+                  "estimated_hours": 6.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Model Optimization: Quantization, Distillation, and ONNX Runtime",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]
@@ -11816,6 +13351,12 @@
                   "documentation_url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
                   "related_subtopics": [
                     "p16-s01-t01-sub02"
+                  ],
+                  "priority_tier": 2,
+                  "estimated_hours": 5.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Implementing ML Algorithms from Scratch in NumPy (Live Coding)",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11861,6 +13402,12 @@
                   "related_subtopics": [
                     "p16-s01-t01-sub01",
                     "p16-s01-t01-sub03"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of DSA + Python Coding Patterns for ML Engineer Rounds",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11906,6 +13453,12 @@
                   "related_subtopics": [
                     "p16-s01-t01-sub02",
                     "p16-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of STAR Method Behavioral Stories & Project Deep-Dive Defense",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11951,6 +13504,12 @@
                   "related_subtopics": [
                     "p16-s01-t01-sub03",
                     "p16-s01-t01-sub05"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of ATS-Optimized International ML Engineer Resume & GitHub Audit",
+                    "Implement and run working code examples without errors"
                   ]
                 },
                 {
@@ -11995,6 +13554,12 @@
                   "documentation_url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
                   "related_subtopics": [
                     "p16-s01-t01-sub04"
+                  ],
+                  "priority_tier": 1,
+                  "estimated_hours": 4.0,
+                  "completion_criteria": [
+                    "Understand core concepts and ML relevance of Country-Specific Strategy: EU Blue Card (DE/NL), UK Skilled Worker, SG EP, UAE, US",
+                    "Implement and run working code examples without errors"
                   ]
                 }
               ]

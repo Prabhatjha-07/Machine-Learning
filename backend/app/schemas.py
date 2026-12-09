@@ -62,6 +62,9 @@ class SettingsUpdate(BaseModel):
     target_daily_minutes: Optional[int] = None
     theme: Optional[str] = None
     last_active_subtopic_id: Optional[str] = None
+    graduation_date: Optional[str] = None
+    weekday_study_hours: Optional[float] = None
+    weekend_study_hours: Optional[float] = None
 
 
 class RestorePayload(BaseModel):
