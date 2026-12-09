@@ -1211,3 +1211,54 @@ def restore_records(
 @app.post("/api/backup/now")
 def trigger_manual_backup(_user: User = Depends(get_current_user)):
     return {"message": "Backup created", "filename": create_automatic_backup("manual")}
+
+@app.get("/api/schedule/capacity-plan")
+def get_capacity_plan(
+    graduation_month: str | None = None,
+    weekday_study_hours: float | None = None,
+    weekend_study_hours: float | None = None,
+    current_user=Depends(get_current_user),
+):
+    from app.tier_planner import compute_study_capacity, adjust_workload_by_tier
+
+    wd = weekday_study_hours if weekday_study_hours is not None else getattr(current_user, "weekday_study_hours", 2.0)
+    we = weekend_study_hours if weekend_study_hours is not None else getattr(current_user, "weekend_study_hours", 4.0)
+    grad_date = getattr(current_user, "graduation_date", "2027-08-27") or "2027-08-27"
+
+    cap = compute_study_capacity(
+        weekday_study_hours=wd,
+        weekend_study_hours=we,
+        graduation_date=grad_date,
+        graduation_month=graduation_month,
+    )
+
+    all_subs = [
+        sub
+        for p in ROADMAP_DATA["phases"]
+        for s in p["stages"]
+        for t in s["topics"]
+        for sub in t["subtopics"]
+    ]
+    plan = adjust_workload_by_tier(
+        items=all_subs,
+        monthly_capacity_hours=cap["estimated_monthly_study_hours"],
+        graduation_date=cap["graduation_date"],
+        graduation_month=cap["graduation_month"],
+        months_until_graduation=cap["months_until_graduation"],
+    )
+    return {
+        "capacity": cap,
+        "summary": {
+            "total_subtopics": len(all_subs),
+            "preserved_tier1_count": len(plan["preserved_tier1_items"]),
+            "scheduled_tier2_count": len(plan["scheduled_tier2_items"]),
+            "deferred_tier2_count": len(plan["deferred_tier2_items"]),
+            "post_graduation_tier3_count": len(plan["post_graduation_tier3_items"]),
+            "schedule_overloaded": plan["schedule_overloaded"],
+            "allocated_pre_graduation_hours": plan["allocated_pre_graduation_hours"],
+            "total_available_hours_until_graduation": cap["total_available_hours_until_graduation"],
+            "tier_hours_summary": plan["tier_hours_summary"],
+        },
+        "deferred_tier2_titles": [i["title"] for i in plan["deferred_tier2_items"]],
+        "post_graduation_tier3_titles": [i["title"] for i in plan["post_graduation_tier3_items"]],
+    }
