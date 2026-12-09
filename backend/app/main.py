@@ -8,6 +8,7 @@ import time
 import uuid
 from datetime import datetime, date, timedelta
 from typing import Dict, Any, List
+from app.tier_planner import compute_study_capacity
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -617,6 +618,27 @@ def update_subtopic_progress(
 
 
 @app.get("/api/dashboard")
+
+def build_tier_progress(db):
+    from app.models import SubtopicProgress
+    rows = {r.subtopic_id: r.status for r in db.query(SubtopicProgress).all()}
+    counts = {1: [0, 0], 2: [0, 0], 3: [0, 0]}
+    for sub in ORDERED_SUBTOPICS:
+        t = int(sub.get("priority_tier") or 1)
+        if t not in counts:
+            t = 1
+        counts[t][1] += 1
+        if rows.get(sub["id"]) == "Completed":
+            counts[t][0] += 1
+    return {
+        f"tier_{k}": {
+            "completed": counts[k][0],
+            "total": counts[k][1],
+            "pct": round((counts[k][0] / counts[k][1]) * 100, 1) if counts[k][1] else 0.0,
+        }
+        for k in (1, 2, 3)
+    }
+
 def get_dashboard(
     current_user: User = Depends(get_current_user),
     db: Session = Depends(get_db),
@@ -702,7 +724,10 @@ def get_dashboard(
                 "status": p["status"],
             }
             for p in hierarchy["phases"]
-        ],
+        ],,
+        "graduation_date": getattr(settings, "graduation_date", "2027-08-27"),
+        "study_capacity": compute_study_capacity(getattr(settings, "weekday_study_hours", None), getattr(settings, "weekend_study_hours", None)),
+        "tier_progress": build_tier_progress(db)
     }
 
 
