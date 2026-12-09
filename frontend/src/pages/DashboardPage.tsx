@@ -61,6 +61,10 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({
 
   return (
     <div className="space-y-6 pb-10">
+      <div className="rounded-xl bg-slate-900/60 border border-slate-800 px-4 py-2.5 text-xs text-slate-300 flex flex-wrap items-center justify-between gap-2">
+        <span><strong className="text-emerald-400">Schedule Flow:</strong> Foundations (Dec 2026–Jan 2027) → Early Applied AI & RAG + Apps (Feb 2027) → Deep Learning, Agents/MCP & Mock Interviews (Mar 2027) → Production (Apr 2027) → Portfolio & Graduation (<strong className="text-indigo-300">Aug 27, 2027</strong>)</span>
+        <span className="font-mono text-slate-400">Tier 1–3 • Zero DSA</span>
+      </div>
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
         <div className="xl:col-span-8 space-y-6">
           <div className="rounded-2xl bg-gradient-to-r from-indigo-950/90 via-[#121829] to-emerald-950/80 border border-indigo-500/30 p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4 shadow-xl">
