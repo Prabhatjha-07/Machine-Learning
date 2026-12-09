@@ -455,5 +455,154 @@
     "github_instructions": "Include architecture diagram, UI walkthrough GIF/screenshots, and one-command setup instructions.",
     "deployment_instructions": "Deploy backend on AWS ECS/EC2 and frontend on Vercel/CloudFront or unified Docker Compose host.",
     "interview_explanation": "Walk through end-to-end request lifecycle, streaming UX, telemetry collection, and containerized deployment."
+  },
+  {
+    "id": "proj-14",
+    "title": "Flagship 1: Financial Fraud Detection System (XGBoost + SHAP + FastAPI)",
+    "linked_phase_id": "phase-07",
+    "linked_phase_title": "Phase 8: Machine Learning Projects",
+    "difficulty": "Intermediate",
+    "priority_tier": 1,
+    "problem_statement": "Build a real-time financial fraud scoring service handling severe class imbalance (<0.5% fraud), velocity feature engineering, SHAP explainability, cost-sensitive threshold tuning, and containerized FastAPI inference.",
+    "prerequisites": [
+      "Tabular Feature Engineering",
+      "XGBoost & Class Imbalance",
+      "SHAP Explainability",
+      "FastAPI & Docker"
+    ],
+    "dataset_name": "IEEE-CIS / Credit Card Fraud Detection Dataset",
+    "dataset_url": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud",
+    "tools_libraries": [
+      "Python 3.11",
+      "XGBoost",
+      "Scikit-Learn",
+      "SHAP",
+      "FastAPI",
+      "Docker",
+      "Pytest"
+    ],
+    "folder_structure": "financial-fraud-detection/\n??? src/\n?   ??? features.py\n?   ??? train.py\n?   ??? explain.py\n?   ??? api.py\n??? tests/test_fraud_api.py\n??? Dockerfile\n??? README.md",
+    "steps": [
+      "Engineer time-since-last-transaction, rolling amount velocity, and card-frequency features with strict temporal train/validation splits.",
+      "Train class-weighted XGBoost and LightGBM pipelines optimizing PR-AUC and calibrated probabilities.",
+      "Optimize the decision threshold against an explicit false-positive vs missed-fraud cost matrix and generate per-prediction SHAP reason codes.",
+      "Serve /score and /explain endpoints via FastAPI + Docker with pytest unit/integration tests and GitHub README benchmarks."
+    ],
+    "expected_output": "PR-AUC > 0.85, calibrated risk scores with top-3 SHAP reason codes, <25ms p95 API latency, and passing pytest suite.",
+    "github_instructions": "Include PR curve, cost-savings threshold table, SHAP summary plot, and curl inference examples in README.",
+    "deployment_instructions": "Containerize with Docker and deploy behind FastAPI on AWS ECS/EC2 or Render.",
+    "interview_explanation": "Explain temporal leakage prevention, why PR-AUC beats ROC-AUC under extreme imbalance, cost-sensitive thresholding, and SHAP explanation latency."
+  },
+  {
+    "id": "proj-15",
+    "title": "Flagship 2: Enterprise RAG Knowledge Platform (Hybrid Retrieval + Reranking + Eval)",
+    "linked_phase_id": "phase-18",
+    "linked_phase_title": "Phase 18: Advanced RAG, LangGraph, AI Agents and MCP",
+    "difficulty": "Advanced",
+    "priority_tier": 1,
+    "problem_statement": "Build an enterprise knowledge assistant combining semantic + BM25 hybrid retrieval, cross-encoder reranking, citation-enforced LLM generation, guardrails, and automated Recall@K / faithfulness evaluation.",
+    "prerequisites": [
+      "Embeddings & Vector DBs",
+      "Hybrid Search (BM25 + Dense)",
+      "Reranking",
+      "RAG Evaluation"
+    ],
+    "dataset_name": "Multi-Document Technical & Policy Knowledge Base",
+    "dataset_url": "https://huggingface.co/datasets",
+    "tools_libraries": [
+      "Python 3.11",
+      "Qdrant / ChromaDB",
+      "Rank-BM25",
+      "Cross-Encoder",
+      "FastAPI",
+      "React",
+      "Pytest"
+    ],
+    "folder_structure": "enterprise-rag-platform/\n??? ingestion/\n??? retrieval/hybrid_reranker.py\n??? api/main.py\n??? eval/benchmark_rag.py\n??? docker-compose.yml\n??? README.md",
+    "steps": [
+      "Build metadata-preserving document ingestion with section-aware chunking and incremental indexing.",
+      "Implement Reciprocal Rank Fusion combining BM25 lexical search with dense vector search, followed by cross-encoder top-5 reranking.",
+      "Enforce structured citation output and low-confidence abstention guardrails in a streaming FastAPI endpoint.",
+      "Run automated Recall@5, MRR, and faithfulness benchmarks on a 50-question golden dataset in CI."
+    ],
+    "expected_output": "Recall@5 > 0.90, MRR > 0.78, zero uncited claims, and streaming SSE responses with verifiable source citations.",
+    "github_instructions": "Publish ablation table comparing Dense-only vs Hybrid vs Hybrid+Reranker metrics in README.",
+    "deployment_instructions": "Deploy backend, vector store, and React UI via Docker Compose.",
+    "interview_explanation": "Explain why hybrid search solves exact-keyword misses, how rerankers improve precision, and how you evaluate faithfulness."
+  },
+  {
+    "id": "proj-16",
+    "title": "Flagship 3: Real-Time Computer Vision Pipeline (PyTorch + YOLO + OpenCV + ONNX)",
+    "linked_phase_id": "phase-09",
+    "linked_phase_title": "Phase 12: NLP and Computer Vision Fundamentals",
+    "difficulty": "Intermediate",
+    "priority_tier": 2,
+    "problem_statement": "Build a real-time object detection and video analytics pipeline using PyTorch, YOLO, OpenCV, and ONNX Runtime optimization with FPS benchmarking and REST/WebSocket inference.",
+    "prerequisites": [
+      "PyTorch & CNNs",
+      "Object Detection (YOLO)",
+      "OpenCV",
+      "ONNX Inference Optimization"
+    ],
+    "dataset_name": "COCO / Custom Domain Object Detection Dataset",
+    "dataset_url": "https://cocodataset.org/",
+    "tools_libraries": [
+      "Python 3.11",
+      "PyTorch",
+      "Ultralytics YOLO",
+      "OpenCV",
+      "ONNX Runtime",
+      "FastAPI",
+      "Docker"
+    ],
+    "folder_structure": "realtime-cv-pipeline/\n??? cv/\n?   ??? train_yolo.py\n?   ??? export_onnx.py\n?   ??? stream_processor.py\n??? api/server.py\n??? tests/test_inference.py\n??? README.md",
+    "steps": [
+      "Fine-tune a YOLO detector on a labeled domain dataset and evaluate mAP@0.5 and per-class precision/recall.",
+      "Export trained weights to ONNX and benchmark PyTorch vs ONNX Runtime latency and FPS.",
+      "Build an OpenCV frame-processing pipeline with bounding-box tracking, confidence filtering, and FastAPI image/video endpoints.",
+      "Containerize the inference service and document FPS, memory usage, and failure cases."
+    ],
+    "expected_output": ">30 FPS optimized ONNX inference, mAP@0.5 benchmark report, and containerized FastAPI vision API.",
+    "github_instructions": "Include annotated sample detection frames, PyTorch vs ONNX FPS table, and setup instructions in README.",
+    "deployment_instructions": "Package with Docker and deploy on GPU/CPU cloud instance.",
+    "interview_explanation": "Explain anchor-free YOLO detection, IoU / Non-Maximum Suppression, ONNX graph optimization, and real-time throughput trade-offs."
+  },
+  {
+    "id": "proj-17",
+    "title": "Flagship 4: End-to-End Production MLOps Platform (MLflow + DVC + CI/CD + AWS + Drift)",
+    "linked_phase_id": "phase-14",
+    "linked_phase_title": "Phase 15: MLOps and Production ML",
+    "difficulty": "Advanced",
+    "priority_tier": 2,
+    "problem_statement": "Architect a full-lifecycle MLOps platform automating data versioning (DVC), experiment tracking & model registry (MLflow), GitHub Actions CI/CD, AWS container deployment, and PSI drift monitoring with rollback.",
+    "prerequisites": [
+      "Docker",
+      "AWS (S3, ECR, EC2/ECS)",
+      "MLflow & DVC",
+      "CI/CD & Drift Monitoring"
+    ],
+    "dataset_name": "Versioned Tabular Production Dataset (S3 + DVC)",
+    "dataset_url": "https://mlflow.org/docs/latest/index.html",
+    "tools_libraries": [
+      "Python 3.11",
+      "MLflow",
+      "DVC",
+      "FastAPI",
+      "Docker",
+      "GitHub Actions",
+      "AWS S3/ECR",
+      "Pytest"
+    ],
+    "folder_structure": "production-mlops-platform/\n??? .github/workflows/ml-ci-cd.yml\n??? pipelines/\n?   ??? validate_data.py\n?   ??? train_register.py\n?   ??? monitor_drift.py\n??? serving/app.py\n??? Dockerfile\n??? README.md",
+    "steps": [
+      "Track raw and processed datasets with DVC backed by S3 and enforce automated data-quality contracts.",
+      "Log hyperparameters, metrics, and challenger artifacts to MLflow Model Registry with automated champion promotion gates.",
+      "Build a GitHub Actions CI/CD workflow running pytest, smoke tests, Docker build, and push to AWS ECR.",
+      "Implement scheduled PSI feature-drift monitoring that triggers retraining alerts and supports one-command rollback."
+    ],
+    "expected_output": "Reproducible end-to-end ML pipeline with automated CI/CD, registry governance, AWS deployment, and drift alerts.",
+    "github_instructions": "Include end-to-end MLOps architecture diagram, MLflow screenshot, and rollback runbook in README.",
+    "deployment_instructions": "Deploy containerized service to AWS ECS/EC2 with S3 artifact storage.",
+    "interview_explanation": "Walk through full data-to-deployment lineage, automated challenger gates, drift detection math (PSI), and zero-downtime rollback."
   }
 ]

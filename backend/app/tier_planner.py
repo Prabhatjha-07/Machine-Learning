@@ -7,19 +7,30 @@ TIER_1_KEYWORDS = (
     "cleaning", "feature engineering", "classical ml", "regression",
     "classification", "evaluation", "metric", "pytorch", "attention",
     "transformer", "llm api", "prompt", "rag", "fastapi", "docker",
-    "aws", "testing", "project", "interview",
+    "aws", "testing", "project", "interview", "entropy", "kl divergence",
+    "statistical significance", "a/b testing", "gradient clipping",
+    "loss-curve", "reproducibility", "etl", "elt", "data validation",
+    "data quality", "error analysis", "ablation", "business metric",
+    "token usage", "guardrail", "structured output", "recall@k",
+    "faithfulness", "hallucination", "ats resume", "linkedin", "github",
+    "referral", "application tracking", "salary negotiation",
 )
 
 TIER_2_KEYWORDS = (
-    "transformer from scratch", "from scratch", "advanced rag", "rerank",
-    "langchain", "langgraph", "agent", "mcp", "fine-tuning", "lora",
-    "computer vision", "cnn", "mlflow", "dvc", "drift", "airflow",
-    "spark", "inference optimization",
+    "transformer from scratch", "from scratch", "nanogpt", "self-attention manually",
+    "advanced rag", "hybrid search", "rerank", "langchain", "langgraph",
+    "agent", "mcp", "fine-tuning", "lora", "computer vision", "cnn", "yolo",
+    "opencv", "mlflow", "dvc", "drift", "airflow", "spark", "warehouse",
+    "data lake", "batch and streaming", "pipeline monitoring",
+    "mixed-precision", "gpu memory", "offline versus online", "fairness",
+    "bias evaluation", "retraining", "rollback", "version comparison",
+    "llm latency", "system design case", "kaggle", "open-source",
 )
 
 TIER_3_KEYWORDS = (
     "kubernetes", "kafka", "distributed", "reinforcement learning",
-    "quantization", "distillation", "cluster",
+    "quantization", "distillation", "cluster", "vllm", "model serving",
+    "research paper reproduction", "custom kernel",
 )
 
 
@@ -29,7 +40,7 @@ def classify_priority_tier(title: str, explicit_tier: Optional[int] = None) -> i
     t = (title or "").lower()
     if any(k in t for k in TIER_3_KEYWORDS):
         return 3
-    if "scratch" in t and "transformer" in t:
+    if "scratch" in t or "nanogpt" in t:
         return 2
     if any(k in t for k in TIER_2_KEYWORDS) and "basic" not in t and "conceptual" not in t:
         return 2
