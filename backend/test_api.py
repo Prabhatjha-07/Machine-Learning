@@ -1,4 +1,4 @@
-﻿import os
+import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -22,7 +22,7 @@ class DummyUser:
 def test_health_roadmap_and_tier_corrections():
     res = client.get("/api/health")
     assert res.status_code == 200
-    assert res.json()["total_subtopics"] == 351
+    assert res.json()["total_subtopics"] == 352
 
     # Verify all 6 tier rules
     assert classify_priority_tier("Supervised Learning Fundamentals") == 1
